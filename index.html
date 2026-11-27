@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="en" data-theme="olive">
+<head><meta name="trainer-release" content="german-trainer-86d1770ec7d8eded">
+
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; connect-src 'self' https://formsubmit.co https://api.mymemory.translated.net https://translate.googleapis.com https://api.languagetool.org; media-src 'self' blob: data: https:; frame-src 'self'; form-action 'self' https://formsubmit.co; manifest-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self';">
+
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<meta content="#4b534b" name="theme-color">
+<title>German Trainer</title>
+<meta content="Free German learning trainer for A1–C2. Practise German tenses, track progress, build streaks, take random quizzes and challenge friends." name="description">
+<meta content="German learning, German translation, German pronunciation, German verbs, German conjugation, Deutsch lernen, A1 German, A2 German, B1 German, B2 German, C1 German, C2 German" name="keywords">
+<meta content="index,follow" name="robots">
+<meta content="German Trainer" property="og:title">
+<meta content="Practise German learning from A1 to C2, track progress and challenge friends." property="og:description">
+<meta content="website" property="og:type">
+<meta content="summary" name="twitter:card">
+<link href="./manifest.webmanifest" rel="manifest">
+<link href="./assets/favicon.png" rel="icon" type="image/png">
+<link href="./assets/icon-192.png" rel="apple-touch-icon">
+<script type="application/ld+json">{
+    "@context":"https://schema.org",
+    "@type":"LearningResource",
+    "name":"German Trainer",
+    "description":"German practice for CEFR levels A1 to C2: verbs, translation, writing and speaking.",
+    "educationalLevel":["A1","A2","B1","B2","C1","C2"],
+    "inLanguage":"de",
+    "learningResourceType":"Interactive exercise"
+  }</script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&amp;family=Kalam:wght@400;700&amp;family=DM+Sans:wght@400;500;600;700;800&amp;family=Manrope:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<link href="./styles/tokens.css" rel="stylesheet"><link href="./styles/base.css" rel="stylesheet"><link href="./styles/verbs.css" rel="stylesheet"><link href="./styles/dashboard.css" rel="stylesheet"><link href="./styles/skills.css" rel="stylesheet"><link href="./styles/notebook.css" rel="stylesheet"><link href="./styles/olive.css" rel="stylesheet"><link href="./styles/pearl.css" rel="stylesheet"><link href="./styles/header.css" rel="stylesheet"></head>
+<body>
+<div aria-hidden="true" class="settings-backdrop" id="settingsBackdrop"></div>
+<aside aria-hidden="true" aria-labelledby="settingsTitle" aria-modal="true" class="settings-panel" id="settingsPanel" role="dialog" tabindex="-1">
+<div class="settings-top"><div><p class="eyebrow" data-i18n="PERSONALISE YOUR STUDY">PERSONALISE YOUR STUDY</p><h2 id="settingsTitle" data-i18n="Settings">Settings</h2></div><button aria-label="Close settings" class="settings-close" id="closeSettings" type="button" data-i18n-aria-label="Close settings">×</button></div>
+<div class="settings-scroll">
+<section class="settings-section"><h3 data-i18n="Appearance">Appearance</h3><p data-i18n="Choose how your notebook looks.">Choose how your notebook looks.</p> <label class="theme-picker"><span class="language-label" data-i18n="Theme">Theme</span><select aria-label="Choose theme" id="themeSelect" data-i18n-aria-label="Choose theme"><option value="olive" data-i18n="Olive">Olive</option><option value="pearl" data-i18n="Aurora Pearl">Aurora Pearl</option><option value="notebook" data-i18n="Notebook">Notebook</option><option value="dark" data-i18n="Midnight">Midnight</option><option value="ocean" data-i18n="Ocean">Ocean</option><option value="rose" data-i18n="Rose">Rose</option><option value="minimal" data-i18n="Minimal">Minimal</option></select></label>
+<button class="settings-reset feature-install" hidden="" id="installApp" type="button" data-i18n="Install app">Install app</button>
+</section>
+<section class="settings-section"><h3 data-i18n="Language">Language</h3><p data-i18n="Change the interface and verb meanings.">Change the interface and verb meanings.</p> <label class="language-picker"><span class="language-label" data-i18n="Language">Language</span><select aria-label="Interface language" id="interfaceLanguage" data-i18n-aria-label="Interface language"><option value="en">English</option><option value="ar">العربية</option><option value="kab">Taqbaylit</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="es">Español</option><option value="it">Italiano</option><option value="pt">Português</option><option value="tr">Türkçe</option><option value="nl">Nederlands</option><option value="ru">Русский</option></select></label></section>
+<section class="settings-section" hidden="" id="practiceEditSettings"><h3 data-i18n="Practice">Practice</h3><p data-i18n="Adjust your exercises during a session.">Adjust your exercises during a session.</p><div class="settings-actions"><button id="editVerbs" type="button" data-i18n="Edit verbs">Edit verbs</button><button id="editTenses" type="button" data-i18n="Edit tenses">Edit tenses</button><button id="editPronouns" type="button" data-i18n="Edit pronouns">Edit pronouns</button></div></section>
+<section class="settings-section"><h3 data-i18n="Writing">Writing</h3><label class="settings-switch"><span data-i18n="Show German character keyboard">Show German character keyboard</span><input checked id="settingKeyboard" type="checkbox"></label><label class="settings-switch"><span data-i18n="Large answer text">Large answer text</span><input id="settingLargeText" type="checkbox"></label></section>
+<section class="settings-section">
+<h3 data-i18n="Help &amp; feedback">Help &amp; feedback</h3>
+<p data-i18n="Found a problem with a verb, translation or the website?">Found a problem with a verb, translation or the website?</p>
+<button class="settings-reset" id="openBugReport" type="button" data-i18n="Report a bug">Report a bug</button>
+</section>
+<section class="settings-section"><h3 data-i18n="Preferences">Preferences</h3><button class="settings-reset" id="resetSettings" type="button" data-i18n="Restore default settings">Restore default settings</button></section>
+</div>
+</aside>
+<main class="app">
+<header class="site-header">
+<div aria-hidden="true" class="brand-mark">DE</div>
+<div class="header-title">
+<p class="eyebrow" data-i18n="YOUR GERMAN STUDY NOTEBOOK">YOUR GERMAN STUDY NOTEBOOK</p>
+<h1 data-i18n="German Trainer">German Trainer</h1>
+<p class="header-subtitle" data-i18n="A little practice every day makes progress.">A little practice every day makes progress.</p>
+</div>
+<svg class="header-botanical" viewBox="0 0 110 76" fill="none" aria-hidden="true" focusable="false"><g stroke="#78816b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 72Q41 39 48 5M31 48Q16 39 9 23M39 29Q55 17 66 13M22 62Q46 60 67 39"/><path fill="#d3dccb" d="M31 48Q10 48 9 23Q29 27 31 48ZM39 29Q44 8 66 13Q58 28 39 29ZM48 5Q62 14 47 22Q38 13 48 5ZM22 62Q42 42 67 39Q58 63 22 62Z"/><path d="M77 72h27M78 67 105 66 104 56 76 57 78 67ZM81 56 103 55 101 45 79 45Z"/><path fill="#ead6cd" d="M82 44Q80 31 79 25L98 24 96 42Q90 48 82 44Z"/><path d="M98 28q12-1 8 8-3 4-9 4M86 32q2-4 4 0 3-4 5 0-2 4-5 6-3-2-4-6"/></g></svg><div class="header-actions"><label aria-label="Quick language selection" class="header-language" data-i18n-aria-label="Quick language selection"><svg aria-hidden="true" class="header-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M21 11.4c.2 5.7-4 9.7-9.5 9.5S2.9 17 3 11.5 7.3 2.8 12.4 3s8.4 3.6 8.6 8.4Z M12.4 3c-5.3 4.7-5.7 12.8-.9 17.9M12.4 3c5.2 5 5.1 12.3-.9 17.9M3.3 11.7q8.8 1 17.4-.3"></path></svg><select aria-label="Language" id="quickLanguage" data-i18n-aria-label="Language"><option value="en">EN</option><option value="ar">AR</option><option value="kab">KAB</option><option value="fr">FR</option><option value="de">DE</option><option value="es">ES</option><option value="it">IT</option><option value="pt">PT</option><option value="tr">TR</option><option value="nl">NL</option><option value="ru">RU</option></select></label>
+<button aria-controls="settingsPanel" aria-expanded="false" aria-label="Open settings" class="settings-trigger" id="openSettings" type="button" data-i18n-aria-label="Open settings"><svg aria-hidden="true" class="header-icon menu-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6.3q8-.5 16-.3M4.2 12.3q8-.5 15.6-.2M3.9 18q8 .4 16.2-.3"></path></svg></button></div>
+</header>
+<aside class="ad-rail ad-rail-left" aria-label="Advertisements" data-ad-area hidden><p class="ad-label" data-i18n="Advertisement">Advertisement</p><div class="ad-unit ad-160x600" data-ad-key="630c43e4aa4957a3e48fd237858f712a" data-ad-width="160" data-ad-height="600"></div></aside>
+<aside class="ad-rail ad-rail-right" aria-label="Advertisements" data-ad-area hidden><p class="ad-label" data-i18n="Advertisement">Advertisement</p><div class="ad-unit ad-160x300" data-ad-key="963866e0da57bcbcf11524ec92cf2f54" data-ad-width="160" data-ad-height="300"></div></aside>
+<section class="page" id="page1">
+<section aria-labelledby="studyDashboardTitle" class="study-dashboard">
+<div class="section-heading dashboard-heading">
+<div><p class="eyebrow" data-i18n="YOUR PROGRESS">YOUR PROGRESS</p><h3 id="studyDashboardTitle" data-i18n="Study dashboard">Study dashboard</h3></div>
+<div class="dashboard-reward-actions"><button id="openRewards" class="reward-chip" type="button" aria-haspopup="dialog" aria-controls="competition" aria-expanded="false" aria-label="Rewards" data-i18n-aria-label="Rewards"><span id="dashboardRewardAvatar" aria-hidden="true">📚</span> <span aria-hidden="true">💎</span> <strong id="dashboardGems">0</strong></button><span class="dashboard-status"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.2 2.5c.7 4.5 6.8 7 6.6 12.2-.2 4-2.9 6.7-6.9 6.6-4.3-.2-7-3.1-6.7-7 .2-2.9 2.5-4.8 3.7-7.1-.1 2.5 1 4.2 2.1 4.8 1.8-3 .8-5.5 1.2-9.5Z M9.6 20q-2.2-3.5 2.7-7.7 4 5.2 1.7 8"/></svg><span data-i18n="Streak">Streak</span> · <b id="streakCount">0</b> <span data-i18n="days">days</span></span></div>
+</div>
+<button class="dashboard-competition" id="openLeague" type="button" aria-haspopup="dialog" aria-controls="competition" aria-expanded="false">
+<span class="dashboard-league-identity"><span class="dashboard-league-emblem" id="dashboardLeagueEmblem" aria-hidden="true">🥉</span><span class="dashboard-league-copy"><strong id="dashboardLeagueTitle">Bronze League</strong><small id="dashboardLeagueStatus"></small></span></span>
+<span class="dashboard-league-stat"><small data-i18n="Rank">Rank</small><strong id="dashboardLeagueRank">—</strong></span>
+<span class="dashboard-league-stat"><small data-i18n="Weekly XP">Weekly XP</small><strong id="dashboardLeagueXP">0 XP</strong></span>
+<span class="dashboard-league-stat dashboard-quest-stat"><small data-i18n="Daily quests">Daily quests</small><strong id="dashboardLeagueQuests">0/3</strong><progress id="dashboardQuestMeter" value="0" max="3" aria-label="Daily quests" data-i18n-aria-label="Daily quests"></progress></span>
+<span class="dashboard-league-arrow" aria-hidden="true">›</span>
+<span class="dashboard-league-foot"><span id="dashboardLeagueTarget"></span><span id="dashboardLeagueTime"></span></span>
+</button>
+<button type="button" id="openSeasonal" class="seasonal-strip" hidden aria-haspopup="dialog" aria-controls="seasonalDialog" aria-expanded="false"><span id="seasonalIcon" class="seasonal-icon" aria-hidden="true">🌍</span><span class="seasonal-copy"><strong id="seasonalHeadline">World events</strong><small id="seasonalSubtitle"></small></span><span id="seasonalCount" class="seasonal-meta"></span><span aria-hidden="true">›</span></button>
+<div class="skill-summaries"><button type="button" class="skill-summary" data-open-skill="verbs"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3.5Q12 3 19 4L19.3 20.2Q12 19.6 5 20.5Z M7.5 3.7 7.3 20 M3 7h3M3 11h3M3 15h3"/><path d="m10 8 6 .1M10 11.5h5M10 15h3"/><path d="m16 14 1.5 1.5 3-4" stroke-width="1.1"/></svg><strong data-i18n="Verb practice">Verb practice</strong><span class="summary-arrow" aria-hidden="true">→</span><span class="skill-count" id="summary-verbs"></span><progress id="meter-verbs" aria-label="Verb practice" data-i18n-aria-label="Verb practice" value="0" max="1"></progress></button>
+<button type="button" class="skill-summary" data-open-skill="translate"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5Q3 3.5 5 3.5L15 3.8Q17 3.8 17 5.5L17 11Q17 13 15 13L9 13.2 5.5 16 5.8 13 5 13Q3 13 3 11Z M9.5 16.5Q9.7 18 11 18L15 18 19.5 21 19 18Q21 18 21 16L21 10Q21 8.5 19 8.5"/><path d="m6 10 2.5-4.2L11 10M7 8.4h3M13 6.4h2M13 9h2"/></svg><strong data-i18n="Translate">Translate</strong><span class="summary-arrow" aria-hidden="true">→</span><span class="skill-count" id="summary-translate"></span><progress id="meter-translate" aria-label="Translate" data-i18n-aria-label="Translate" value="0" max="1"></progress></button>
+<button type="button" class="skill-summary" data-open-skill="speak"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5.5Q7.8 4 12 7Q16.1 3.8 21 5.5L20.5 18Q16 16.8 12 20Q8 17 3.2 18.5Z M12 7v13M5.7 9q2.2-.2 4 1M5.7 12.2q2.3-.1 4 1M14.5 10q2-1.2 4-.9M14.5 13q2-1.1 4-.8"/><path d="M20 2.8 21.8 1.7M16.7 2l.4-1.4"/></svg><strong data-i18n="Read aloud">Read aloud</strong><span class="summary-arrow" aria-hidden="true">→</span><span class="skill-count" id="summary-speak"></span><progress id="meter-speak" aria-label="Read aloud" data-i18n-aria-label="Read aloud" value="0" max="1"></progress></button>
+<button type="button" class="skill-summary" data-open-skill="diktat"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4.4 15.6 4 15.5 7 M15.5 17.8v2.5L4 20 4 4.4 M6.8 8.1h5M6.8 11.5h3.2M6.8 15h2.5"/><path d="m10 17.5 1.4-4.2 7.5-9 2.2 2.1-7.5 9.2L10 17.5ZM17.4 6.1l2.3 2M11.5 13.2l2.2 2.2"/></svg><strong data-i18n="Diktat">Dictation</strong><span class="summary-arrow" aria-hidden="true">→</span><span class="skill-count" id="summary-diktat"></span><progress id="meter-diktat" aria-label="Dictation" data-i18n-aria-label="Diktat" value="0" max="1"></progress></button>
+</div>
+<div aria-label="Quick study actions" class="quick-study-actions">
+<button class="study-action primary-action" id="startRandomQuiz" type="button"><span class="action-icon" aria-hidden="true">↻</span><span><strong data-i18n="Random quiz">Random quiz</strong><small data-i18n="3 random verbs">3 random verbs</small></span></button>
+<button class="study-action" id="challengeFriendsHome" type="button"><span class="action-icon" aria-hidden="true"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 7.2c0 2.1-1.4 3.7-3.4 3.7s-3.5-1.6-3.5-3.7 1.5-3.6 3.5-3.6S11 5.1 11 7.2ZM1.8 20v-2q.2-5 5.8-5t5.9 5v2M15.8 5q3.5 0 3.5 3.5t-3.5 3.5M15.5 14q6.3-.2 6.4 5.8"/><path d="M13 2.5 14.4 1 15.8 2.5"/></svg></span><span><strong data-i18n="Challenge friends">Challenge friends</strong></span></button>
+<button class="study-action" id="shareProgress" type="button"><span class="action-icon" aria-hidden="true">↗</span><span><strong data-i18n="Share progress">Share progress</strong></span></button>
+</div>
+<dialog aria-labelledby="leaderboardTitle" class="league-section league-dialog" id="competition">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="WEEKLY COMPETITION">WEEKLY COMPETITION</p><h3 id="leaderboardTitle" data-i18n="Study leagues">Study leagues</h3></div><div class="league-dialog-actions"><span class="league-clock" id="leagueTime"></span><button type="button" id="closeLeague" class="league-close" aria-label="Close" data-i18n-aria-label="Close" autofocus>×</button></div></div><div class="league-switch" aria-label="Competition and rewards"><button type="button" id="showRankings" aria-pressed="true" data-i18n="Study leagues">Study leagues</button><button type="button" id="showRewards" aria-pressed="false" data-i18n="Rewards">Rewards</button></div><div class="league-dialog-body"><div id="rankingsView">
+<div class="league-hero"><div class="league-emblem" aria-hidden="true">🏆</div><div><span class="league-tag" id="leaderboardStatus"></span><h3 id="leagueTitle">Bronze League</h3><p id="leagueTarget"></p></div></div>
+<div id="leagueTierTrack" class="league-tier-track" aria-label="League tiers"></div>
+<div class="league-metrics"><div><small data-i18n="Weekly XP">Weekly XP</small><strong id="leagueXP">0 XP</strong></div><div><small data-i18n="Rank">Rank</small><strong id="leagueRank">—</strong></div><div><small data-i18n="League wins">League wins</small><strong id="leagueWins">0</strong></div><div><small data-i18n="Lifetime XP">Lifetime XP</small><strong id="leagueTotal">0 XP</strong></div></div>
+<div class="league-layout"><div class="league-quests"><h4 data-i18n="Daily quests">Daily quests</h4><p id="leagueDaily"></p><div id="leagueWeekDays" class="league-week-days" aria-label="Personal activity this week"></div><div id="leagueQuests"></div><p class="league-muted" data-i18n="New quests at midnight UTC. Earn XP for correct answers in all four skills.">New quests at midnight UTC. Earn XP for correct answers in all four skills.</p><a class="league-practice-link" href="#learningModesTitle" data-i18n="Practise now">Practise now</a></div><div class="league-board"><h4 data-i18n="Weekly rankings">Weekly rankings</h4><p class="league-muted" data-i18n="Top third moves up (up to 3 players); bottom 2 move down in groups of 5+.">Top third moves up (up to 3 players); bottom 2 move down in groups of 5+.</p><ol class="leaderboard-list" id="leaderboardList"></ol><p id="leagueLast" class="league-muted"></p></div></div>
+<div class="league-footer"><div class="leaderboard-name-row"><label for="leaderboardName" data-i18n="Player name">Player name</label><input class="custom-input" id="leaderboardName" maxlength="24" placeholder="Your name" data-i18n-placeholder="Your name"><button id="leagueJoin" type="button" hidden data-i18n="Join live league">Join live league</button><button id="leagueLeave" type="button" class="secondary" hidden data-i18n="Disconnect">Disconnect</button></div><p id="leagueConnection" class="league-muted"></p><details><summary data-i18n="How XP works">How XP works</summary><p class="league-muted" data-i18n="Correct verb form: 2 XP · correct translation: 10 XP · completed reading: 12 XP · correct dictation: 10 XP. Each item earns XP once per UTC day, up to 200 practice XP plus quest bonuses. Rankings reset weekly; lifetime XP stays. Custom verbs earn solo XP only.">Correct verb form: 2 XP · correct translation: 10 XP · completed reading: 12 XP · correct dictation: 10 XP. Each item earns XP once per UTC day, up to 200 practice XP plus quest bonuses. Rankings reset weekly; lifetime XP stays. Custom verbs earn solo XP only.</p></details></div>
+</div><section id="rewardsView" hidden aria-labelledby="rewardsTitle">
+<div class="reward-hero"><div><p class="eyebrow" data-i18n="YOUR REWARDS">YOUR REWARDS</p><h3 id="rewardsTitle" data-i18n="Reward collection">Reward collection</h3><p class="league-muted" data-i18n="Earn gems by practising. Unlock avatars without affecting your rank.">Earn gems by practising. Unlock avatars without affecting your rank.</p></div><div class="reward-balance"><span aria-hidden="true">💎</span><strong id="rewardGems">0</strong><small data-i18n="Gems">Gems</small></div></div>
+<div class="reward-earn"><div><strong>+5 💎</strong><span data-i18n="First correct activity each day">First correct activity each day</span><small id="rewardDailyStatus"></small></div><div><strong>+15 💎</strong><span data-i18n="Finish all daily quests">Finish all daily quests</span><small id="rewardQuestStatus"></small></div><div><strong>80 / 40 / 20 💎</strong><span data-i18n="Weekly podium: 1st / 2nd / 3rd">Weekly podium: 1st / 2nd / 3rd</span><small data-i18n="Paid after the weekly reset">Paid after the weekly reset</small></div></div>
+<h4 data-i18n="Avatar shop">Avatar shop</h4><div id="rewardShop" class="reward-grid"></div><p class="league-muted" id="rewardFeedback" role="status" aria-live="polite"></p>
+<h4 data-i18n="Cultural passport">Cultural passport</h4><div id="seasonalStamps" class="reward-grid"></div><h4 data-i18n="Achievement badges">Achievement badges</h4><div id="rewardBadges" class="reward-grid"></div><p class="league-muted" data-i18n="Solo prizes are separate from live prizes. Live podium prizes require at least three active players. Rewards and avatars are saved on this device.">Solo prizes are separate from live prizes. Live podium prizes require at least three active players. Rewards and avatars are saved on this device.</p>
+</section></div></dialog>
+<dialog id="seasonalDialog" class="league-section league-dialog seasonal-dialog" aria-labelledby="seasonalTitle"><div id="seasonBurst" class="season-burst" aria-hidden="true"></div><div class="section-heading"><div><p class="eyebrow" data-i18n="CULTURAL PASSPORT">CULTURAL PASSPORT</p><h3 id="seasonalTitle" data-i18n="World events">World events</h3></div><div class="seasonal-header-actions"><button id="seasonalSound" class="seasonal-sound" type="button" aria-pressed="true" aria-label="Mute celebration sounds">♪</button><button id="seasonalClose" class="league-close" type="button" data-i18n-aria-label="Close" aria-label="Close" autofocus>×</button></div></div><div class="league-dialog-body"><p class="league-muted" data-i18n="Read the German text and return each day for a new quiz and a daily prize. A bigger prize awaits on the last day. Dates are learning windows, not official observance dates.">Read the German text and return each day for a new quiz and a daily prize. A bigger prize awaits on the last day. Dates are learning windows, not official observance dates.</p><div id="seasonalList"></div><section id="seasonalExercise" hidden><button id="seasonalBack" type="button" class="seasonal-back" data-i18n="Back to events">Back to events</button><h4 id="seasonalEventTitle"></h4><p id="seasonalRegion" class="league-muted"></p><div id="seasonalJourney" class="seasonal-journey" aria-label="Event days" data-i18n-aria-label="Event days"></div><p id="seasonalPrize" class="seasonal-prize"></p><p id="seasonalDescription" lang="de"></p><p id="seasonalProgress" class="seasonal-meta"></p><div id="seasonalQuestions" lang="de"></div><p id="seasonalFeedback" role="status" aria-live="polite" tabindex="-1"></p></section></div></dialog>
+</section>
+<section class="practice-notebook" aria-labelledby="learningModesTitle">
+<div class="practice-hero"><h2 id="learningModesTitle" tabindex="-1" data-i18n="What do you want to practise?">What do you want to practise?</h2><p data-i18n="Choose a skill first, then choose your German level.">Choose a skill first, then choose your German level.</p></div>
+<div class="page-markers" role="tablist" aria-labelledby="learningModesTitle">
+<button class="learning-mode active" id="marker-verbs" role="tab" aria-controls="verbPracticeChooser" aria-selected="true" tabindex="0" data-mode="verbs" type="button"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 3.5Q12 3 19 4L19.3 20.2Q12 19.6 5 20.5Z M7.5 3.7 7.3 20 M3 7h3M3 11h3M3 15h3"/><path d="m10 8 6 .1M10 11.5h5M10 15h3"/><path d="m16 14 1.5 1.5 3-4" stroke-width="1.1"/></svg><strong data-i18n="Verb practice">Verb practice</strong></button>
+<button class="learning-mode" id="marker-translate" role="tab" aria-controls="translationPractice" aria-selected="false" tabindex="-1" data-mode="translate" type="button"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5Q3 3.5 5 3.5L15 3.8Q17 3.8 17 5.5L17 11Q17 13 15 13L9 13.2 5.5 16 5.8 13 5 13Q3 13 3 11Z M9.5 16.5Q9.7 18 11 18L15 18 19.5 21 19 18Q21 18 21 16L21 10Q21 8.5 19 8.5"/><path d="m6 10 2.5-4.2L11 10M7 8.4h3M13 6.4h2M13 9h2"/></svg><strong data-i18n="Translate">Translate</strong></button>
+<button class="learning-mode" id="marker-speak" role="tab" aria-controls="readingPractice" aria-selected="false" tabindex="-1" data-mode="speak" type="button"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 5.5Q7.8 4 12 7Q16.1 3.8 21 5.5L20.5 18Q16 16.8 12 20Q8 17 3.2 18.5Z M12 7v13M5.7 9q2.2-.2 4 1M5.7 12.2q2.3-.1 4 1M14.5 10q2-1.2 4-.9M14.5 13q2-1.1 4-.8"/><path d="M20 2.8 21.8 1.7M16.7 2l.4-1.4"/></svg><strong data-i18n="Read aloud">Read aloud</strong></button>
+<button class="learning-mode" id="marker-diktat" role="tab" aria-controls="dictationPractice" aria-selected="false" tabindex="-1" data-mode="diktat" type="button"><svg class="paper-doodle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 4.4 15.6 4 15.5 7 M15.5 17.8v2.5L4 20 4 4.4 M6.8 8.1h5M6.8 11.5h3.2M6.8 15h2.5"/><path d="m10 17.5 1.4-4.2 7.5-9 2.2 2.1-7.5 9.2L10 17.5ZM17.4 6.1l2.3 2M11.5 13.2l2.2 2.2"/></svg><strong data-i18n="Diktat">Dictation</strong></button>
+</div>
+<div class="notebook-paper">
+<div class="skill-level-block mode-level-block" id="practiceLevelPicker"><h3 id="levelPickerTitle" data-i18n="Choose your level">Choose your level</h3><div class="skill-levels" role="group" aria-labelledby="levelPickerTitle">
+<button class="mode-level active" data-level="A1">A1</button><button class="mode-level" data-level="A2">A2</button><button class="mode-level" data-level="B1">B1</button><button class="mode-level" data-level="B2">B2</button><button class="mode-level" data-level="C1">C1</button><button class="mode-level" data-level="C2">C2</button>
+</div></div>
+<div class="exercise-pages">
+<section class="translation-practice hidden" id="translationPractice" role="tabpanel" aria-labelledby="marker-translate" tabindex="0">
+<div class="translation-card">
+<div class="translation-card-head"><div><span class="feature-kicker" id="translationType" data-i18n="Daily phrase">Daily phrase</span><h3 id="translationTitle" data-i18n="Translate into German">Translate into German</h3></div><span class="translation-level" id="translationLevel">A1</span></div>
+<p class="translation-source" id="translationSource"></p>
+<div class="translation-writing-wrap"><div class="copybook-sheet translation-copybook"><span class="copybook-margin" aria-hidden="true"></span><textarea id="translationAnswer" dir="ltr" lang="de-DE" rows="8" placeholder="Write your German translation…" data-i18n-placeholder="Write your German translation…"></textarea><div class="teacher-inline-review hidden" id="translationInlineReview" tabindex="0" role="button" aria-label="Edit your translation" data-i18n-aria-label="Edit your translation"><div class="teacher-corrected-line" id="translationCorrected" dir="ltr" lang="de-DE"></div></div><div class="teacher-paper-feedback hidden" id="translationFeedback" aria-live="polite"><div id="translationMistakes" class="teacher-notes"></div><div class="natural-german teacher-natural" id="naturalGermanBlock"><span data-i18n="How a German would say it">How a German would say it</span><strong id="translationExpected" dir="ltr" lang="de-DE"></strong><p id="translationTip"></p></div><div class="teacher-encouragement" id="translationEncouragement"></div></div></div><div class="translation-umlauts" aria-label="German characters" data-i18n-aria-label="German characters"><button type="button" data-char="ä">ä</button><button type="button" data-char="ö">ö</button><button type="button" data-char="ü">ü</button><button type="button" data-char="ß">ß</button><button type="button" data-char="Ä">Ä</button><button type="button" data-char="Ö">Ö</button><button type="button" data-char="Ü">Ü</button></div></div>
+<div class="translation-actions"><button id="voiceAnswer" class="voice-answer" type="button" data-i18n="🎙 Speak answer">🎙 Speak answer</button><button id="checkTranslation" type="button" data-i18n="Check my German">Check my German</button><button id="nextTranslation" class="secondary" type="button" data-i18n="Next">Next</button></div>
+<p class="voice-status" id="voiceStatus" aria-live="polite"></p></div></section>
+<section class="reading-practice hidden" id="readingPractice" role="tabpanel" aria-labelledby="marker-speak" tabindex="0">
+<div class="translation-card reading-card"><div class="translation-card-head"><div><span class="feature-kicker" data-i18n="READ ALOUD">READ ALOUD</span><h3 id="readingTitle" data-i18n="Read this German text">Read this German text</h3></div><span class="translation-level" id="readingLevel">A1</span></div>
+<div class="reading-stage"><div class="reading-paper"><p class="reading-text karaoke-text" id="readingText" dir="ltr" lang="de-DE"></p><div id="readingEncouragement" class="handwritten-motivation translation-motivation reading-motivation hidden" aria-live="polite" lang=""></div></div></div>
+<div class="translation-actions"><button id="listenReading" class="secondary" type="button" data-i18n="🔊 Hear it">🔊 Hear it</button><button id="startReading" class="voice-answer" type="button" data-i18n="🎙 Speak">🎙 Speak</button><button id="redoReading" class="secondary" type="button" data-i18n="↻ Redo">↻ Redo</button><button id="nextReading" class="secondary" type="button" data-i18n="Next text">Next text</button></div>
+<p class="voice-status" id="readingStatus" aria-live="polite"></p><p class="voice-status audio-voice-indicator" id="readingAudioVoice" aria-live="polite" hidden></p><div class="reading-feedback hidden" id="readingFeedback"><span data-i18n="Pronunciation review">Pronunciation review</span><p id="readingTranscript"></p><div id="readingWords" class="reading-words"></div><p class="muted" data-i18n="Highlighted words were missed or heard differently. Tap a word to hear its German pronunciation.">Highlighted words were missed or heard differently. Tap a word to hear its German pronunciation.</p></div>
+</div></section>
+<section class="hidden" id="dictationPractice" role="tabpanel" aria-labelledby="marker-diktat" tabindex="0">
+<div class="translation-card dictation-card"><div class="translation-card-head"><div><span class="feature-kicker" data-i18n="Diktat">Dictation</span><h3 data-i18n="Listen and write in German">Listen and write in German</h3></div><span class="translation-level" id="dictationLevel">A1</span></div>
+<div id="dictationLibrary" class="dictation-library">
+<div class="dictation-library-head"><h4 id="dictationLibraryTitle" tabindex="-1" data-i18n="Choose a passage">Choose a passage</h4><span id="dictationPosition" aria-live="polite"></span></div>
+<ol id="dictationList" class="dictation-list" aria-labelledby="dictationLibraryTitle"></ol>
+</div>
+<div id="dictationExercise" class="hidden">
+<div class="dictation-exercise-head"><button id="dictationBack" type="button" class="secondary" data-i18n="← Back to texts">← Back to texts</button><span id="dictationTextMeta"></span></div>
+<h4 id="dictationTextTitle" tabindex="-1" lang="de" dir="ltr"></h4>
+<div class="dictation-audio"><div class="dictation-listen"><button id="listenDictation" class="secondary" type="button" data-i18n="🔊 Hear full text">🔊 Hear full text</button></div>
+<div class="dictation-segment"><span id="dictationPart" aria-live="polite"></span><button id="dictationPrevPart" type="button" class="secondary" aria-label="Previous sentence" data-i18n-aria-label="Previous sentence">←</button><button id="dictationPlayPart" type="button" data-i18n="▶ Hear sentence">▶ Hear sentence</button><button id="dictationNextPart" type="button" class="secondary" aria-label="Next sentence" data-i18n-aria-label="Next sentence">→</button></div><p id="dictationStatus" class="voice-status" aria-live="polite"></p></div>
+<div class="dictation-writing-wrap">
+<label class="dictation-label" for="dictationAnswer" data-i18n="Write exactly what you hear, including capitals and punctuation.">Write exactly what you hear, including capitals and punctuation.</label>
+<div class="dictation-letters" role="group" aria-label="German characters" data-i18n-aria-label="German characters" dir="ltr"><div class="dictation-key-group"><button type="button" data-char="ä">ä</button><button type="button" data-char="ö">ö</button><button type="button" data-char="ü">ü</button><button type="button" data-char="ß">ß</button></div><div class="dictation-key-group"><button type="button" data-char="Ä">Ä</button><button type="button" data-char="Ö">Ö</button><button type="button" data-char="Ü">Ü</button></div></div>
+<div id="dictationPaper" class="copybook-sheet translation-copybook dictation-paper"><span class="copybook-margin" aria-hidden="true"></span><textarea id="dictationAnswer" lang="de-DE" dir="ltr" rows="6" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" maxlength="4000" data-i18n-placeholder="Write your answer" placeholder="Write your answer"></textarea><div id="dictationReview" class="teacher-inline-review hidden" tabindex="0" role="button" aria-label="Edit your dictation" data-i18n-aria-label="Edit your dictation"><div id="dictationCorrection" class="teacher-corrected-line" lang="de-DE" dir="ltr"></div></div><div id="dictationFeedback" class="teacher-paper-feedback hidden" aria-live="polite"><p id="dictationResult"></p><button id="dictationEdit" class="secondary" type="button" data-i18n="Edit my answer">Edit my answer</button><details id="dictationNotes"><summary data-i18n="Correction details">Correction details</summary><ol id="dictationMistakes" class="teacher-explanation-list"></ol></details></div><div id="dictationEncouragement" class="handwritten-motivation translation-motivation reading-motivation hidden" aria-live="polite"></div></div>
+</div>
+<div class="translation-actions"><button id="checkDictation" type="button" data-i18n="Check my German">Check my German</button><button id="redoDictation" type="button" class="secondary" data-i18n="↻ Redo">↻ Redo</button></div>
+</div></div></section>
+<div id="verbPracticeChooser" role="tabpanel" aria-labelledby="marker-verbs" tabindex="0">
+<div class="section-heading"><div><p class="eyebrow" data-i18n="YOUR VOCABULARY">YOUR VOCABULARY</p><h3 data-i18n="Available verbs">Available verbs</h3></div><span class="hint" data-i18n="Select the verbs you want to practise">Select the verbs you want to practise</span></div>
+<div class="verb-list" id="verbList"></div><div aria-label="Your saved verb lists" id="customLists" data-i18n-aria-label="Your saved verb lists"></div><button class="secondary" id="addList" data-i18n="＋ Create my own list">＋ Create my own list</button>
+<div class="custom-list-form hidden" id="customListForm"><input class="custom-input" id="customListName" placeholder="Enter your list name" data-i18n-placeholder="Enter your list name"><button id="createList" data-i18n="Create list">Create list</button><button class="remove" id="cancelCreateList" data-i18n="Cancel">Cancel</button></div><button class="main-btn" id="toPage2"><span data-i18n="Continue">Continue </span><span>→</span></button>
+</div>
+</div></div></section>
+<div class="friend-challenge-banner hidden" id="friendChallengeBanner" role="status">
+<div><strong data-i18n="Friend challenge received">Friend challenge received</strong><span id="friendChallengeText" data-i18n="A friend challenged you to a German verb quiz.">A friend challenged you to a German verb quiz.</span></div>
+<button id="startFriendChallenge" type="button" data-i18n="Start challenge">Start challenge</button>
+</div><section class="ad-units ad-between" aria-label="Advertisements" data-ad-area hidden>
+  <p class="ad-label" data-i18n="Advertisement">Advertisement</p>
+  <div class="ad-unit ad-728x90" data-ad-key="bda91ec82cdf723b1987f4a3bcb2ded9" data-ad-width="728" data-ad-height="90"></div>
+  <div class="ad-unit ad-320x50" data-ad-key="5ac4038d5c0323ce5256f7b6e97a1ce0" data-ad-width="320" data-ad-height="50"></div>
+</section><section aria-labelledby="seoGuideTitle" class="seo-guide">
+<div class="section-heading"><div><p class="eyebrow">GERMAN LEARNING GUIDE</p><h3 id="seoGuideTitle">German from A1 to C2</h3></div></div>
+<p class="seo-intro">Build German step by step with vocabulary, grammar, translation, writing and speaking practice for every CEFR level.</p>
+<div class="seo-level-grid">
+<article><strong>A1</strong><p data-i18n="Master high-frequency verbs in the present tense and essential forms such as sein, haben and werden.">Master high-frequency verbs in the present tense and essential forms such as sein, haben and werden.</p><span><b data-i18n="Example:">Example:</b> ich bin · du hast · er geht</span></article>
+<article><strong>A2</strong><p data-i18n="Practise common irregular verbs, Perfekt and verbs used in everyday conversations.">Practise common irregular verbs, Perfekt and verbs used in everyday conversations.</p><span><b data-i18n="Example:">Example:</b> ich kannte · du hast geholfen</span></article>
+<article><strong>B1</strong><p data-i18n="Work with separable verbs, narrative past forms and a wider range of irregular patterns.">Work with separable verbs, narrative past forms and a wider range of irregular patterns.</p><span><b data-i18n="Example:">Example:</b> ich rufe an · wir sind angekommen</span></article>
+<article><strong>B2</strong><p data-i18n="Strengthen formal and abstract verbs while controlling compound tenses and subordinate-clause vocabulary.">Strengthen formal and abstract verbs while controlling compound tenses and subordinate-clause vocabulary.</p><span><b data-i18n="Example:">Example:</b> sie übernimmt · wir haben beigetragen</span></article>
+<article><strong>C1</strong><p data-i18n="Practise precise academic and professional verbs, including complex prefixes and advanced mood forms.">Practise precise academic and professional verbs, including complex prefixes and advanced mood forms.</p><span><b data-i18n="Example:">Example:</b> er gewährleistet · sie widerspräche</span></article>
+<article><strong>C2</strong><p data-i18n="Refine rare, idiomatic and highly nuanced verbs used in sophisticated written and spoken German.">Refine rare, idiomatic and highly nuanced verbs used in sophisticated written and spoken German.</p><span><b data-i18n="Example:">Example:</b> es obliegt · sie bekräftigten</span></article>
+</div>
+</section>
+<section class="ad-units ad-footer" aria-label="Advertisements" data-ad-area hidden>
+  <p class="ad-label" data-i18n="Advertisement">Advertisement</p>
+  <div class="ad-unit ad-468x60" data-ad-key="d7ac45290e5d24f5265d3f74aa5321c4" data-ad-width="468" data-ad-height="60"></div>
+  <div class="ad-unit ad-300x250" data-ad-key="b21d666f38b3e8951ace4b11749a5d57" data-ad-width="300" data-ad-height="250"></div>
+  <p class="ad-link"><a href="https://araplhn.org/4/37f57d5d7ffa6ef124209073ba37e884" rel="sponsored noopener noreferrer" data-i18n="Sponsored link">Sponsored link</a></p>
+</section>
+
+</section>
+<section class="page hidden" id="customPage">
+<button class="back" data-back-page="1" data-i18n="← Back to lists">← Back to lists</button><button class="back home-nav" data-back-page="1" data-i18n="⌂ Home">⌂ Home</button>
+<div class="step-heading">
+<span class="step-number">✦</span>
+<div><p class="eyebrow" data-i18n="PERSONALISE">PERSONALISE</p><h2 id="customPageTitle" data-i18n="Configure your list">Configure your list</h2></div>
+</div>
+<section aria-label="Practice list manager" class="practice-list-manager hidden" id="practiceListManager" data-i18n-aria-label="Practice list manager">
+<h3 data-i18n="Your Practice list">Your Practice list</h3>
+<p class="muted" data-i18n="Any verb you get wrong is saved here automatically. Add or remove verbs whenever you like.">Any verb you get wrong is saved here automatically. Add or remove verbs whenever you like.</p>
+<label for="practiceVerbInput" data-i18n="Add a verb">Add a verb</label>
+<div class="practice-add-row">
+<input autocomplete="off" class="custom-input" id="practiceVerbInput" list="practiceVerbOptions" placeholder="Search for a German verb" type="text" data-i18n-placeholder="Search for a German verb">
+<datalist id="practiceVerbOptions"></datalist>
+<button id="practiceAddVerb" type="button" data-i18n="＋ Add">＋ Add</button>
+</div>
+<p class="practice-input-message" id="practiceInputMessage" role="status"></p>
+<div aria-label="Saved practice verbs" class="practice-selected-verbs" id="practiceSelectedVerbs" data-i18n-aria-label="Saved practice verbs"></div>
+</section>
+<h3 id="customVerbLevelHeading" data-i18n="Choose verbs from the available levels">Choose verbs from the available levels</h3>
+<p class="muted" id="customVerbCount" data-i18n="0 verbs selected">0 verbs selected</p>
+<div id="customVerbChoices"></div>
+<h3 data-i18n="Choose tenses">Choose tenses</h3>
+<div class="tense-list" id="customTenseChoices"></div>
+<h3 data-i18n="Choose pronouns">Choose pronouns</h3>
+<div class="tense-list" id="customPronounChoices"></div>
+<button class="main-btn" id="startCustomPractice"><span data-i18n="Start practice">Start practice </span><span>→</span></button>
+</section>
+<section class="page hidden" id="page2">
+<button class="back" data-back-page="1" data-i18n="← Back">← Back</button>
+<div class="step-heading">
+<span class="step-number">02</span>
+<div><p class="eyebrow" data-i18n="PRACTICE SETTINGS">PRACTICE SETTINGS</p><h2 data-i18n="Choose your tenses">Choose your tenses</h2></div>
+</div>
+<p class="muted" data-i18n="Choose which German tenses you want to work on.">Choose which German tenses you want to work on.</p>
+<div class="tense-list" id="tenseList"></div>
+<button class="main-btn" id="toPage3"><span data-i18n="Start conjugating">Start conjugating </span><span>→</span></button>
+</section>
+<section class="page hidden" id="page3">
+<button class="back" data-back-page="practice" data-i18n="← Back">← Back</button><button class="back home-nav" data-back-page="1" data-i18n="⌂ Home">⌂ Home</button>
+<div class="step-heading">
+<span class="step-number">03</span>
+<div><p class="eyebrow" data-i18n="YOUR SESSION">YOUR SESSION</p><h2 data-i18n="Conjugation practice">Conjugation practice</h2></div>
+</div>
+<p id="verbProgress"></p>
+<div aria-label="German special characters" class="special-letters" id="specialLetters" data-i18n-aria-label="German special characters">
+<span class="toolbar-label" id="keyboardTitle">German letters</span>
+<div class="keyboard-keys" id="keyboardKeys"></div>
+<button aria-expanded="false" class="keyboard-expand" id="expandKeyboard" type="button">More letters ⌄</button>
+</div>
+<div id="exercise"></div>
+<div class="actions" id="answerActions">
+<button class="secondary voice-answer verb-voice-all" id="verbVoiceAll" type="button" aria-label="Speak" data-i18n="🎙 Speak">🎙 Speak</button>
+<button class="main-btn" id="checkAll" data-i18n="Check answers">Check answers</button>
+<button class="secondary" id="reset" data-i18n="Reset answers">Reset answers</button>
+</div>
+<p class="voice-status verb-voice-status" id="verbVoiceAllStatus" aria-live="polite"></p>
+<div id="result"></div><div aria-live="polite" class="handwritten-motivation hidden" id="handwrittenMotivation"></div>
+<div class="score-share-actions hidden" id="scoreShareActions">
+<button class="secondary" id="shareScore" type="button" data-i18n="Share score">Share score</button>
+<button class="secondary" id="challengeFriends" type="button" data-i18n="Challenge friends">Challenge friends</button>
+</div>
+<div class="verb-navigation hidden" id="verbNavigation">
+<button id="redoVerb" data-i18n="↻ Redo this verb">↻ Redo this verb</button>
+<button id="nextVerb" data-i18n="Next verb →">Next verb →</button>
+</div>
+</section>
+<footer class="site-footer"><span data-i18n="GERMAN TRAINER">GERMAN TRAINER </span><span>·</span> <span data-i18n="Learn at your own pace">Learn at your own pace</span></footer>
+</main>
+<div class="dialog-overlay hidden" id="siteDialog">
+<div aria-labelledby="siteDialogTitle" aria-modal="true" class="site-dialog" role="dialog">
+<div aria-hidden="true" class="dialog-icon">DE</div>
+<h2 id="siteDialogTitle" data-i18n="Message">Message</h2>
+<p id="siteDialogMessage"></p>
+<input autocomplete="off" class="custom-input hidden" id="siteDialogInput">
+<div class="dialog-choices hidden" id="siteDialogChoices"></div>
+<div class="dialog-buttons" id="siteDialogButtons"></div>
+</div>
+</div>
+<div aria-atomic="true" aria-live="polite" class="practice-toast" hidden="" id="practiceToast" role="status"></div>
+<div aria-hidden="true" class="dialog-overlay hidden" id="bugReportDialog">
+<div aria-describedby="bugReportHelp" aria-labelledby="bugReportTitle" aria-modal="true" class="site-dialog bug-report-dialog" role="dialog">
+<div class="bug-report-heading">
+<h2 id="bugReportTitle" data-i18n="Report a bug">Report a bug</h2>
+<button aria-label="Close bug report" class="settings-close" id="closeBugReport" type="button" data-i18n-aria-label="Close bug report">×</button>
+</div>
+<p id="bugReportHelp" data-i18n="Send a bug report directly to the support team without opening an email app.">Send a bug report directly to the support team without opening an email app.</p>
+<form action="https://formsubmit.co/contact@studyzone.tech" id="bugReportForm" method="POST" target="_blank">
+<input id="bugSubject" name="_subject" type="hidden" value="German Trainer — Bug report">
+<input name="_template" type="hidden" value="table">
+<input id="bugCurrentVerb" name="current_verb" type="hidden" value="—">
+<input id="bugCurrentTense" name="current_tense" type="hidden" value="—">
+<input id="bugInterfaceLanguage" name="interface_language" type="hidden" value="en">
+<input id="bugPageUrl" name="page_url" type="hidden" value="">
+<input id="bugReportedAt" name="reported_at" type="hidden" value="">
+<input aria-hidden="true" autocomplete="off" name="_honey" tabindex="-1" type="text" value="" class="report-honey">
+<label for="bugCategory" data-i18n="Type of issue">Type of issue</label>
+<select class="custom-input" id="bugCategory" name="category">
+<option value="Conjugation" data-i18n="Conjugation">Conjugation</option>
+<option value="Translation or pronunciation" data-i18n="Translation or pronunciation">Translation or pronunciation</option>
+<option value="Design or controls" data-i18n="Design or controls">Design or controls</option>
+<option value="Other" data-i18n="Other">Other</option>
+</select>
+<label for="bugDescription" data-i18n="What went wrong?">What went wrong?</label>
+<textarea class="custom-input" id="bugDescription" maxlength="4000" name="message" placeholder="Describe the bug..." required="" rows="4" data-i18n-placeholder="Describe the bug..."></textarea>
+<label for="bugSteps" data-i18n="How can we reproduce it? (optional)">How can we reproduce it? (optional)</label>
+<textarea class="custom-input" id="bugSteps" maxlength="2500" name="steps_to_reproduce" placeholder="Steps to reproduce the problem..." rows="3" data-i18n-placeholder="Steps to reproduce the problem..."></textarea>
+<p class="report-note" data-i18n="Reports include the verb, tense and interface language. Sending opens a FormSubmit confirmation page (no email login required).">Reports include the verb, tense and interface language. Sending opens a FormSubmit confirmation page (no email login required).</p>
+<p aria-live="polite" class="bug-report-status" id="bugReportStatus" role="status"></p>
+<div class="dialog-buttons">
+<button class="secondary" id="copyBugReport" type="button" data-i18n="Copy report">Copy report</button>
+<button class="dialog-ok" id="emailBugReport" type="submit" data-i18n="Send report">Send report</button>
+</div>
+</form>
+</div>
+</div>
+<div class="league-toast" id="leagueToast" role="status" aria-live="polite"></div>
+
+<script src="./js/start.js"></script>
+
+<script src="./js/ads.js" defer></script>
+
+</body>
+</html>
