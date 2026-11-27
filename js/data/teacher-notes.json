@@ -1,0 +1,582 @@
+{
+  "MISTAKE_EXPLANATIONS": {
+    "article": {
+      "en": "The article must match the noun’s gender and the case required by the sentence.",
+      "ar": "يجب أن تتوافق أداة التعريف مع جنس الاسم والحالة الإعرابية التي تتطلبها الجملة.",
+      "kab": "Amagrad ilaq ad yemṣada akked tewsit n yisem d waddad i tesra tefyirt.",
+      "fr": "L’article doit correspondre au genre du nom et au cas exigé par la phrase.",
+      "de": "Der Artikel muss zum Genus des Nomens und zum erforderlichen Kasus passen.",
+      "es": "El artículo debe concordar con el género del sustantivo y el caso que exige la oración.",
+      "it": "L’articolo deve concordare con il genere del sostantivo e con il caso richiesto dalla frase.",
+      "pt": "O artigo deve concordar com o gênero do substantivo e com o caso exigido pela frase.",
+      "tr": "Artikel, ismin cinsiyetiyle ve cümlenin gerektirdiği hâlle uyumlu olmalıdır.",
+      "nl": "Het lidwoord moet passen bij het geslacht van het zelfstandig naamwoord en de vereiste naamval.",
+      "ru": "Артикль должен соответствовать роду существительного и падежу, которого требует предложение."
+    },
+    "adjective": {
+      "en": "The adjective ending changes with the article, gender, number and case.",
+      "ar": "تتغير نهاية الصفة حسب أداة التعريف والجنس والعدد والحالة الإعرابية.",
+      "kab": "Taggara n urbib tettbeddil ilmend n umagrad, tewsit, amḍan d waddad.",
+      "fr": "La terminaison de l’adjectif change selon l’article, le genre, le nombre et le cas.",
+      "de": "Die Adjektivendung richtet sich nach Artikel, Genus, Numerus und Kasus.",
+      "es": "La terminación del adjetivo cambia según el artículo, el género, el número y el caso.",
+      "it": "La desinenza dell’aggettivo cambia in base ad articolo, genere, numero e caso.",
+      "pt": "A terminação do adjetivo muda conforme o artigo, o gênero, o número e o caso.",
+      "tr": "Sıfat eki; artikel, cinsiyet, sayı ve hâle göre değişir.",
+      "nl": "De uitgang van het bijvoeglijk naamwoord verandert met lidwoord, geslacht, getal en naamval.",
+      "ru": "Окончание прилагательного зависит от артикля, рода, числа и падежа."
+    },
+    "capitalization": {
+      "en": "German nouns are capitalized, and the first word of a sentence starts with a capital letter.",
+      "ar": "تُكتب الأسماء في الألمانية بحرف كبير، كما تبدأ الجملة بحرف كبير.",
+      "kab": "Ismawen deg talmanit ttwarun s usekkil ameqqran, am wakken awal amezwaru n tefyirt.",
+      "fr": "Les noms allemands prennent une majuscule, tout comme le premier mot de la phrase.",
+      "de": "Deutsche Nomen und das erste Wort eines Satzes werden großgeschrieben.",
+      "es": "Los sustantivos alemanes y la primera palabra de una oración se escriben con mayúscula.",
+      "it": "In tedesco i sostantivi e la prima parola della frase iniziano con la maiuscola.",
+      "pt": "Em alemão, substantivos e a primeira palavra da frase começam com letra maiúscula.",
+      "tr": "Almancada isimler ve cümlenin ilk kelimesi büyük harfle başlar.",
+      "nl": "Duitse zelfstandige naamwoorden en het eerste woord van een zin krijgen een hoofdletter.",
+      "ru": "В немецком существительные и первое слово предложения пишутся с заглавной буквы."
+    },
+    "spelling": {
+      "en": "This form does not match the intended German word. The correction keeps the prompt’s meaning and the correct German form.",
+      "ar": "هذه الصيغة لا تطابق الكلمة الألمانية المطلوبة. التصحيح يحافظ على معنى العبارة ويستخدم الصيغة الألمانية الصحيحة.",
+      "kab": "Talɣa-a ur temṣada ara akked wawal n talmanit i ilaqen. Aseɣti yeḥrez anamek n tefyirt d talɣa tameɣtut.",
+      "fr": "Cette forme ne correspond pas au mot allemand attendu. La correction conserve le sens de la phrase et la bonne forme allemande.",
+      "de": "Diese Form passt nicht zum gemeinten deutschen Wort. Die Korrektur bewahrt die Bedeutung und verwendet die richtige Form.",
+      "es": "Esta forma no corresponde a la palabra alemana necesaria. La corrección mantiene el significado y usa la forma correcta.",
+      "it": "Questa forma non corrisponde alla parola tedesca richiesta. La correzione mantiene il significato e usa la forma corretta.",
+      "pt": "Esta forma não corresponde à palavra alemã necessária. A correção preserva o sentido e usa a forma correta.",
+      "tr": "Bu biçim, amaçlanan Almanca kelimeye uymuyor. Düzeltme anlamı korur ve doğru Almanca biçimi kullanır.",
+      "nl": "Deze vorm past niet bij het bedoelde Duitse woord. De correctie behoudt de betekenis en gebruikt de juiste Duitse vorm.",
+      "ru": "Эта форма не соответствует нужному немецкому слову. Исправление сохраняет смысл и использует правильную немецкую форму."
+    },
+    "verb": {
+      "en": "The verb form must agree with the subject and the tense used in the given phrase.",
+      "ar": "يجب أن تتوافق صيغة الفعل مع الفاعل والزمن المستخدم في العبارة المعطاة.",
+      "kab": "Talɣa n umyag ilaq ad temṣada akked umeskar d wakud n tefyirt i d-yettunefken.",
+      "fr": "La forme du verbe doit s’accorder avec le sujet et le temps de la phrase donnée.",
+      "de": "Die Verbform muss zum Subjekt und zur Zeitform der vorgegebenen Aussage passen.",
+      "es": "La forma verbal debe concordar con el sujeto y el tiempo de la frase dada.",
+      "it": "La forma verbale deve concordare con il soggetto e con il tempo della frase data.",
+      "pt": "A forma verbal deve concordar com o sujeito e com o tempo da frase dada.",
+      "tr": "Fiil biçimi, özneyle ve verilen ifadedeki zamanla uyumlu olmalıdır.",
+      "nl": "De werkwoordsvorm moet passen bij het onderwerp en de tijd van de gegeven zin.",
+      "ru": "Форма глагола должна соответствовать подлежащему и времени в исходной фразе."
+    },
+    "word_order": {
+      "en": "The words are understandable, but German requires a different word order here.",
+      "ar": "الكلمات مفهومة، لكن ترتيب الكلمات في الألمانية يجب أن يكون مختلفًا هنا.",
+      "kab": "Awalen ttwaferhmen, maca talmanit tesra amizzwer n wawalen yemgaraden dagi.",
+      "fr": "Les mots sont compréhensibles, mais l’allemand exige ici un autre ordre des mots.",
+      "de": "Die Wörter sind verständlich, aber hier braucht das Deutsche eine andere Wortstellung.",
+      "es": "Las palabras se entienden, pero aquí el alemán requiere otro orden de palabras.",
+      "it": "Le parole sono comprensibili, ma qui il tedesco richiede un ordine diverso.",
+      "pt": "As palavras são compreensíveis, mas aqui o alemão exige outra ordem.",
+      "tr": "Kelimeler anlaşılır, ancak Almancada burada farklı bir kelime sırası gerekir.",
+      "nl": "De woorden zijn begrijpelijk, maar het Duits vereist hier een andere woordvolgorde.",
+      "ru": "Слова понятны, но здесь в немецком требуется другой порядок слов."
+    },
+    "preposition_case": {
+      "en": "This preposition requires a particular case, so the following article, pronoun or ending must change.",
+      "ar": "يتطلب حرف الجر هذا حالة إعرابية محددة، لذلك يجب تغيير الأداة أو الضمير أو النهاية التي بعده.",
+      "kab": "Tanzeɣt-a tesra addad amezlay, ihi amagrad, amqim neɣ taggara i d-iteddun ilaq ad ibeddel.",
+      "fr": "Cette préposition exige un cas précis ; l’article, le pronom ou la terminaison qui suit doit donc changer.",
+      "de": "Diese Präposition verlangt einen bestimmten Kasus; deshalb muss sich der folgende Artikel, das Pronomen oder die Endung ändern.",
+      "es": "Esta preposición exige un caso concreto; por eso debe cambiar el artículo, pronombre o terminación siguiente.",
+      "it": "Questa preposizione richiede un caso preciso; quindi l’articolo, il pronome o la desinenza seguente deve cambiare.",
+      "pt": "Esta preposição exige um caso específico; por isso o artigo, pronome ou terminação seguinte deve mudar.",
+      "tr": "Bu edat belirli bir hâl ister; bu yüzden sonraki artikel, zamir veya ek değişmelidir.",
+      "nl": "Dit voorzetsel vereist een bepaalde naamval; daarom moet het volgende lidwoord, voornaamwoord of de uitgang veranderen.",
+      "ru": "Этот предлог требует определённого падежа, поэтому следующий артикль, местоимение или окончание должно измениться."
+    },
+    "agreement": {
+      "en": "These words must agree grammatically in person, number, gender or case.",
+      "ar": "يجب أن تتوافق هذه الكلمات نحويًا في الشخص أو العدد أو الجنس أو الحالة الإعرابية.",
+      "kab": "Awalen-a ilaq ad myemṣadan deg umdan, amḍan, tawsit neɣ addad.",
+      "fr": "Ces mots doivent s’accorder grammaticalement en personne, nombre, genre ou cas.",
+      "de": "Diese Wörter müssen grammatisch in Person, Numerus, Genus oder Kasus übereinstimmen.",
+      "es": "Estas palabras deben concordar gramaticalmente en persona, número, género o caso.",
+      "it": "Queste parole devono concordare grammaticalmente per persona, numero, genere o caso.",
+      "pt": "Estas palavras devem concordar gramaticalmente em pessoa, número, gênero ou caso.",
+      "tr": "Bu kelimeler kişi, sayı, cinsiyet veya hâl bakımından dilbilgisel olarak uyumlu olmalıdır.",
+      "nl": "Deze woorden moeten grammaticaal overeenkomen in persoon, getal, geslacht of naamval.",
+      "ru": "Эти слова должны грамматически согласовываться по лицу, числу, роду или падежу."
+    },
+    "extra_meaning": {
+      "en": "This word adds meaning that is not in the given phrase, so it should be removed.",
+      "ar": "هذه الكلمة تضيف معنى غير موجود في العبارة المعطاة، لذلك يجب حذفها.",
+      "kab": "Awal-a irennu anamek ur nelli ara deg tefyirt i d-yettunefken, ihi ilaq ad yettwakkes.",
+      "fr": "Ce mot ajoute un sens absent de la phrase donnée ; il faut donc le supprimer.",
+      "de": "Dieses Wort fügt eine Bedeutung hinzu, die nicht in der Vorgabe steht, und sollte deshalb entfernt werden.",
+      "es": "Esta palabra añade un significado que no aparece en la frase dada, por eso debe eliminarse.",
+      "it": "Questa parola aggiunge un significato che non è presente nella frase data, quindi va rimossa.",
+      "pt": "Esta palavra acrescenta um significado que não existe na frase dada, por isso deve ser removida.",
+      "tr": "Bu kelime verilen ifadede olmayan bir anlam ekliyor, bu nedenle kaldırılmalıdır.",
+      "nl": "Dit woord voegt betekenis toe die niet in de gegeven zin staat en moet daarom weg.",
+      "ru": "Это слово добавляет смысл, которого нет в исходной фразе, поэтому его нужно убрать."
+    },
+    "missing_meaning": {
+      "en": "A part of the given meaning is missing here, so this German word or phrase needs to be added.",
+      "ar": "جزء من معنى العبارة المعطاة مفقود هنا، لذلك يجب إضافة هذه الكلمة أو العبارة الألمانية.",
+      "kab": "Kra n unamek n tefyirt i d-yettunefken ixuṣ dagi, ihi ilaq ad ternuḍ awal neɣ tafyirt-a n talmanit.",
+      "fr": "Une partie du sens donné manque ici ; il faut donc ajouter ce mot ou groupe de mots allemand.",
+      "de": "Ein Teil der vorgegebenen Bedeutung fehlt hier; deshalb muss dieses deutsche Wort oder diese Wendung ergänzt werden.",
+      "es": "Aquí falta una parte del significado dado, por eso hay que añadir esta palabra o expresión alemana.",
+      "it": "Qui manca una parte del significato dato, quindi bisogna aggiungere questa parola o espressione tedesca.",
+      "pt": "Aqui falta uma parte do significado dado, por isso esta palavra ou expressão alemã deve ser acrescentada.",
+      "tr": "Verilen anlamın bir kısmı burada eksik; bu Almanca kelime veya ifade eklenmelidir.",
+      "nl": "Een deel van de gegeven betekenis ontbreekt hier; daarom moet dit Duitse woord of deze woordgroep worden toegevoegd.",
+      "ru": "Здесь отсутствует часть исходного смысла, поэтому нужно добавить это немецкое слово или выражение."
+    },
+    "punctuation": {
+      "en": "The punctuation must match the sentence type; for example, a question needs a question mark.",
+      "ar": "يجب أن تناسب علامة الترقيم نوع الجملة؛ فالسؤال مثلًا يحتاج إلى علامة استفهام.",
+      "kab": "Isekkilen n unagraw ilaq ad mṣadan akked wanaw n tefyirt; amedya, asteqsi yesra alam n usteqsi.",
+      "fr": "La ponctuation doit correspondre au type de phrase ; par exemple, une question prend un point d’interrogation.",
+      "de": "Die Zeichensetzung muss zur Satzart passen; eine Frage braucht zum Beispiel ein Fragezeichen.",
+      "es": "La puntuación debe corresponder al tipo de oración; por ejemplo, una pregunta necesita signo de interrogación.",
+      "it": "La punteggiatura deve corrispondere al tipo di frase; per esempio, una domanda richiede il punto interrogativo.",
+      "pt": "A pontuação deve corresponder ao tipo de frase; por exemplo, uma pergunta precisa de ponto de interrogação.",
+      "tr": "Noktalama cümle türüne uymalıdır; örneğin bir soru soru işareti gerektirir.",
+      "nl": "De interpunctie moet bij het zinstype passen; een vraag heeft bijvoorbeeld een vraagteken nodig.",
+      "ru": "Пунктуация должна соответствовать типу предложения; например, вопрос требует вопросительного знака."
+    },
+    "meaning": {
+      "en": "This part does not express the same meaning as the given phrase, so it is replaced with wording that does.",
+      "ar": "هذا الجزء لا يعبّر عن نفس معنى العبارة المعطاة، لذلك يُستبدل بصياغة تؤدي المعنى الصحيح.",
+      "kab": "Aḥric-a ur d-yemmal ara yiwen unamek akked tefyirt i d-yettunefken, ihi yettwabeddel s tira i d-yemmalen anamek ameɣtu.",
+      "fr": "Cette partie n’exprime pas le même sens que la phrase donnée ; elle est remplacée par une formulation qui le respecte.",
+      "de": "Dieser Teil drückt nicht dieselbe Bedeutung wie die Vorgabe aus und wird deshalb durch eine passende Formulierung ersetzt.",
+      "es": "Esta parte no expresa el mismo significado que la frase dada, por eso se sustituye por una formulación que sí lo hace.",
+      "it": "Questa parte non esprime lo stesso significato della frase data, quindi viene sostituita con una formulazione corretta.",
+      "pt": "Esta parte não expressa o mesmo significado da frase dada, por isso é substituída por uma formulação que o expressa.",
+      "tr": "Bu bölüm verilen ifadeyle aynı anlamı taşımıyor; bu yüzden doğru anlamı veren bir ifadeyle değiştirilir.",
+      "nl": "Dit deel drukt niet dezelfde betekenis uit als de gegeven zin en wordt daarom vervangen door passende formulering.",
+      "ru": "Эта часть не передаёт тот же смысл, что исходная фраза, поэтому заменяется формулировкой с нужным значением."
+    },
+    "grammar": {
+      "en": "This form is not grammatically correct in this sentence. Use the corrected form shown above.",
+      "ar": "هذه الصيغة غير صحيحة نحويًا في هذه الجملة. استخدم الصيغة المصححة الموضحة أعلاه.",
+      "kab": "Talɣa-a ur tṣeḥḥa ara deg tefyirt-a. Seqdec talɣa tameɣtut i d-yettwaskanen nnig.",
+      "fr": "Cette forme n’est pas grammaticalement correcte dans cette phrase. Utilisez la forme corrigée ci-dessus.",
+      "de": "Diese Form ist in diesem Satz grammatisch nicht korrekt. Verwende die oben gezeigte Korrektur.",
+      "es": "Esta forma no es gramaticalmente correcta en esta oración. Usa la forma corregida que aparece arriba.",
+      "it": "Questa forma non è grammaticalmente corretta nella frase. Usa la forma corretta mostrata sopra.",
+      "pt": "Esta forma não está gramaticalmente correta nesta frase. Use a forma corrigida mostrada acima.",
+      "tr": "Bu biçim bu cümlede dilbilgisel olarak doğru değil. Yukarıda gösterilen düzeltilmiş biçimi kullan.",
+      "nl": "Deze vorm is grammaticaal niet correct in deze zin. Gebruik de gecorrigeerde vorm hierboven.",
+      "ru": "Эта форма грамматически неверна в данном предложении. Используйте исправленную форму выше."
+    },
+    "zero_article": {
+      "en": "No article is used here because the prompt refers to the noun in a general/non-specific sense. An article such as “der/die/das” would add the meaning “the …” and change the translation.",
+      "ar": "لا نستخدم أداة هنا لأن العبارة الأصلية تتحدث عن الاسم بمعنى عام وغير محدد. إضافة der/die/das تعطي معنى «الـ… / the …» وتغيّر معنى الترجمة.",
+      "kab": "Dagi ur nesseqdac ara amagrad, acku tafyirt tamezwarut temmal isem s unamek amatu, mačči d isem yettwafernen. “der/die/das” ad yernu anamek n “the …” yerna ad ibeddel tasuqilt.",
+      "fr": "On n’emploie pas d’article ici, car la phrase source désigne le nom de façon générale/non spécifique. Un article comme « der/die/das » ajouterait le sens de « le/la … » et modifierait la traduction.",
+      "de": "Hier steht kein Artikel, weil die Ausgangsphrase das Nomen allgemein bzw. nicht bestimmt meint. Ein Artikel wie „der/die/das“ würde die Bedeutung „der/die/das …“ hinzufügen und damit die Übersetzung verändern.",
+      "es": "Aquí no se usa artículo porque la frase original se refiere al sustantivo de forma general/no específica. Un artículo como «der/die/das» añadiría el significado de «el/la …» y cambiaría la traducción.",
+      "it": "Qui non si usa l’articolo perché la frase di partenza indica il nome in senso generale/non specifico. Un articolo come «der/die/das» aggiungerebbe il significato di «il/la …» e cambierebbe la traduzione.",
+      "pt": "Aqui não se usa artigo porque a frase original se refere ao substantivo de forma geral/não específica. Um artigo como “der/die/das” acrescentaria o sentido de “o/a …” e mudaria a tradução.",
+      "tr": "Burada artikel kullanılmaz; çünkü kaynak cümle ismi genel/belirsiz anlamda kullanıyor. “der/die/das” gibi bir artikel “the …” anlamını ekler ve çevirinin anlamını değiştirir.",
+      "nl": "Hier gebruik je geen lidwoord, omdat de bronzin het zelfstandig naamwoord algemeen/niet-specifiek bedoelt. Een lidwoord zoals “der/die/das” voegt de betekenis “de/het …” toe en verandert de vertaling.",
+      "ru": "Здесь артикль не нужен, потому что в исходной фразе существительное употреблено в общем/неконкретном значении. Артикль вроде «der/die/das» добавил бы значение «этот/определённый …» и изменил бы перевод."
+    }
+  },
+  "ARTICLE_CONTEXTS": {
+    "Where is the train station?": {
+      "bahnhof": [
+        "m",
+        "nom",
+        "subject"
+      ]
+    },
+    "I would like a glass of water, please.": {
+      "glas": [
+        "n",
+        "acc",
+        "direct"
+      ]
+    },
+    "Yesterday I bought a new jacket.": {
+      "jacke": [
+        "f",
+        "acc",
+        "direct"
+      ]
+    },
+    "Could you tell me when the shop closes?": {
+      "geschäft": [
+        "n",
+        "nom",
+        "subject"
+      ]
+    },
+    "We missed the bus, so we had to walk home.": {
+      "bus": [
+        "m",
+        "acc",
+        "direct"
+      ]
+    },
+    "On Saturday Lisa visited her grandmother and helped her in the garden.": {
+      "großmutter": [
+        "f",
+        "acc",
+        "direct"
+      ]
+    },
+    "If the weather is good tomorrow, we will go hiking.": {
+      "wetter": [
+        "n",
+        "nom",
+        "subject"
+      ]
+    },
+    "Although he was tired, he finished the report before he went home.": {
+      "bericht": [
+        "m",
+        "acc",
+        "direct"
+      ]
+    },
+    "When I moved to the city, I did not know anyone. After a few weeks, however, I had already made some good friends.": {
+      "stadt": [
+        "f",
+        "acc",
+        "prep_direction"
+      ]
+    },
+    "The decision depends on whether enough people take part.": {
+      "entscheidung": [
+        "f",
+        "nom",
+        "subject"
+      ]
+    },
+    "I would have preferred it if we had discussed the problem earlier.": {
+      "problem": [
+        "n",
+        "acc",
+        "direct"
+      ]
+    },
+    "Many employees value flexible working hours because they can organize their daily lives more independently.": {
+      "alltag": [
+        "m",
+        "acc",
+        "direct"
+      ]
+    },
+    "After the project had been discussed in detail, the team agreed on a new strategy.": {
+      "projekt": [
+        "n",
+        "nom",
+        "subject"
+      ],
+      "team": [
+        "n",
+        "nom",
+        "subject"
+      ],
+      "strategie": [
+        "f",
+        "acc",
+        "prep_auf"
+      ]
+    },
+    "The meeting lasted longer than expected. Nevertheless, we managed to clarify the most important questions before everyone left.": {
+      "besprechung": [
+        "f",
+        "nom",
+        "subject"
+      ],
+      "fragen": [
+        "p",
+        "acc",
+        "direct"
+      ]
+    },
+    "It cannot be ruled out that the situation will change significantly.": {
+      "situation": [
+        "f",
+        "nom",
+        "subject"
+      ]
+    },
+    "The issue should be considered from several perspectives before a final decision is made.": {
+      "frage": [
+        "f",
+        "nom",
+        "subject"
+      ],
+      "entscheidung": [
+        "f",
+        "nom",
+        "passive_subject"
+      ]
+    },
+    "The proposal was criticized because it did not sufficiently take the long-term consequences into account.": {
+      "vorschlag": [
+        "m",
+        "nom",
+        "passive_subject"
+      ],
+      "folgen": [
+        "p",
+        "acc",
+        "direct"
+      ]
+    },
+    "Having carefully considered all the arguments, she concluded that a compromise would be the most sensible solution.": {
+      "schluss": [
+        "m",
+        "dat",
+        "prep_zu"
+      ],
+      "kompromiss": [
+        "m",
+        "nom",
+        "subject"
+      ],
+      "lösung": [
+        "f",
+        "nom",
+        "predicate"
+      ]
+    },
+    "The reform was intended to simplify the procedure. In practice, however, it created new uncertainties that had not been anticipated.": {
+      "reform": [
+        "f",
+        "nom",
+        "subject"
+      ],
+      "verfahren": [
+        "n",
+        "acc",
+        "direct"
+      ],
+      "praxis": [
+        "f",
+        "dat",
+        "prep_in_location"
+      ]
+    },
+    "His remarks were open to interpretation and therefore caused considerable confusion.": {
+      "äußerungen": [
+        "p",
+        "nom",
+        "subject"
+      ]
+    },
+    "The argument is convincing only to the extent that its underlying assumptions are accepted.": {
+      "argument": [
+        "n",
+        "nom",
+        "subject"
+      ],
+      "annahmen": [
+        "p",
+        "nom",
+        "passive_subject"
+      ]
+    },
+    "What initially appeared to be a minor disagreement gradually developed into a fundamental dispute over principles.": {
+      "meinungsverschiedenheit": [
+        "f",
+        "nom",
+        "predicate"
+      ],
+      "prinzipienstreit": [
+        "m",
+        "dat",
+        "prep_zu"
+      ]
+    },
+    "Had the warning signs been interpreted more carefully, the consequences might have been mitigated considerably.": {
+      "warnzeichen": [
+        "p",
+        "nom",
+        "passive_subject"
+      ],
+      "folgen": [
+        "p",
+        "nom",
+        "passive_subject"
+      ]
+    },
+    "The author deliberately leaves unanswered whether the protagonist acts out of conviction or merely adapts to circumstances, thereby forcing the reader to question simple moral judgments.": {
+      "autor": [
+        "m",
+        "nom",
+        "subject"
+      ],
+      "protagonist": [
+        "m",
+        "nom",
+        "subject"
+      ],
+      "umständen": [
+        "p",
+        "dat",
+        "verb_dative"
+      ],
+      "leser": [
+        "m",
+        "acc",
+        "direct"
+      ]
+    }
+  },
+  "ARTICLE_GENDER_FALLBACK": {
+    "bahnhof": "m",
+    "glas": "n",
+    "jacke": "f",
+    "geschäft": "n",
+    "bus": "m",
+    "großmutter": "f",
+    "wetter": "n",
+    "bericht": "m",
+    "stadt": "f",
+    "entscheidung": "f",
+    "problem": "n",
+    "alltag": "m",
+    "projekt": "n",
+    "team": "n",
+    "strategie": "f",
+    "besprechung": "f",
+    "fragen": "p",
+    "situation": "f",
+    "frage": "f",
+    "vorschlag": "m",
+    "folgen": "p",
+    "schluss": "m",
+    "kompromiss": "m",
+    "lösung": "f",
+    "reform": "f",
+    "verfahren": "n",
+    "praxis": "f",
+    "äußerungen": "p",
+    "argument": "n",
+    "annahmen": "p",
+    "meinungsverschiedenheit": "f",
+    "prinzipienstreit": "m",
+    "warnzeichen": "p",
+    "autor": "m",
+    "protagonist": "m",
+    "umständen": "p",
+    "leser": "m"
+  },
+  "ARTICLE_LABELS": {
+    "en": {
+      "m": "masculine",
+      "f": "feminine",
+      "n": "neuter",
+      "p": "plural",
+      "nom": "nominative",
+      "acc": "accusative",
+      "dat": "dative",
+      "gen": "genitive"
+    },
+    "ar": {
+      "m": "مذكّر",
+      "f": "مؤنث",
+      "n": "محايد",
+      "p": "جمع",
+      "nom": "حالة الرفع (Nominativ)",
+      "acc": "حالة النصب (Akkusativ)",
+      "dat": "حالة الداتيف (Dativ)",
+      "gen": "حالة الملكية (Genitiv)"
+    },
+    "kab": {
+      "m": "amalay",
+      "f": "unti",
+      "n": "neuter",
+      "p": "asget",
+      "nom": "Nominativ",
+      "acc": "Akkusativ",
+      "dat": "Dativ",
+      "gen": "Genitiv"
+    },
+    "fr": {
+      "m": "masculin",
+      "f": "féminin",
+      "n": "neutre",
+      "p": "pluriel",
+      "nom": "nominatif",
+      "acc": "accusatif",
+      "dat": "datif",
+      "gen": "génitif"
+    },
+    "de": {
+      "m": "maskulin",
+      "f": "feminin",
+      "n": "neutral",
+      "p": "Plural",
+      "nom": "Nominativ",
+      "acc": "Akkusativ",
+      "dat": "Dativ",
+      "gen": "Genitiv"
+    },
+    "es": {
+      "m": "masculino",
+      "f": "femenino",
+      "n": "neutro",
+      "p": "plural",
+      "nom": "nominativo",
+      "acc": "acusativo",
+      "dat": "dativo",
+      "gen": "genitivo"
+    },
+    "it": {
+      "m": "maschile",
+      "f": "femminile",
+      "n": "neutro",
+      "p": "plurale",
+      "nom": "nominativo",
+      "acc": "accusativo",
+      "dat": "dativo",
+      "gen": "genitivo"
+    },
+    "pt": {
+      "m": "masculino",
+      "f": "feminino",
+      "n": "neutro",
+      "p": "plural",
+      "nom": "nominativo",
+      "acc": "acusativo",
+      "dat": "dativo",
+      "gen": "genitivo"
+    },
+    "tr": {
+      "m": "eril",
+      "f": "dişil",
+      "n": "nötr",
+      "p": "çoğul",
+      "nom": "Nominativ",
+      "acc": "Akkusativ",
+      "dat": "Dativ",
+      "gen": "Genitiv"
+    },
+    "nl": {
+      "m": "mannelijk",
+      "f": "vrouwelijk",
+      "n": "onzijdig",
+      "p": "meervoud",
+      "nom": "nominatief",
+      "acc": "accusatief",
+      "dat": "datief",
+      "gen": "genitief"
+    },
+    "ru": {
+      "m": "мужского рода",
+      "f": "женского рода",
+      "n": "среднего рода",
+      "p": "множественного числа",
+      "nom": "именительный падеж",
+      "acc": "винительный падеж",
+      "dat": "дательный падеж",
+      "gen": "родительный падеж"
+    }
+  }
+}

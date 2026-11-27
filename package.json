@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"start":"node server/league-server.mjs","test":"node --test tests/*.test.mjs","build":"node scripts/build-release.mjs"}}

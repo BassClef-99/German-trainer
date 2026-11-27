@@ -1,0 +1,194 @@
+[
+  [
+    "^(\\d+) verb selected$",
+    "",
+    {
+      "ar": "$1 فعل محدد",
+      "kab": "$1 amyag yettwafren",
+      "fr": "$1 verbe sélectionné",
+      "de": "$1 Verb ausgewählt",
+      "es": "$1 verbo seleccionado",
+      "it": "$1 verbo selezionato",
+      "pt": "$1 verbo selecionado",
+      "tr": "$1 fiil seçildi",
+      "nl": "$1 werkwoord geselecteerd",
+      "ru": "$1 глагол выбран"
+    }
+  ],
+  [
+    "^(\\d+) verb$",
+    "",
+    {
+      "ar": "$1 فعل",
+      "kab": "$1 amyag",
+      "fr": "$1 verbe",
+      "de": "$1 Verb",
+      "es": "$1 verbo",
+      "it": "$1 verbo",
+      "pt": "$1 verbo",
+      "tr": "$1 fiil",
+      "nl": "$1 werkwoord",
+      "ru": "$1 глагол"
+    }
+  ],
+  [
+    "^✎ Compare with: (.+)$",
+    "",
+    {
+      "ar": "✎ قارن مع: $1",
+      "kab": "✎ Serwes akked: $1",
+      "fr": "✎ Comparer avec : $1",
+      "de": "✎ Vergleiche mit: $1",
+      "es": "✎ Compara con: $1",
+      "it": "✎ Confronta con: $1",
+      "pt": "✎ Compare com: $1",
+      "tr": "✎ Şununla karşılaştır: $1",
+      "nl": "✎ Vergelijk met: $1",
+      "ru": "✎ Сравните с: $1"
+    }
+  ],
+  [
+    "^(\\d+) verbs selected$",
+    "",
+    {
+      "ar": "تم اختيار $1 فعل",
+      "fr": "$1 verbes sélectionnés",
+      "de": "$1 Verben ausgewählt",
+      "es": "$1 verbos seleccionados",
+      "kab": "$1 imyagen yettwafren",
+      "it": "$1 verbi selezionati",
+      "pt": "$1 verbos selecionados",
+      "tr": "$1 fiil seçildi",
+      "nl": "$1 werkwoorden geselecteerd",
+      "ru": "$1 глаголов выбрано"
+    }
+  ],
+  [
+    "^(\\d+) verbs$",
+    "",
+    {
+      "ar": "$1 فعل",
+      "fr": "$1 verbes",
+      "de": "$1 Verben",
+      "es": "$1 verbos",
+      "kab": "$1 imyagen",
+      "it": "$1 verbi",
+      "pt": "$1 verbos",
+      "tr": "$1 fiil",
+      "nl": "$1 werkwoorden",
+      "ru": "$1 глаголов"
+    }
+  ],
+  [
+    "^Configure: (.+)$",
+    "",
+    {
+      "ar": "إعداد: $1",
+      "fr": "Configurer : $1",
+      "de": "Einrichten: $1",
+      "es": "Configurar: $1",
+      "kab": "Seggem: $1",
+      "it": "Configura: $1",
+      "pt": "Configurar: $1",
+      "tr": "Düzenle: $1",
+      "nl": "Instellen: $1",
+      "ru": "Настроить: $1"
+    }
+  ],
+  [
+    "^Delete \"(.+)\"\\?$",
+    "",
+    {
+      "ar": "حذف \"$1\"؟",
+      "fr": "Supprimer « $1 » ?",
+      "de": "\"$1\" löschen?",
+      "es": "¿Eliminar \"$1\"?",
+      "kab": "Kkes \"$1\"?",
+      "it": "Eliminare \"$1\"?",
+      "pt": "Excluir \"$1\"?",
+      "tr": "\"$1\" silinsin mi?",
+      "nl": "\"$1\" verwijderen?",
+      "ru": "Удалить \"$1\"?"
+    }
+  ],
+  [
+    "^Select all (A1|A2|B1|B2|C1|C2)$",
+    "",
+    {
+      "ar": "تحديد كل $1",
+      "fr": "Tout sélectionner $1",
+      "de": "Alle $1 auswählen",
+      "es": "Seleccionar todo $1",
+      "kab": "Fren akk $1",
+      "it": "Seleziona tutti $1",
+      "pt": "Selecionar todos $1",
+      "tr": "Tüm $1 fiillerini seç",
+      "nl": "Alle $1 selecteren",
+      "ru": "Выбрать все $1"
+    }
+  ],
+  [
+    "^Exercise (\\d+) of (\\d+) \\| Verb (\\d+) of (\\d+) \\| Tense (\\d+) of (\\d+)$",
+    "",
+    {
+      "ar": "التمرين $1 من $2 | الفعل $3 من $4 | الزمن $5 من $6",
+      "fr": "Exercice $1 sur $2 | Verbe $3 sur $4 | Temps $5 sur $6",
+      "de": "Aufgabe $1 von $2 | Verb $3 von $4 | Zeitform $5 von $6",
+      "es": "Ejercicio $1 de $2 | Verbo $3 de $4 | Tiempo $5 de $6",
+      "kab": "Aɛraḍ $1 seg $2 | Amyag $3 seg $4 | Akud $5 seg $6",
+      "it": "Esercizio $1 di $2 | Verbo $3 di $4 | Tempo $5 di $6",
+      "pt": "Exercício $1 de $2 | Verbo $3 de $4 | Tempo $5 de $6",
+      "tr": "Alıştırma $1 / $2 | Fiil $3 / $4 | Zaman $5 / $6",
+      "nl": "Oefening $1 van $2 | Werkwoord $3 van $4 | Tijd $5 van $6",
+      "ru": "Упражнение $1 из $2 | Глагол $3 из $4 | Время $5 из $6"
+    }
+  ],
+  [
+    "^Result: (\\d+) \\/ (\\d+) correct$",
+    "",
+    {
+      "ar": "النتيجة: $1 من $2 صحيحة",
+      "fr": "Résultat : $1 / $2 correctes",
+      "de": "Ergebnis: $1 / $2 richtig",
+      "es": "Resultado: $1 / $2 correctas",
+      "kab": "Agmuḍ: $1 / $2 iseḥḥan",
+      "it": "Risultato: $1 / $2 corrette",
+      "pt": "Resultado: $1 / $2 corretas",
+      "tr": "Sonuç: $1 / $2 doğru",
+      "nl": "Resultaat: $1 / $2 goed",
+      "ru": "Результат: $1 / $2 правильно"
+    }
+  ],
+  [
+    "^Close list$",
+    "",
+    {
+      "ar": "إغلاق القائمة",
+      "fr": "Fermer la liste",
+      "de": "Liste schließen",
+      "es": "Cerrar lista",
+      "kab": "Mdel tabdart",
+      "it": "Chiudi lista",
+      "pt": "Fechar lista",
+      "tr": "Listeyi kapat",
+      "nl": "Lijst sluiten",
+      "ru": "Закрыть список"
+    }
+  ],
+  [
+    "^Open list$",
+    "",
+    {
+      "ar": "فتح القائمة",
+      "fr": "Ouvrir la liste",
+      "de": "Liste öffnen",
+      "es": "Abrir lista",
+      "kab": "Ldi tabdart",
+      "it": "Apri lista",
+      "pt": "Abrir lista",
+      "tr": "Listeyi aç",
+      "nl": "Lijst openen",
+      "ru": "Открыть список"
+    }
+  ]
+]

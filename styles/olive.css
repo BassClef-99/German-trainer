@@ -1,0 +1,146 @@
+/* Olive: botanical-inspired dark interface, with the original notebook exercise structure. */
+:root[data-theme="olive"] {
+ color-scheme:dark; --bg:#485047; --paper:#252c27; --paper2:#303a32;
+ --ink:#f0f2e9; --muted:#b8c3b7; --line:#526057; --sage:#829c85;
+ --sage-dark:#b0cdb0; --pink:#483b3c; --pink-dark:#d6b6ad; --blue:#42564f;
+ --yellow:#4a4532; --green:#a9d1a9; --red:#f4a39d; --shadow:0 8px 24px #131a1630;
+ --header-bg:#485047; --glow1:#485047; --glow2:#3b463c;
+ --control:#1e2620; --selected:#3f5644; --on-accent:#202b22;
+ --font:'DM Sans',system-ui,sans-serif; --font-body:var(--font);
+}
+:root[data-theme="olive"] body{background:linear-gradient(140deg,#525c51,#3d473e 75%);background-attachment:fixed;accent-color:var(--sage-dark)}
+:root[data-theme="olive"] :is(h1,h2,h3,h4){color:var(--ink);font-family:var(--font);letter-spacing:-.025em;font-weight:600}
+:root[data-theme="olive"] .site-header{background:transparent;border:0;box-shadow:none;margin-inline:0;padding-inline:8px}
+:root[data-theme="olive"] .site-header h1{font:600 clamp(29.5px,4vw,40.1px)/1.2 var(--font)}
+:root[data-theme="olive"] .header-subtitle{color:#d3dbd1;font-family:var(--font);font-size:15.3px;font-style:normal}
+:root[data-theme="olive"] .header-botanical{display:none}
+:root[data-theme="olive"] .site-header .header-language{margin-inline-start:auto}
+:root[data-theme="olive"] .brand-mark{background:#26332a;color:#bed2b9;border:1px solid #748c75;border-radius:15px;box-shadow:none;transform:none}
+:root[data-theme="olive"] .page{background:transparent;border:0;box-shadow:none;padding:0 8px}
+:root[data-theme="olive"] .study-dashboard{background:var(--paper);border:1px solid #59665a;border-radius:20px;box-shadow:var(--shadow);margin-top:0}
+:root[data-theme="olive"] .study-dashboard .skill-summary[data-open-skill]{background:var(--paper2);border-color:#4b5a4e;border-radius:12px;color:var(--ink)}
+:root[data-theme="olive"] .study-dashboard .skill-summary strong{font-family:var(--font);font-weight:600}
+:root[data-theme="olive"] .study-dashboard .skill-summary .paper-doodle{color:#c5d5c2;transform:none;stroke-width:1.45}
+:root[data-theme="olive"] .skill-summary progress{accent-color:var(--sage-dark)}
+:root[data-theme="olive"] .dashboard-competition{background:#1e2721;border-color:#46554a;border-radius:15px}
+:root[data-theme="olive"] .dashboard-league-emblem{background:#405347;border:1px solid #536c58;border-radius:50%;color:#c8d9c3}
+:root[data-theme="olive"] .dashboard-status,:root[data-theme="olive"] .reward-chip{background:#313e34;color:var(--ink);border-color:#536057}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .study-action{background:#303c33;border:1px solid #526057;color:var(--ink);border-radius:999px}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .primary-action{background:var(--sage-dark);color:var(--on-accent);border-color:var(--sage-dark)}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .primary-action small{color:#344536}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .action-icon,:root[data-theme="olive"] .study-dashboard .quick-study-actions .action-icon .gt-icon{color:inherit}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .primary-action :is(.action-icon,.gt-icon){color:var(--on-accent)}
+:root[data-theme="olive"] .practice-hero p{color:#d2dcd0}
+:root[data-theme="olive"] .notebook-paper{background-color:var(--paper);background-image:none;border:1px solid #526057;border-radius:16px;box-shadow:var(--shadow);padding-inline-start:clamp(14px,3vw,30px)}
+:root[data-theme="olive"] .notebook-paper::before{display:none}
+:root[data-theme="olive"] .page-markers{align-items:center;padding:5px;gap:5px;margin:0 0 10px;background:#212922;border-radius:18px;border:1px solid #4c5b4f}
+:root[data-theme="olive"] .page-markers .learning-mode{max-width:none;min-height:44px;border:1px solid transparent;border-radius:12px;background:transparent;color:#c1cbbf;margin:0;padding:9px 5px;box-shadow:none}
+:root[data-theme="olive"] .page-markers [aria-selected="true"]{background:#465b49;color:#f2f6ef;border-color:#708b73}
+:root[data-theme="olive"] .page-markers .paper-doodle{transform:none;stroke-width:1.4;color:currentColor}
+:root[data-theme="olive"] .mode-level{border-radius:999px;background:var(--control);border-color:#546257;color:var(--ink)}
+:root[data-theme="olive"] :is(.mode-level.active,.level.active){background:var(--sage-dark);color:var(--on-accent);border-color:var(--sage-dark);box-shadow:none}
+:root[data-theme="olive"] :is(button,.main-btn){box-shadow:none}
+:root[data-theme="olive"] :is(button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible){outline-color:#c1dfbf}
+:root[data-theme="olive"] :is(.main-btn,#nextVerb,#checkDictation,#checkTranslation,#startReading,.voice-answer,.league-practice-link,.league-switch button[aria-pressed=true],.reward-item button){background:var(--sage-dark);color:var(--on-accent);border-color:var(--sage-dark);border-radius:999px}
+:root[data-theme="olive"] :is(.secondary,.back,.toolbar button,.list-controls button,.letter-key,.dictation-letters button,.seasonal-options button,.seasonal-back){background:#303d33;color:var(--ink);border-color:#627466;border-radius:999px}
+:root[data-theme="olive"] :is(.secondary,.back,.toolbar button,.verb-item,.tense-item,.selection-option):hover{background:#3d4e40;border-color:#829c85}
+:root[data-theme="olive"] :is(.verb-item,.tense-item,.selection-option):has(input:checked){background:var(--selected);color:var(--ink);border-color:#94ae95}
+:root[data-theme="olive"] :is(input:not([type=checkbox]):not([type=radio]),select,textarea,.custom-input,.exercise-row input){background:var(--control);color:var(--ink);border-color:#647367;box-shadow:none}
+:root[data-theme="olive"] :is(input,textarea)::placeholder{color:#aab6aa}
+:root[data-theme="olive"] :is(.header-language,.settings-trigger,.header-language select,.settings-section .language-picker select,#interfaceLanguage,#settingsLanguage){background:#28342b;color:var(--ink);border-color:#77877a;border-radius:999px}
+:root[data-theme="olive"] :is(select option,#interfaceLanguage option,.header-language select option){background:#28342b;color:var(--ink)}
+:root[data-theme="olive"] :is(.language-label,.settings-section .language-label){color:var(--ink)}
+:root[data-theme="olive"] :is(.exercise-tense h3,.step-number){background:#374b3c;color:#d2e4cf;border-color:#566b58}
+:root[data-theme="olive"] :is(.translation-card,.dictation-card,.reading-card,.dictation-audio,.copybook-sheet,.reading-paper,.translation-copybook,.site-dialog,.league-dialog,.settings-panel){background-color:var(--paper);color:var(--ink);border-color:var(--line)}
+:root[data-theme="olive"] :is(.copybook-sheet,.reading-paper){background-image:repeating-linear-gradient(transparent 0 31px,#9cb49d24 31px 32px)}
+:root[data-theme="olive"] :is(.copybook-sheet textarea,#dictationAnswer,#translationAnswer){background:transparent;color:var(--ink);border-color:transparent}
+:root[data-theme="olive"] :is(.teacher-fix,.teacher-word.wrong,.teacher-notes,.teacher-inline-review .teacher-original,.teacher-inline-review .teacher-fix,.teacher-inline-review .teacher-insert,.teacher-inline-review .teacher-insert-fix,.teacher-inline-review .teacher-explanation,.teacher-explanation-change,.teacher-natural span,.teacher-natural strong){color:var(--red);border-color:#e68f89}
+:root[data-theme="olive"] .karaoke-word.heard{color:#c9ebc6;background:#435b44}
+:root[data-theme="olive"] .karaoke-word.missed{color:#ffc0ba;background:#5b3b3a}
+:root[data-theme="olive"] :is(.gt-icon,.gt-icon svg){color:inherit;stroke-width:1.5;transform:none}
+:root[data-theme="olive"] .gt-icon .gt-fill{fill:currentColor;fill-opacity:.08}
+:root[data-theme="olive"] .gt-icon--gold{color:#d6bf87}
+:root[data-theme="olive"] .gt-icon--bronze{color:#d0a581}
+:root[data-theme="olive"] .gt-icon--silver{color:#d0dbd1}
+:root[data-theme="olive"] .gt-icon--gem{color:#b9d9cb}
+:root[data-theme="olive"] .gt-icon--warm{color:#e0b29a}
+:root[data-theme="olive"] :is(.seasonal-icon,.reward-icon){background:#38483d;border:1px solid #53695a;border-radius:50%;color:#cadac6}
+:root[data-theme="olive"] .seasonal-strip{background:#334237;border-color:#596d5d}
+:root[data-theme="olive"] .seasonal-day.today{outline-color:#c0d8bc}
+:root[data-theme="olive"] .gold-passport-stamp{background:#494430!important}
+:root[data-theme="olive"] .league-toast{background:#b0cdb0;color:#202b22}
+:root[data-theme="olive"] .seo-guide{background:var(--paper);border-color:var(--line);border-radius:16px}
+@media(max-width:600px){:root[data-theme="olive"] .page{padding-inline:0}:root[data-theme="olive"] .site-header{padding-inline:4px}:root[data-theme="olive"] .study-dashboard{border-radius:14px}:root[data-theme="olive"] .page-markers .learning-mode{padding:7px 2px;min-height:46px}}
+
+/* Reference palette: sampled from the supplied UI design sheet. */
+:root[data-theme="olive"]{
+ --bg:#4b534b;--paper:#212524;--paper2:#2a2f2b;--control:#212524;
+ --ink:#f0f1eb;--muted:#bac1b7;--line:#59635a;--sage:#667767;--sage-dark:#a1c0a1;
+ --selected:#39443a;--on-accent:#202a22;--pink:#30312c;--pink-dark:#b9c4b7;--blue:#303a35;
+ --yellow:#363c32;--green:#a1c0a1;--red:#efa59d;--shadow:none;
+ --header-bg:#4b534b;--glow1:#535a53;--glow2:#464d46;
+ --font:'DM Sans',system-ui,sans-serif;--font-body:var(--font);
+}
+:root[data-theme="olive"] body{background:linear-gradient(135deg,#535a53 0%,#4b534b 45%,#414a43 100%);background-attachment:fixed}
+:root[data-theme="olive"] :is(h1,h2,h3,h4,.section-heading h3,.hint,.header-subtitle){font-family:var(--font);font-weight:500;letter-spacing:-.02em;font-style:normal}
+:root[data-theme="olive"] .site-header h1{font-weight:500;font-size:clamp(30px,4vw,42px)}
+:root[data-theme="olive"] :is(.eyebrow,.feature-kicker){color:#d2dad0;letter-spacing:.10em;font-weight:500}
+:root[data-theme="olive"] .brand-mark{background:#2a2f2b;border:0;color:#a1c0a1;border-radius:16px;font-weight:500}
+:root[data-theme="olive"] .study-dashboard{background:transparent;border:0;padding:0;box-shadow:none}
+:root[data-theme="olive"] .dashboard-competition{background:#212524;border:0;border-radius:16px;padding:14px 16px}
+:root[data-theme="olive"] :is(.dashboard-league-emblem,.reward-icon,.seasonal-icon){background:#667767;border:0;color:#f0f1eb;border-radius:50%}
+:root[data-theme="olive"] .dashboard-league-emblem .gt-icon{color:inherit}
+:root[data-theme="olive"] :is(.dashboard-status,.reward-chip){background:#2a2f2b;border:0;border-radius:999px;color:var(--ink)}
+:root[data-theme="olive"] .study-dashboard .skill-summary[data-open-skill]{background:#212524;border:0;border-radius:14px;min-height:82px;padding:12px 10px}
+:root[data-theme="olive"] .study-dashboard .skill-summary .paper-doodle{color:#e1e7de;background:#667767;border-radius:50%;padding:5px;width:32px;height:32px;stroke-width:1.35}
+:root[data-theme="olive"] .study-dashboard .skill-summary{grid-template-columns:32px minmax(0,1fr) auto}
+:root[data-theme="olive"] .study-dashboard .skill-summary strong{font-weight:500;letter-spacing:-.015em}
+:root[data-theme="olive"] .study-dashboard .skill-count{color:var(--muted)}
+:root[data-theme="olive"] :is(.dashboard-league-stat strong,.skill-summary strong,.dashboard-league-copy strong){font-weight:500}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions{gap:8px;margin-top:10px}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .study-action{background:transparent;border:1px solid #909b8e;border-radius:999px;min-height:49px;padding:8px 12px}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .study-action:nth-child(2){background:#667767;border-color:#819080;color:var(--ink)}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions .primary-action{background:#a1c0a1;border-color:#a1c0a1;color:#202a22}
+:root[data-theme="olive"] .study-dashboard .quick-study-actions strong{font-weight:500}
+:root[data-theme="olive"] .notebook-paper{background:transparent;border:0;padding:0;box-shadow:none}
+:root[data-theme="olive"] .practice-hero{margin-top:22px}
+:root[data-theme="olive"] .page-markers{background:#2a2f2b;border:0;border-radius:15px;gap:4px;padding:6px}
+:root[data-theme="olive"] .page-markers .learning-mode{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;min-height:62px;background:transparent;color:#d5dad2;border:0;border-radius:12px;transform:none}
+:root[data-theme="olive"] .page-markers .learning-mode .paper-doodle{display:block;margin:0;width:24px;height:24px;stroke-width:1.35}
+:root[data-theme="olive"] .page-markers .learning-mode strong{font-weight:500}
+:root[data-theme="olive"] .page-markers [aria-selected="true"]{background:#212524;color:#a1c0a1}
+:root[data-theme="olive"] :is(.mode-level,.level){background:#30312c;color:#e0e4db;border:0;border-radius:8px;box-shadow:none;font-weight:500}
+:root[data-theme="olive"] :is(.mode-level.active,.level.active){background:#a1c0a1;color:#202a22}
+:root[data-theme="olive"] :is(.translation-card,.dictation-card,.reading-card,.seo-guide,.league-dialog,.settings-panel,.site-dialog,.league-hero,.league-metrics>div,.league-quests,.league-board,.reward-item,.dictation-list-item,.verb-item,.tense-item,.selection-option,.custom-list,.exercise-tense,.exercise-row){background-color:#212524;border-color:#414a42;box-shadow:none;border-radius:14px;color:var(--ink)}
+:root[data-theme="olive"] :is(.verb-item,.tense-item,.selection-option):has(input:checked){background:#39443a;border-color:#a1c0a1;color:var(--ink)}
+:root[data-theme="olive"] :is(.translation-card,.dictation-card,.reading-card,.seo-guide,.league-dialog){border:0}
+:root[data-theme="olive"] :is(.dictation-audio,.translation-prompt,.reading-text,.league-switch,.seasonal-strip,.seasonal-list-row,.seasonal-day,.dictation-list-number,.seasonal-options button){background:#2a2f2b;border-color:#4c574e;color:var(--ink)}
+:root[data-theme="olive"] :is(.copybook-sheet,.reading-paper){background-color:#2a2f2b;border:1px solid #59635a;border-radius:14px;background-image:repeating-linear-gradient(transparent 0 31px,#a1c0a12b 31px 32px)}
+:root[data-theme="olive"] :is(button,.main-btn,.league-practice-link){font-family:var(--font);font-weight:500;box-shadow:none}
+:root[data-theme="olive"] button:not([disabled]):hover{transform:none;filter:brightness(1.12);box-shadow:none}
+:root[data-theme="olive"] :is(.main-btn,#nextVerb,#checkDictation,#checkTranslation,#startReading,.voice-answer,.league-practice-link,.league-switch button[aria-pressed=true],.reward-item button,#dictationPlayPart){background:#a1c0a1;color:#202a22;border-color:#a1c0a1;border-radius:999px}
+:root[data-theme="olive"] :is(.secondary,.back,.toolbar button,.list-controls button,.seasonal-back,#addList){background:transparent;color:#e5e9e2;border:1px solid #899689;border-radius:999px}
+:root[data-theme="olive"] :is(.letter-key,.dictation-letters button,.league-close,.settings-close){background:#30312c;color:var(--ink);border-color:#4f5b51;border-radius:9px}
+:root[data-theme="olive"] :is(input:not([type=checkbox]):not([type=radio]),select,.custom-input,.exercise-row input){background:#212524;border:1px solid transparent;color:var(--ink);border-radius:999px;box-shadow:none;padding-inline:15px}
+:root[data-theme="olive"] :is(input:not([type=checkbox]):not([type=radio]),select,.custom-input,.exercise-row input):focus{background:#2a2f2b;border-color:#899689;outline:1px solid #a1c0a1;outline-offset:1px}
+:root[data-theme="olive"] :is(.copybook-sheet textarea,#dictationAnswer,#translationAnswer){background:transparent;border:0;border-radius:0;color:var(--ink)}
+:root[data-theme="olive"] :is(.header-language,.settings-trigger){background:#2a2f2b;border:0;color:var(--ink);border-radius:999px}
+:root[data-theme="olive"] .header-language select{background:transparent;border:0;padding-inline:2px}
+:root[data-theme="olive"] :is(.settings-switch,.settings-section){border-color:#414a42}
+:root[data-theme="olive"] .settings-switch input[type=checkbox]{appearance:none;width:42px;height:24px;flex-shrink:0;background:#151a18;border:1px solid #7b897c;border-radius:999px;position:relative;cursor:pointer;transition:background .15s}
+:root[data-theme="olive"] .settings-switch input[type=checkbox]::before{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#d2d6cc;transition:transform .15s}
+:root[data-theme="olive"] .settings-switch input[type=checkbox]:checked{background:#a1c0a1;border-color:#a1c0a1}
+:root[data-theme="olive"] .settings-switch input[type=checkbox]:checked::before{transform:translateX(18px);background:#212524}
+:root[data-theme="olive"] :is(progress,input[type=range],input[type=checkbox],input[type=radio]){accent-color:#a1c0a1}
+:root[data-theme="olive"] progress{appearance:none;border:none;border-radius:999px;overflow:hidden;background:#444b45}
+:root[data-theme="olive"] progress::-webkit-progress-bar{background:#444b45;border-radius:999px}
+:root[data-theme="olive"] progress::-webkit-progress-value{background:#a1c0a1;border-radius:999px}
+:root[data-theme="olive"] progress::-moz-progress-bar{background:#a1c0a1;border-radius:999px}
+:root[data-theme="olive"] :is(.gt-icon,.gt-icon svg,.paper-doodle,.header-icon){color:inherit;stroke-width:1.35;transform:none;filter:none}
+:root[data-theme="olive"] .gt-icon .gt-fill{fill:none;fill-opacity:0}
+:root[data-theme="olive"] .gt-icon .gt-detail{display:none}
+:root[data-theme="olive"] :is(.gt-icon--gold,.gt-icon--silver,.gt-icon--bronze,.gt-icon--gem,.gt-icon--warm){color:inherit}
+:root[data-theme="olive"] .seasonal-strip{border:1px solid #667767}
+:root[data-theme="olive"] .seasonal-strip[hidden]{display:none!important}
+:root[data-theme="olive"] .league-toast{background:#a1c0a1;color:#202a22}
+@media(max-width:600px){:root[data-theme="olive"] .study-dashboard .skill-summary[data-open-skill]{min-height:70px;padding:8px}:root[data-theme="olive"] .study-dashboard .quick-study-actions .study-action{padding:7px 5px;min-height:54px}:root[data-theme="olive"] .page-markers .learning-mode{min-height:58px}:root[data-theme="olive"] .page-markers .learning-mode strong{font-size:.76rem}}

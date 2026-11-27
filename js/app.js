@@ -1,4 +1,4 @@
-import { warmPackedAudio } from './core/packed-audio.js';
+import { warmPiper } from './core/piper.js';
 import { initIcons } from './core/icons.js';
 import { initDashboard } from './features/dashboard.js';
 import { levels as database, lexicon, glosses as builtinGlosses } from './data.js';
@@ -414,7 +414,7 @@ document.getElementById("toPage3").onclick = async () => {
 // ONE VERB AND ONE TENSE AT A TIME
 
 function buildExercises() {
-  warmPackedAudio();
+  warmPiper();
   dashboard.beginPractice();
   selectedPeople = [...new Set(selectedPeople.map(p => p === "sie" || p === "Sie" ? "sie / Sie" : p))];
   practiceVerbs = [...selectedVerbs];

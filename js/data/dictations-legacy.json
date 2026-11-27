@@ -1,0 +1,62 @@
+{
+  "A1": [
+    "Ich heiße Anna und wohne in Berlin.",
+    "Heute ist Montag. Die Sonne scheint.",
+    "Wir trinken Tee und essen Brot.",
+    "Meine Schwester hat einen kleinen Hund.",
+    "Der Bus kommt um acht Uhr.",
+    "Ich kaufe Milch, Äpfel und Käse.",
+    "Wo ist der Bahnhof?",
+    "Am Abend lese ich ein Buch."
+  ],
+  "A2": [
+    "Gestern habe ich meine Großeltern besucht.",
+    "Morgen möchte ich mit dem Fahrrad zur Arbeit fahren.",
+    "Kannst du mir bitte deine Telefonnummer geben?",
+    "Wir bleiben zu Hause, weil es draußen regnet.",
+    "Nach dem Frühstück räume ich die Küche auf.",
+    "Der Zug nach Köln fährt in zehn Minuten ab.",
+    "Meine neue Wohnung liegt gegenüber dem Supermarkt.",
+    "Sie hat sich über das Geschenk sehr gefreut."
+  ],
+  "B1": [
+    "Obwohl ich müde war, habe ich den ganzen Abend gelernt.",
+    "Wenn du morgen Zeit hast, können wir gemeinsam einkaufen gehen.",
+    "Seit zwei Jahren interessiere ich mich für deutsche Geschichte.",
+    "Die Ärztin hat mir empfohlen, mich regelmäßig zu bewegen.",
+    "Ich hätte gern gewusst, wann die nächste Veranstaltung stattfindet.",
+    "Der Nachbar, der neben uns wohnt, arbeitet in einer Bäckerei.",
+    "Während der Fahrt konnte ich die schöne Landschaft genießen.",
+    "Wir haben beschlossen, unseren Urlaub diesmal in den Bergen zu verbringen."
+  ],
+  "B2": [
+    "Die Ergebnisse zeigen, dass sich regelmäßiges Üben langfristig positiv auf den Lernerfolg auswirkt.",
+    "Ob sich die Investition tatsächlich lohnt, lässt sich erst im kommenden Jahr beurteilen.",
+    "Anstatt sich über die Schwierigkeiten zu beklagen, suchte sie nach einer geeigneten Lösung.",
+    "Die Teilnehmer wurden gebeten, ihre Unterlagen bis spätestens Freitag einzureichen.",
+    "Je besser man sich vorbereitet, desto gelassener kann man auf unerwartete Fragen reagieren.",
+    "Trotz erheblicher Verzögerungen konnte das Projekt rechtzeitig abgeschlossen werden.",
+    "Die Entscheidung hängt davon ab, inwiefern die vorgeschlagenen Maßnahmen umsetzbar sind.",
+    "Er wies darauf hin, dass die bisherigen Vereinbarungen weiterhin gültig seien."
+  ],
+  "C1": [
+    "Angesichts der zunehmenden Belastung öffentlicher Einrichtungen erscheint eine grundlegende Neuorganisation unumgänglich.",
+    "Die Auseinandersetzung mit unterschiedlichen Perspektiven trägt maßgeblich zur Entwicklung eines differenzierten Urteilsvermögens bei.",
+    "Wenngleich die Einwände durchaus nachvollziehbar sind, rechtfertigen sie keineswegs einen vollständigen Verzicht auf die geplanten Reformen.",
+    "Eine sorgfältige Abwägung der Vor- und Nachteile ist unerlässlich, bevor weitreichende Entscheidungen getroffen werden.",
+    "Die Untersuchung legt nahe, dass die beobachteten Veränderungen auf mehrere miteinander verknüpfte Faktoren zurückzuführen sind.",
+    "Unter der Voraussetzung, dass sämtliche Beteiligten zustimmen, könnte die Vereinbarung bereits im kommenden Monat in Kraft treten.",
+    "Nicht zuletzt aufgrund ihrer ausgeprägten Anpassungsfähigkeit gelang es der Organisation, die Krise erfolgreich zu bewältigen.",
+    "Die ursprüngliche Annahme erwies sich im Verlauf der Untersuchung als kaum haltbar."
+  ],
+  "C2": [
+    "Der vermeintliche Widerspruch löst sich auf, sobald man zwischen den Voraussetzungen der Erkenntnis und ihren tatsächlichen Geltungsansprüchen unterscheidet.",
+    "So plausibel die Argumentation auf den ersten Blick erscheinen mag, so wenig hält sie einer eingehenden Überprüfung ihrer Prämissen stand.",
+    "Die Tragweite der Entscheidung erschließt sich erst, wenn man ihre mittelbaren Auswirkungen auf die institutionellen Rahmenbedingungen berücksichtigt.",
+    "Dass eine Maßnahme unbeabsichtigte Nebenwirkungen zeitigt, lässt noch keinen zwingenden Rückschluss auf die Unzulänglichkeit ihrer Zielsetzung zu.",
+    "Die unvoreingenommene Würdigung widerstreitender Interessen setzt voraus, dass auch stillschweigend zugrunde gelegte Wertmaßstäbe offengelegt werden.",
+    "Eine derartige Begriffsverengung birgt die Gefahr, wesentliche Zusammenhänge auszublenden und dadurch den eigentlichen Gegenstand der Debatte zu verfehlen.",
+    "Mitnichten ist damit gesagt, dass sich die aus dieser Betrachtungsweise gewonnenen Einsichten ohne Weiteres auf andere Sachverhalte übertragen ließen.",
+    "Die zunächst nebensächlich anmutende Differenz erweist sich bei näherer Betrachtung als ausschlaggebend für die Schlüssigkeit der gesamten Beweisführung."
+  ]
+}

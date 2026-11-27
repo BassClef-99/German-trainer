@@ -4,7 +4,7 @@ import { initDictation } from './dictation.js';
 import { initReader } from './reader.js';
 import { translations as TRANSLATION_PRACTICE } from '../data.js';
 import { language, uiTranslate, label, appPhrase } from '../core/i18n.js';
-import { warmPackedAudio } from '../core/packed-audio.js';
+import { warmPiper } from '../core/piper.js';
 import { listen, stopListening, stopAudio } from '../core/speech.js';
 export function initSkills({
   showDialog,
@@ -247,7 +247,7 @@ export function initSkills({
     finishTransition = finish;
   }
   function setLearningMode(mode) {
-    if (mode === 'speak' || mode === 'diktat') warmPackedAudio();
+    if (mode === 'speak' || mode === 'diktat') warmPiper();
     if (mode === learningMode && openedPages.has(mode)) return;
     finishTransition?.();
     const previous = document.querySelector('.exercise-pages [role="tabpanel"]:not(.hidden)');

@@ -1,0 +1,33 @@
+STUDYZONE — PIPER BROWSER AUDIO
+Upload the contents of this ZIP to your existing repository, preserving folders.
+Replace .github/workflows/german-trainer-pages.yml with the included version
+if GitHub Pages uses Actions. It only publishes files; it does NOT generate audio.
+Alternatively use Pages > Deploy from a branch (main / root), and disable the old
+MP3 workflow. No Python, npm install, API keys, credit card or MP3 files required.
+Keep your existing CNAME and domain settings.
+
+Click Hear it / a German word / verb speaker / dictation audio. The first use
+needs internet for the one German model (~20.6 MB plus runtime files). Later use
+reuses the in-memory session and the model stored by Piper in browser OPFS.
+The service worker caches runtime assets on demand. Clearing browser data,
+private browsing, storage eviction or restrictions can require another download.
+The selected Piper voice is Eva K x_low (German, Germany); it is not Ingrid.
+Piper is primary on supported desktop and mobile browsers, with legacy desktop
+fallback if initialization fails. Mobile Piper failure reports an error instead
+of silently playing the device's default voice. Unsupported older browsers use
+the previous audio path. Local file:// preview uses the previous engine.
+
+Library: @mintplex-labs/piper-tts-web 1.0.5 (MIT), a third-party browser port.
+https://www.npmjs.com/package/@mintplex-labs/piper-tts-web
+https://github.com/Mintplex-Labs/piper-tts-web
+Model card: https://huggingface.co/rhasspy/piper-voices/blob/main/de/de_DE/eva_k/x_low/MODEL_CARD
+The runtime uses public static CDNs and a public model host, not a TTS service.
+Synthesis is local. First use requires a modern browser with WASM, workers and
+Web Audio. Offline playback after first use is best effort, subject to caching.
+
+Verification: npm test; npm run build. Real synthesis on desktop/mobile and
+CDN delivery were not verified in the development environment (network blocked).
+
+Eva update: warm the session when entering reading, dictation or verb practice (unless data saver/2G/offline). Store up to 256 recent generated WAVs (maximum 2 MiB each, 96 MiB total) in browser Cache Storage; no audio uploads or remote TTS. Dataset credit: M-AILABS, https://github.com/i-celeste-aurora/m-ailabs-dataset .
+
+Speed update: the worker generates one upcoming sentence or dictation cue while the current one plays. It reuses the active voice session, previous on-device WAVs and in-flight inference. The existing voice/model host is unchanged because the model download is unavailable in the development environment. No extra installation or workflow is needed. Browser storage can be evicted; first-time model loading and device inference speed still vary.

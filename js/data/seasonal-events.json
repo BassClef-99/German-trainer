@@ -1,0 +1,2416 @@
+[
+  {
+    "id": "new-year",
+    "name": "New Year",
+    "icon": "🎆",
+    "region": "Worldwide",
+    "anchor": "01-01",
+    "description": "Am letzten Abend des Jahres treffen sich viele Menschen mit Freunden oder der Familie. Manche feiern laut, andere verbringen den Abend in Ruhe. Um Mitternacht wünschen sie einander ein frohes neues Jahr. Viele nehmen sich vor, im kommenden Jahr etwas zu verändern, zum Beispiel mehr Zeit mit ihren Angehörigen zu verbringen. Nicht überall beginnt das kulturelle oder religiöse Jahr am ersten Januar. Das Neujahrsfest ist deshalb auch eine Gelegenheit, über unterschiedliche Kalender nachzudenken.",
+    "questions": [
+      {
+        "prompt": "Wann wünschen sich viele Menschen ein frohes neues Jahr?",
+        "answer": "Um Mitternacht",
+        "options": [
+          "Um Mitternacht",
+          "Am Morgen des letzten Tages",
+          "Eine Woche später"
+        ]
+      },
+      {
+        "prompt": "Was unterscheidet die Feiern laut Text?",
+        "answer": "Manche sind laut, andere ruhig.",
+        "options": [
+          "Manche sind laut, andere ruhig.",
+          "Alle finden draußen statt.",
+          "Alle dauern gleich lang."
+        ]
+      },
+      {
+        "prompt": "Was ist ein Beispiel für einen Vorsatz?",
+        "answer": "Mehr Zeit mit Angehörigen verbringen",
+        "options": [
+          "Mehr Zeit mit Angehörigen verbringen",
+          "Den Kalender abschaffen",
+          "Nur nachts arbeiten"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über Kalender?",
+        "answer": "Nicht jedes kulturelle Jahr beginnt am 1. Januar.",
+        "options": [
+          "Nicht jedes kulturelle Jahr beginnt am 1. Januar.",
+          "Alle Kalender beginnen im Januar.",
+          "Religiöse Kalender gibt es nicht."
+        ]
+      },
+      {
+        "prompt": "Welcher Gedanke verbindet die Beispiele?",
+        "answer": "Der Jahreswechsel lädt zum Nachdenken ein.",
+        "options": [
+          "Der Jahreswechsel lädt zum Nachdenken ein.",
+          "Nur große Feste sind wichtig.",
+          "Jedes Neujahr muss gleich gefeiert werden."
+        ]
+      },
+      {
+        "prompt": "Wie unterschiedlich kann der letzte Abend des Jahres aussehen?",
+        "answer": "Laut oder ruhig",
+        "options": [
+          "Laut oder ruhig",
+          "Überall nur laut",
+          "Immer ohne andere Menschen"
+        ]
+      },
+      {
+        "prompt": "Welches Beispiel für einen guten Vorsatz wird genannt?",
+        "answer": "Mehr Zeit mit Angehörigen verbringen",
+        "options": [
+          "Mehr Zeit mit Angehörigen verbringen",
+          "Jeden Tag ein Fest feiern",
+          "Keine anderen Kalender beachten"
+        ]
+      },
+      {
+        "prompt": "Warum ist der erste Januar nicht für alle ein Neujahrstag?",
+        "answer": "Kulturelle und religiöse Kalender unterscheiden sich.",
+        "options": [
+          "Kulturelle und religiöse Kalender unterscheiden sich.",
+          "Alle Länder verwenden denselben Kalender.",
+          "Der Januar hat überall ein anderes Wetter."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yennayer",
+    "name": "Yennayer",
+    "icon": "🌾",
+    "region": "Amazigh communities · North Africa",
+    "anchor": "01-12",
+    "description": "Yennayer ist das amazighische Neujahrsfest und gehört zum landwirtschaftlichen Kalender der Amazigh. In Algerien ist der 12. Januar ein gesetzlicher Feiertag. Viele Familien kommen zusammen und bereiten ein besonderes Essen zu; welche Gerichte auf den Tisch kommen, unterscheidet sich je nach Region. Das Fest erinnert an die Verbindung zwischen Mensch, Jahreszeiten und Landwirtschaft. Für viele Menschen ist Yennayer auch eine Gelegenheit, die amazighische Sprache und Kultur an jüngere Generationen weiterzugeben. Nicht alle Gemeinschaften feiern am gleichen Tag oder auf dieselbe Weise.",
+    "questions": [
+      {
+        "prompt": "Mit welchem Kalender ist Yennayer verbunden?",
+        "answer": "Mit dem landwirtschaftlichen Kalender",
+        "options": [
+          "Mit dem landwirtschaftlichen Kalender",
+          "Mit dem Schulkalender",
+          "Mit dem gregorianischen Monatsbeginn"
+        ]
+      },
+      {
+        "prompt": "Wann ist der Feiertag in Algerien?",
+        "answer": "Am 12. Januar",
+        "options": [
+          "Am 12. Januar",
+          "Am 1. Januar",
+          "Am 12. Februar"
+        ]
+      },
+      {
+        "prompt": "Warum können die Festgerichte unterschiedlich sein?",
+        "answer": "Die Bräuche unterscheiden sich regional.",
+        "options": [
+          "Die Bräuche unterscheiden sich regional.",
+          "Das Fest dauert in jeder Familie ein Jahr.",
+          "Es gibt ein einziges vorgeschriebenes Gericht."
+        ]
+      },
+      {
+        "prompt": "Was möchten viele Menschen weitergeben?",
+        "answer": "Die amazighische Sprache und Kultur",
+        "options": [
+          "Die amazighische Sprache und Kultur",
+          "Einen neuen internationalen Kalender",
+          "Ein bestimmtes Kochrezept als Pflicht"
+        ]
+      },
+      {
+        "prompt": "Welche Aussage fasst den Text zusammen?",
+        "answer": "Yennayer verbindet Neujahr, Landwirtschaft und kulturelles Erbe.",
+        "options": [
+          "Yennayer verbindet Neujahr, Landwirtschaft und kulturelles Erbe.",
+          "Yennayer ist nur ein landwirtschaftlicher Arbeitstag.",
+          "Yennayer wird überall identisch gefeiert."
+        ]
+      },
+      {
+        "prompt": "Welcher Kalender ist mit Yennayer verbunden?",
+        "answer": "Der landwirtschaftliche Kalender der Amazigh",
+        "options": [
+          "Der landwirtschaftliche Kalender der Amazigh",
+          "Ein ausschließlich städtischer Kalender",
+          "Der Schulkalender"
+        ]
+      },
+      {
+        "prompt": "Was gilt in Algerien für den 12. Januar?",
+        "answer": "Er ist ein gesetzlicher Feiertag.",
+        "options": [
+          "Er ist ein gesetzlicher Feiertag.",
+          "Er ist immer der erste Schultag.",
+          "Er ist ein gewöhnlicher Arbeitstag."
+        ]
+      },
+      {
+        "prompt": "Was können jüngere Generationen bei dem Fest lernen?",
+        "answer": "Amazighische Sprache und Kultur",
+        "options": [
+          "Amazighische Sprache und Kultur",
+          "Nur die Namen von Monaten",
+          "Überall dasselbe Rezept"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "timkat",
+    "name": "Timkat",
+    "icon": "💧",
+    "region": "Ethiopia",
+    "anchor": {
+      "2027": "01-19"
+    },
+    "description": "Timkat ist ein wichtiges Fest in der äthiopisch-orthodoxen Kirche. Es erinnert an die Taufe Jesu. In vielen Gemeinden tragen Prozessionen religiöse Gegenstände zu einem Ort, an dem Wasser gesegnet wird. Gläubige kommen zum Gebet und zum gemeinsamen Feiern zusammen. Die Bedeutung des Wassers steht im Mittelpunkt, während Musik und öffentliche Umzüge das Fest für viele Menschen sichtbar machen. Besucher sollten beachten, dass es sich nicht nur um ein öffentliches Spektakel, sondern auch um eine religiöse Feier handelt.",
+    "questions": [
+      {
+        "prompt": "Woran erinnert Timkat?",
+        "answer": "An die Taufe Jesu",
+        "options": [
+          "An die Taufe Jesu",
+          "An die Ernte",
+          "An die Gründung einer Stadt"
+        ]
+      },
+      {
+        "prompt": "Welche Rolle spielt Wasser?",
+        "answer": "Es wird gesegnet und hat religiöse Bedeutung.",
+        "options": [
+          "Es wird gesegnet und hat religiöse Bedeutung.",
+          "Es dient nur der Kühlung.",
+          "Es ist beim Fest verboten."
+        ]
+      },
+      {
+        "prompt": "Was gehört zu vielen Feiern?",
+        "answer": "Prozessionen und Gebete",
+        "options": [
+          "Prozessionen und Gebete",
+          "Ein ausschließlich privates Essen",
+          "Ein sportlicher Wettbewerb"
+        ]
+      },
+      {
+        "prompt": "Was sollten Besucher beachten?",
+        "answer": "Das Fest hat religiöse Bedeutung.",
+        "options": [
+          "Das Fest hat religiöse Bedeutung.",
+          "Alle Besucher müssen teilnehmen.",
+          "Musik ist grundsätzlich verboten."
+        ]
+      },
+      {
+        "prompt": "Was ist das Hauptthema des Textes?",
+        "answer": "Ein religiöses Fest und seine sichtbaren Bräuche",
+        "options": [
+          "Ein religiöses Fest und seine sichtbaren Bräuche",
+          "Die Geschichte des äthiopischen Verkehrs",
+          "Die Herstellung von Trinkwasser"
+        ]
+      },
+      {
+        "prompt": "Wohin führen die Prozessionen in vielen Gemeinden?",
+        "answer": "Zu einem Ort, an dem Wasser gesegnet wird",
+        "options": [
+          "Zu einem Ort, an dem Wasser gesegnet wird",
+          "Zu einem Sportwettbewerb",
+          "Zu einem Markt ohne religiöse Bedeutung"
+        ]
+      },
+      {
+        "prompt": "Was tun die Gläubigen gemeinsam?",
+        "answer": "Beten und feiern",
+        "options": [
+          "Beten und feiern",
+          "Nur öffentliche Umzüge beobachten",
+          "Wettbewerbe veranstalten"
+        ]
+      },
+      {
+        "prompt": "Warum reicht es nicht, Timkat als Spektakel zu betrachten?",
+        "answer": "Es hat auch eine religiöse Bedeutung.",
+        "options": [
+          "Es hat auch eine religiöse Bedeutung.",
+          "Es findet ausschließlich privat statt.",
+          "Musik ist grundsätzlich verboten."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lunar",
+    "name": "Lunar New Year",
+    "icon": "🏮",
+    "region": "East and Southeast Asia",
+    "anchor": {
+      "2026": "02-17",
+      "2027": "02-06"
+    },
+    "description": "Das Mondneujahr wird in vielen ost- und südostasiatischen Gemeinschaften gefeiert. Die Termine richten sich nach den jeweiligen Kalendern und liegen nicht jedes Jahr auf demselben Datum des gregorianischen Kalenders. Viele Menschen reisen zu ihren Familien und teilen ein Festessen. In manchen Traditionen schmücken Lichter, rote Dekorationen oder andere Glückssymbole die Häuser. Die Namen und Bräuche des Festes unterscheiden sich von Land zu Land. Deshalb sollte man das Mondneujahr nicht als eine einzige, überall identische Feier verstehen.",
+    "questions": [
+      {
+        "prompt": "Warum ändert sich das Datum?",
+        "answer": "Weil andere Kalender verwendet werden.",
+        "options": [
+          "Weil andere Kalender verwendet werden.",
+          "Weil jede Familie das Datum frei bestimmt.",
+          "Weil es keinen Kalender gibt."
+        ]
+      },
+      {
+        "prompt": "Warum reisen viele Menschen?",
+        "answer": "Um ihre Familien zu besuchen.",
+        "options": [
+          "Um ihre Familien zu besuchen.",
+          "Um eine neue Wohnung zu suchen.",
+          "Um allein zu bleiben."
+        ]
+      },
+      {
+        "prompt": "Was kann Häuser schmücken?",
+        "answer": "Lichter oder Glückssymbole",
+        "options": [
+          "Lichter oder Glückssymbole",
+          "Nur offizielle Dokumente",
+          "Ausschließlich Blumen ohne Farben"
+        ]
+      },
+      {
+        "prompt": "Welche Aussage trifft auf die Bräuche zu?",
+        "answer": "Sie unterscheiden sich zwischen Ländern.",
+        "options": [
+          "Sie unterscheiden sich zwischen Ländern.",
+          "Sie sind überall gesetzlich gleich.",
+          "Sie finden nur in einer Stadt statt."
+        ]
+      },
+      {
+        "prompt": "Was möchte der letzte Satz deutlich machen?",
+        "answer": "Es gibt mehrere Traditionen des Mondneujahrs.",
+        "options": [
+          "Es gibt mehrere Traditionen des Mondneujahrs.",
+          "Alle Menschen feiern am selben Ort.",
+          "Das Fest hat keine kulturelle Bedeutung."
+        ]
+      },
+      {
+        "prompt": "Was tun viele Menschen vor dem Fest?",
+        "answer": "Sie reisen zu ihren Familien.",
+        "options": [
+          "Sie reisen zu ihren Familien.",
+          "Sie meiden ihre Angehörigen.",
+          "Sie verbringen alle das Fest am Arbeitsplatz."
+        ]
+      },
+      {
+        "prompt": "Welche Dekorationen nennt der Text?",
+        "answer": "Lichter, rote Dekorationen und Glückssymbole",
+        "options": [
+          "Lichter, rote Dekorationen und Glückssymbole",
+          "Nur weiße Blumen",
+          "Ausschließlich Kalenderblätter"
+        ]
+      },
+      {
+        "prompt": "Warum sollte man nicht von einer überall identischen Feier sprechen?",
+        "answer": "Namen und Bräuche sind je nach Land verschieden.",
+        "options": [
+          "Namen und Bräuche sind je nach Land verschieden.",
+          "Das Fest hat überall denselben Namen.",
+          "Es gibt keine familiären Traditionen."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carnival",
+    "name": "Carnival",
+    "icon": "🎭",
+    "region": "Brazil · Caribbean · Europe",
+    "anchor": {
+      "2027": "02-09"
+    },
+    "description": "Karneval ist in vielen Teilen der Welt eine Zeit der Musik, der Kostüme und der Umzüge. In Brasilien bereiten Sambaschulen ihre Auftritte oft lange im Voraus vor. Tänzerinnen, Musiker und andere Beteiligte arbeiten gemeinsam an einer Aufführung. In anderen Regionen stehen Masken, lokale Musik oder Straßenfeste im Vordergrund. Viele Karnevalstraditionen sind mit der Zeit vor der christlichen Fastenzeit verbunden. Obwohl die Feiern unterschiedlich aussehen, spielen gemeinschaftliche Vorbereitung und Kreativität häufig eine wichtige Rolle.",
+    "questions": [
+      {
+        "prompt": "Was bereiten Sambaschulen vor?",
+        "answer": "Gemeinsame Auftritte",
+        "options": [
+          "Gemeinsame Auftritte",
+          "Einen Sportlehrplan",
+          "Eine Ausstellung über Kalender"
+        ]
+      },
+      {
+        "prompt": "Wer arbeitet laut Text zusammen?",
+        "answer": "Tänzer, Musiker und weitere Beteiligte",
+        "options": [
+          "Tänzer, Musiker und weitere Beteiligte",
+          "Nur Touristen",
+          "Nur einzelne Besucher"
+        ]
+      },
+      {
+        "prompt": "Was kann in anderen Regionen wichtig sein?",
+        "answer": "Masken und Straßenfeste",
+        "options": [
+          "Masken und Straßenfeste",
+          "Ausschließlich Sambaschulen",
+          "Ein Verbot von Musik"
+        ]
+      },
+      {
+        "prompt": "Mit welcher Zeit sind viele Traditionen verbunden?",
+        "answer": "Mit der Zeit vor der Fastenzeit",
+        "options": [
+          "Mit der Zeit vor der Fastenzeit",
+          "Mit dem Beginn des Schuljahres",
+          "Mit der Zeit nach der Ernte"
+        ]
+      },
+      {
+        "prompt": "Welches Thema verbindet viele Feiern?",
+        "answer": "Gemeinschaftliche Kreativität",
+        "options": [
+          "Gemeinschaftliche Kreativität",
+          "Einheitliche Kostüme weltweit",
+          "Wettbewerb ohne Zusammenarbeit"
+        ]
+      },
+      {
+        "prompt": "Wer arbeitet an den Aufführungen mit?",
+        "answer": "Tanzende, Musizierende und andere Beteiligte",
+        "options": [
+          "Tanzende, Musizierende und andere Beteiligte",
+          "Nur die Zuschauer",
+          "Ausschließlich Reiseführer"
+        ]
+      },
+      {
+        "prompt": "Mit welcher Zeit sind viele Karnevalstraditionen verbunden?",
+        "answer": "Mit der Zeit vor der christlichen Fastenzeit",
+        "options": [
+          "Mit der Zeit vor der christlichen Fastenzeit",
+          "Mit dem Beginn des Schuljahres",
+          "Mit der Ernte im Herbst"
+        ]
+      },
+      {
+        "prompt": "Welche regionalen Unterschiede erwähnt der Text?",
+        "answer": "Masken, lokale Musik oder Straßenfeste",
+        "options": [
+          "Masken, lokale Musik oder Straßenfeste",
+          "Überall dieselbe Aufführung",
+          "Ausschließlich Samba"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ramadan",
+    "name": "Ramadan",
+    "icon": "🌙",
+    "region": "Muslim communities worldwide",
+    "anchor": {
+      "2027": "02-08"
+    },
+    "description": "Ramadan ist ein Monat im islamischen Kalender. Viele Musliminnen und Muslime verzichten tagsüber auf Essen und Trinken; für Menschen, die aus bestimmten Gründen nicht fasten können, gibt es Ausnahmen. Nach Sonnenuntergang wird das Fasten gebrochen, oft im Kreis der Familie oder mit Gästen. Neben dem Fasten sind Gebet, Besinnung und Hilfe für andere wichtige Themen. Weil sich der islamische Kalender nach dem Mond richtet, verschiebt sich Ramadan im gregorianischen Kalender. Das Ende des Monats wird mit dem Fest des Fastenbrechens begangen.",
+    "questions": [
+      {
+        "prompt": "Wann wird das tägliche Fasten gebrochen?",
+        "answer": "Nach Sonnenuntergang",
+        "options": [
+          "Nach Sonnenuntergang",
+          "Kurz nach Sonnenaufgang",
+          "Immer um zwölf Uhr"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über das Fasten?",
+        "answer": "Es gibt Ausnahmen.",
+        "options": [
+          "Es gibt Ausnahmen.",
+          "Alle Menschen müssen ohne Ausnahme fasten.",
+          "Es findet nur nachts statt."
+        ]
+      },
+      {
+        "prompt": "Welche Tätigkeit ist neben dem Fasten wichtig?",
+        "answer": "Hilfe für andere",
+        "options": [
+          "Hilfe für andere",
+          "Ein sportlicher Wettkampf",
+          "Der Kauf neuer Möbel"
+        ]
+      },
+      {
+        "prompt": "Warum verschiebt sich Ramadan im gregorianischen Kalender?",
+        "answer": "Der islamische Kalender richtet sich nach dem Mond.",
+        "options": [
+          "Der islamische Kalender richtet sich nach dem Mond.",
+          "Der Monat wird jedes Jahr neu erfunden.",
+          "Der Kalender richtet sich nach der Temperatur."
+        ]
+      },
+      {
+        "prompt": "Was folgt auf Ramadan?",
+        "answer": "Das Fest des Fastenbrechens",
+        "options": [
+          "Das Fest des Fastenbrechens",
+          "Das Mondneujahr in Ostasien",
+          "Der Beginn des Schuljahres"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über Menschen, die nicht fasten können?",
+        "answer": "Für sie gibt es Ausnahmen aus bestimmten Gründen.",
+        "options": [
+          "Für sie gibt es Ausnahmen aus bestimmten Gründen.",
+          "Es gibt keinerlei Ausnahmen.",
+          "Sie dürfen nicht an gemeinsamen Mahlzeiten teilnehmen."
+        ]
+      },
+      {
+        "prompt": "Mit wem wird das Fasten oft gebrochen?",
+        "answer": "Mit der Familie oder mit Gästen",
+        "options": [
+          "Mit der Familie oder mit Gästen",
+          "Immer allein",
+          "Ausschließlich mit Arbeitskollegen"
+        ]
+      },
+      {
+        "prompt": "Welches Fest beendet den Ramadan?",
+        "answer": "Das Fest des Fastenbrechens",
+        "options": [
+          "Das Fest des Fastenbrechens",
+          "Das Mondneujahr",
+          "Ein Fest zur Sommersonnenwende"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eid-fitr",
+    "name": "Eid al-Fitr",
+    "icon": "🌙",
+    "region": "Muslim communities worldwide",
+    "anchor": {
+      "2027": "03-10"
+    },
+    "description": "Das Fest des Fastenbrechens markiert das Ende des Ramadan. Viele Familien beginnen den Festtag mit einem Gebet und besuchen anschließend Verwandte oder Freunde. Häufig werden besondere Speisen vorbereitet und gute Wünsche ausgetauscht. Auch Menschen, die Unterstützung benötigen, sollen am Fest teilhaben können. Die genauen Termine können sich je nach lokaler Bestimmung des Mondmonats unterscheiden. Das Fest ist eine Zeit der Freude, aber auch der Dankbarkeit und der Verantwortung füreinander.",
+    "questions": [
+      {
+        "prompt": "Was markiert das Fest?",
+        "answer": "Das Ende des Ramadan",
+        "options": [
+          "Das Ende des Ramadan",
+          "Den Beginn des Ramadan",
+          "Den Jahresbeginn im Januar"
+        ]
+      },
+      {
+        "prompt": "Was machen viele Familien nach dem Gebet?",
+        "answer": "Sie besuchen Verwandte oder Freunde.",
+        "options": [
+          "Sie besuchen Verwandte oder Freunde.",
+          "Sie bleiben zwingend allein.",
+          "Sie beginnen eine lange Fastenzeit."
+        ]
+      },
+      {
+        "prompt": "Warum ist Unterstützung wichtig?",
+        "answer": "Auch Menschen in Not sollen teilhaben können.",
+        "options": [
+          "Auch Menschen in Not sollen teilhaben können.",
+          "Damit alle dieselben Speisen kaufen.",
+          "Damit das Fest länger dauert."
+        ]
+      },
+      {
+        "prompt": "Warum können die Termine variieren?",
+        "answer": "Wegen der lokalen Bestimmung des Mondmonats",
+        "options": [
+          "Wegen der lokalen Bestimmung des Mondmonats",
+          "Wegen unterschiedlicher Schulferien",
+          "Wegen der Wahl des Festessens"
+        ]
+      },
+      {
+        "prompt": "Welche Werte nennt der Text?",
+        "answer": "Dankbarkeit und Verantwortung füreinander",
+        "options": [
+          "Dankbarkeit und Verantwortung füreinander",
+          "Wettbewerb und Reichtum",
+          "Stille und Abstand zu anderen"
+        ]
+      },
+      {
+        "prompt": "Was tun viele Familien nach dem Gebet?",
+        "answer": "Verwandte oder Freunde besuchen",
+        "options": [
+          "Verwandte oder Freunde besuchen",
+          "Den Ramadan neu beginnen",
+          "Auf alle Mahlzeiten verzichten"
+        ]
+      },
+      {
+        "prompt": "Wer soll ebenfalls am Fest teilhaben können?",
+        "answer": "Menschen, die Unterstützung benötigen",
+        "options": [
+          "Menschen, die Unterstützung benötigen",
+          "Nur die Gastgeber",
+          "Nur Menschen ohne Verwandte"
+        ]
+      },
+      {
+        "prompt": "Welche Werte nennt der letzte Satz neben Freude?",
+        "answer": "Dankbarkeit und Verantwortung füreinander",
+        "options": [
+          "Dankbarkeit und Verantwortung füreinander",
+          "Wettbewerb und Reichtum",
+          "Ruhe und Einsamkeit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nowruz",
+    "name": "Nowruz",
+    "icon": "🌱",
+    "region": "Iran · Central Asia · West Asia",
+    "anchor": "03-20",
+    "description": "Nowruz ist ein Neujahrsfest rund um den Beginn des Frühlings. Es wird in verschiedenen Gemeinschaften West- und Zentralasiens sowie darüber hinaus gefeiert. Viele Menschen reinigen vor dem Fest ihre Wohnungen und bereiten ein besonderes Treffen mit der Familie vor. Bestimmte Symbole erinnern an Wachstum, Gesundheit oder einen neuen Anfang; ihre Verwendung unterscheidet sich je nach Tradition. Der Wechsel der Jahreszeit verbindet das Fest mit der Natur. Nowruz kann deshalb zugleich ein Familienfest und ein Ausdruck kultureller Zugehörigkeit sein.",
+    "questions": [
+      {
+        "prompt": "Mit welcher Jahreszeit ist Nowruz verbunden?",
+        "answer": "Mit dem Frühling",
+        "options": [
+          "Mit dem Frühling",
+          "Mit dem Spätherbst",
+          "Mit dem Hochsommer"
+        ]
+      },
+      {
+        "prompt": "Was machen viele Menschen vor dem Fest?",
+        "answer": "Sie reinigen ihre Wohnungen.",
+        "options": [
+          "Sie reinigen ihre Wohnungen.",
+          "Sie ziehen zwingend um.",
+          "Sie schließen ihre Häuser für die Familie."
+        ]
+      },
+      {
+        "prompt": "Woran erinnern manche Symbole?",
+        "answer": "An Wachstum und einen neuen Anfang",
+        "options": [
+          "An Wachstum und einen neuen Anfang",
+          "An eine verlorene Sportveranstaltung",
+          "An ein Ende ohne Neubeginn"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über die Symbole?",
+        "answer": "Ihre Verwendung hängt von der Tradition ab.",
+        "options": [
+          "Ihre Verwendung hängt von der Tradition ab.",
+          "Alle Gemeinschaften verwenden dieselben.",
+          "Sie haben keine Bedeutung."
+        ]
+      },
+      {
+        "prompt": "Warum ist die Natur für Nowruz wichtig?",
+        "answer": "Der Wechsel der Jahreszeit steht mit dem Fest in Verbindung.",
+        "options": [
+          "Der Wechsel der Jahreszeit steht mit dem Fest in Verbindung.",
+          "Das Fest darf nur im Wald stattfinden.",
+          "Es wird ausschließlich von Landwirten gefeiert."
+        ]
+      },
+      {
+        "prompt": "Wann findet Nowruz statt?",
+        "answer": "Rund um den Frühlingsbeginn",
+        "options": [
+          "Rund um den Frühlingsbeginn",
+          "Rund um den Winterbeginn",
+          "Immer mitten im Sommer"
+        ]
+      },
+      {
+        "prompt": "In welchen Regionen wird Nowruz unter anderem gefeiert?",
+        "answer": "In West- und Zentralasien",
+        "options": [
+          "In West- und Zentralasien",
+          "Ausschließlich in Nordamerika",
+          "Nur im südlichen Afrika"
+        ]
+      },
+      {
+        "prompt": "Woran erinnern bestimmte Symbole?",
+        "answer": "An Wachstum, Gesundheit und einen neuen Anfang",
+        "options": [
+          "An Wachstum, Gesundheit und einen neuen Anfang",
+          "Nur an den vergangenen Winter",
+          "An sportliche Wettbewerbe"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "holi",
+    "name": "Holi",
+    "icon": "🎨",
+    "region": "South Asia · diaspora",
+    "anchor": {
+      "2027": "03-22"
+    },
+    "description": "Holi ist ein Frühlingsfest mit hinduistischen Wurzeln. An vielen Orten werfen Menschen farbiges Pulver oder spielen mit gefärbtem Wasser. Die Farben machen die Feier besonders sichtbar und können Freude und Gemeinschaft ausdrücken. Es gibt unterschiedliche religiöse Geschichten und regionale Bräuche, die mit Holi verbunden sind. Wer an öffentlichen Feiern teilnimmt, sollte die Wünsche anderer respektieren und niemanden ungefragt mit Farbe bewerfen. Das Fest ist also nicht nur ein farbenfrohes Bild, sondern auch ein Anlass für Begegnungen.",
+    "questions": [
+      {
+        "prompt": "Was verwenden viele Menschen bei Holi?",
+        "answer": "Farbiges Pulver oder gefärbtes Wasser",
+        "options": [
+          "Farbiges Pulver oder gefärbtes Wasser",
+          "Nur weiße Stoffe",
+          "Ausschließlich Kerzen"
+        ]
+      },
+      {
+        "prompt": "Was können die Farben ausdrücken?",
+        "answer": "Freude und Gemeinschaft",
+        "options": [
+          "Freude und Gemeinschaft",
+          "Die Pflicht zur Einsamkeit",
+          "Das Ende aller Traditionen"
+        ]
+      },
+      {
+        "prompt": "Was unterscheidet sich je nach Region?",
+        "answer": "Religiöse Geschichten und Bräuche",
+        "options": [
+          "Religiöse Geschichten und Bräuche",
+          "Die Tatsache, dass Farben existieren",
+          "Die Bedeutung des Wortes Frühling"
+        ]
+      },
+      {
+        "prompt": "Wie sollte man andere behandeln?",
+        "answer": "Ihre Wünsche respektieren",
+        "options": [
+          "Ihre Wünsche respektieren",
+          "Alle ungefragt mit Farbe bewerfen",
+          "Sie zum Mitmachen zwingen"
+        ]
+      },
+      {
+        "prompt": "Welche Aussage beschreibt Holi im Text?",
+        "answer": "Es verbindet farbenfrohe Feiern mit Begegnungen und Traditionen.",
+        "options": [
+          "Es verbindet farbenfrohe Feiern mit Begegnungen und Traditionen.",
+          "Es ist nur eine Ausstellung von Farben.",
+          "Es ist überall ein identischer Wettkampf."
+        ]
+      },
+      {
+        "prompt": "Womit feiern Menschen an vielen Orten?",
+        "answer": "Mit farbigem Pulver oder gefärbtem Wasser",
+        "options": [
+          "Mit farbigem Pulver oder gefärbtem Wasser",
+          "Nur mit Kerzen",
+          "Nur mit Masken"
+        ]
+      },
+      {
+        "prompt": "Wie sollen Teilnehmer die Wünsche anderer behandeln?",
+        "answer": "Sie sollen sie respektieren.",
+        "options": [
+          "Sie sollen sie respektieren.",
+          "Sie dürfen sie ignorieren.",
+          "Sie sollen alle Menschen ungefragt bewerfen."
+        ]
+      },
+      {
+        "prompt": "Was erklärt die Vielfalt der Feierformen?",
+        "answer": "Unterschiedliche religiöse Geschichten und regionale Bräuche",
+        "options": [
+          "Unterschiedliche religiöse Geschichten und regionale Bräuche",
+          "Ein einziges vorgeschriebenes Ritual",
+          "Ein Verbot regionaler Traditionen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "easter",
+    "name": "Easter",
+    "icon": "🥚",
+    "region": "Christian communities worldwide",
+    "anchor": {
+      "2027": "03-28"
+    },
+    "description": "Ostern ist ein christliches Fest, das an die Auferstehung Jesu erinnert. Viele Gemeinden feiern Gottesdienste; daneben gibt es regionale und familiäre Bräuche. In manchen Gegenden werden Eier bemalt oder versteckt, und Kinder suchen sie. Solche Aktivitäten gehören nicht in allen Gemeinschaften in gleicher Weise zum Fest. Auch die Termine können sich zwischen christlichen Traditionen unterscheiden. Ein Blick auf Ostern zeigt, wie religiöse Bedeutung und alltägliche Familienbräuche miteinander verbunden sein können.",
+    "questions": [
+      {
+        "prompt": "Woran erinnert Ostern?",
+        "answer": "An die Auferstehung Jesu",
+        "options": [
+          "An die Auferstehung Jesu",
+          "An seine Taufe",
+          "An den Jahreswechsel"
+        ]
+      },
+      {
+        "prompt": "Was machen Kinder in manchen Gegenden?",
+        "answer": "Sie suchen versteckte Eier.",
+        "options": [
+          "Sie suchen versteckte Eier.",
+          "Sie bauen jedes Jahr ein Haus.",
+          "Sie besuchen ausschließlich den Markt."
+        ]
+      },
+      {
+        "prompt": "Welche Aussage über Bräuche stimmt?",
+        "answer": "Sie unterscheiden sich regional.",
+        "options": [
+          "Sie unterscheiden sich regional.",
+          "Sie sind überall verpflichtend.",
+          "Sie sind nur für Erwachsene bestimmt."
+        ]
+      },
+      {
+        "prompt": "Was kann sich zwischen christlichen Traditionen unterscheiden?",
+        "answer": "Der Termin des Festes",
+        "options": [
+          "Der Termin des Festes",
+          "Die Zahl der Monate",
+          "Die Bedeutung von Wasser als Getränk"
+        ]
+      },
+      {
+        "prompt": "Was zeigt das Fest laut Text?",
+        "answer": "Religiöse Bedeutung und Familienbräuche können verbunden sein.",
+        "options": [
+          "Religiöse Bedeutung und Familienbräuche können verbunden sein.",
+          "Alle Familien haben dieselben Regeln.",
+          "Religiöse Feiern kennen keine regionalen Bräuche."
+        ]
+      },
+      {
+        "prompt": "Was tun viele Gemeinden?",
+        "answer": "Sie feiern Gottesdienste.",
+        "options": [
+          "Sie feiern Gottesdienste.",
+          "Sie veranstalten ausschließlich Eiersuchen.",
+          "Sie verzichten auf jede Feier."
+        ]
+      },
+      {
+        "prompt": "Was zeigt das Beispiel der Ostereier über die Bräuche?",
+        "answer": "Regionale und familiäre Aktivitäten ergänzen religiöse Feiern.",
+        "options": [
+          "Regionale und familiäre Aktivitäten ergänzen religiöse Feiern.",
+          "Alle Gemeinden müssen dieselben Aktivitäten anbieten.",
+          "Eiersuchen ersetzt überall den Gottesdienst."
+        ]
+      },
+      {
+        "prompt": "Sind die Termine in allen christlichen Traditionen gleich?",
+        "answer": "Nein, sie können sich unterscheiden.",
+        "options": [
+          "Nein, sie können sich unterscheiden.",
+          "Ja, immer.",
+          "Der Text nennt überhaupt keine Termine."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hanami",
+    "name": "Hanami",
+    "icon": "🌸",
+    "region": "Japan",
+    "anchor": "04-01",
+    "description": "In Japan genießen Menschen beim Hanami die Blüte der Kirschbäume. Viele treffen sich in Parks, um die Blüten zu betrachten oder gemeinsam zu essen. Der Zeitpunkt der Blüte hängt von der Region und vom Wetter ab. Da die Blüten nur kurze Zeit zu sehen sind, planen manche Menschen ihren Besuch nach den Blütenmeldungen. Die kurze Blütezeit kann auch daran erinnern, dass schöne Momente vergänglich sind. Beim Besuch öffentlicher Parks gehört es dazu, Rücksicht auf andere und auf die Bäume zu nehmen.",
+    "questions": [
+      {
+        "prompt": "Was betrachten Menschen beim Hanami?",
+        "answer": "Kirschblüten",
+        "options": [
+          "Kirschblüten",
+          "Herbstlaub",
+          "Schneeflocken"
+        ]
+      },
+      {
+        "prompt": "Warum ist der Zeitpunkt unterschiedlich?",
+        "answer": "Er hängt von Region und Wetter ab.",
+        "options": [
+          "Er hängt von Region und Wetter ab.",
+          "Er wird von jedem Besucher festgelegt.",
+          "Kirschbäume blühen nur nachts."
+        ]
+      },
+      {
+        "prompt": "Warum beachten manche Menschen Blütenmeldungen?",
+        "answer": "Die Blüten sind nur kurze Zeit sichtbar.",
+        "options": [
+          "Die Blüten sind nur kurze Zeit sichtbar.",
+          "Die Parks sind immer geschlossen.",
+          "Die Bäume werden täglich ausgetauscht."
+        ]
+      },
+      {
+        "prompt": "Woran kann die Blüte erinnern?",
+        "answer": "An die Vergänglichkeit schöner Momente",
+        "options": [
+          "An die Vergänglichkeit schöner Momente",
+          "An die Pflicht zum Arbeiten",
+          "An die Dauerhaftigkeit aller Dinge"
+        ]
+      },
+      {
+        "prompt": "Wie sollte man sich im Park verhalten?",
+        "answer": "Rücksicht auf andere und die Bäume nehmen",
+        "options": [
+          "Rücksicht auf andere und die Bäume nehmen",
+          "Zweige für alle Besucher abbrechen",
+          "Jeden Platz für sich allein beanspruchen"
+        ]
+      },
+      {
+        "prompt": "Wo treffen sich viele Menschen?",
+        "answer": "In Parks",
+        "options": [
+          "In Parks",
+          "Ausschließlich in Wohnungen",
+          "In geschlossenen Sporthallen"
+        ]
+      },
+      {
+        "prompt": "Warum werden Blütenmeldungen beachtet?",
+        "answer": "Die Blüten sind nur kurze Zeit sichtbar.",
+        "options": [
+          "Die Blüten sind nur kurze Zeit sichtbar.",
+          "Die Bäume blühen das ganze Jahr.",
+          "Parks sind grundsätzlich geschlossen."
+        ]
+      },
+      {
+        "prompt": "Worauf sollen Besucher Rücksicht nehmen?",
+        "answer": "Auf andere Menschen und die Bäume",
+        "options": [
+          "Auf andere Menschen und die Bäume",
+          "Nur auf die eigenen Fotos",
+          "Nur auf das eigene Essen"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "songkran",
+    "name": "Songkran",
+    "icon": "💦",
+    "region": "Thailand",
+    "anchor": "04-13",
+    "description": "Songkran ist das traditionelle thailändische Neujahrsfest. Wasser spielt dabei eine wichtige Rolle und steht unter anderem für Reinigung und Erneuerung. In vielen Orten gibt es öffentliche Wasserfeiern, während in Familien auch ruhigere Bräuche gepflegt werden. Manche Menschen besuchen Tempel oder zeigen älteren Angehörigen ihren Respekt. Das Fest verbindet also ausgelassene Aktivitäten mit persönlichen und religiösen Traditionen. Welche Form der Feier angemessen ist, hängt auch vom Ort und von den Menschen ab, die daran teilnehmen.",
+    "questions": [
+      {
+        "prompt": "Was feiert man bei Songkran?",
+        "answer": "Das traditionelle thailändische Neujahr",
+        "options": [
+          "Das traditionelle thailändische Neujahr",
+          "Das Ende des Sommers",
+          "Den Beginn eines Sportturniers"
+        ]
+      },
+      {
+        "prompt": "Wofür kann Wasser stehen?",
+        "answer": "Für Reinigung und Erneuerung",
+        "options": [
+          "Für Reinigung und Erneuerung",
+          "Für einen neuen Schulabschluss",
+          "Für den Verzicht auf Gemeinschaft"
+        ]
+      },
+      {
+        "prompt": "Was machen manche Menschen außerdem?",
+        "answer": "Sie besuchen Tempel.",
+        "options": [
+          "Sie besuchen Tempel.",
+          "Sie meiden grundsätzlich ihre Familien.",
+          "Sie feiern nur am Arbeitsplatz."
+        ]
+      },
+      {
+        "prompt": "Wie werden ältere Angehörige erwähnt?",
+        "answer": "Man zeigt ihnen Respekt.",
+        "options": [
+          "Man zeigt ihnen Respekt.",
+          "Sie dürfen nicht teilnehmen.",
+          "Sie organisieren alle öffentlichen Feiern."
+        ]
+      },
+      {
+        "prompt": "Was verdeutlicht der Text?",
+        "answer": "Songkran umfasst laute und ruhige Traditionen.",
+        "options": [
+          "Songkran umfasst laute und ruhige Traditionen.",
+          "Songkran besteht ausschließlich aus Wasserspielen.",
+          "Alle Menschen müssen gleich feiern."
+        ]
+      },
+      {
+        "prompt": "Welche Bedeutung kann Wasser haben?",
+        "answer": "Reinigung und Erneuerung",
+        "options": [
+          "Reinigung und Erneuerung",
+          "Nur sportlichen Ehrgeiz",
+          "Das Ende jeder Tradition"
+        ]
+      },
+      {
+        "prompt": "Welche ruhigeren Bräuche erwähnt der Text?",
+        "answer": "Tempelbesuche und Respekt vor älteren Angehörigen",
+        "options": [
+          "Tempelbesuche und Respekt vor älteren Angehörigen",
+          "Nur öffentliche Wasserfeiern",
+          "Ausschließlich Straßenumzüge"
+        ]
+      },
+      {
+        "prompt": "Wovon hängt eine angemessene Feierform ab?",
+        "answer": "Vom Ort und den beteiligten Menschen",
+        "options": [
+          "Vom Ort und den beteiligten Menschen",
+          "Ausschließlich von der Wassermenge",
+          "Von einem überall identischen Ablauf"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eid-adha",
+    "name": "Eid al-Adha",
+    "icon": "🤝",
+    "region": "Muslim communities worldwide",
+    "anchor": {
+      "2027": "05-17"
+    },
+    "description": "Das Opferfest erinnert an die Geschichte Ibrahims und hat im Islam eine wichtige religiöse Bedeutung. Viele Menschen kommen zum Gebet zusammen und verbringen Zeit mit ihren Angehörigen. Das Teilen von Speisen und die Unterstützung von Menschen, die Hilfe brauchen, sind wichtige Aspekte. Die konkreten Bräuche können sich je nach Land, Familie und persönlichen Möglichkeiten unterscheiden. Das Datum richtet sich nach dem islamischen Kalender. Für viele Gläubige steht nicht allein das Festessen, sondern auch die Verantwortung füreinander im Mittelpunkt.",
+    "questions": [
+      {
+        "prompt": "An wessen Geschichte erinnert das Fest?",
+        "answer": "An Ibrahim",
+        "options": [
+          "An Ibrahim",
+          "An einen römischen Kaiser",
+          "An einen modernen Sportler"
+        ]
+      },
+      {
+        "prompt": "Was machen viele Menschen gemeinsam?",
+        "answer": "Sie beten und verbringen Zeit mit Angehörigen.",
+        "options": [
+          "Sie beten und verbringen Zeit mit Angehörigen.",
+          "Sie arbeiten ohne Unterbrechung.",
+          "Sie besuchen ausschließlich Geschäfte."
+        ]
+      },
+      {
+        "prompt": "Welche Bedeutung hat das Teilen?",
+        "answer": "Es drückt Fürsorge aus.",
+        "options": [
+          "Es drückt Fürsorge aus.",
+          "Es ersetzt alle religiösen Bräuche.",
+          "Es ist nur ein Wettbewerb."
+        ]
+      },
+      {
+        "prompt": "Wonach richtet sich das Datum?",
+        "answer": "Nach dem islamischen Kalender",
+        "options": [
+          "Nach dem islamischen Kalender",
+          "Nach dem Wetterbericht",
+          "Nach den Schulprüfungen"
+        ]
+      },
+      {
+        "prompt": "Welche Botschaft vermittelt der Text?",
+        "answer": "Verantwortung füreinander ist ein wichtiger Teil des Festes.",
+        "options": [
+          "Verantwortung füreinander ist ein wichtiger Teil des Festes.",
+          "Alle Familien müssen dieselbe Mahlzeit zubereiten.",
+          "Das Fest dient nur dem Essen."
+        ]
+      },
+      {
+        "prompt": "Wonach richtet sich das Datum des Opferfestes?",
+        "answer": "Nach dem islamischen Kalender",
+        "options": [
+          "Nach dem islamischen Kalender",
+          "Nach den Schulferien",
+          "Nach dem Beginn des Sommers"
+        ]
+      },
+      {
+        "prompt": "Wer soll durch das Teilen unterstützt werden?",
+        "answer": "Menschen, die Hilfe brauchen",
+        "options": [
+          "Menschen, die Hilfe brauchen",
+          "Nur die Personen, die Gastgeber sind",
+          "Nur Menschen aus demselben Haushalt"
+        ]
+      },
+      {
+        "prompt": "Wovon können konkrete Bräuche abhängen?",
+        "answer": "Von Land, Familie und persönlichen Möglichkeiten",
+        "options": [
+          "Von Land, Familie und persönlichen Möglichkeiten",
+          "Nur von einem einheitlichen Rezept",
+          "Nur von der Tageszeit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vesak",
+    "name": "Vesak",
+    "icon": "🪷",
+    "region": "Buddhist communities · Asia and worldwide",
+    "anchor": {
+      "2027": "05-20"
+    },
+    "description": "Vesak ist für viele buddhistische Gemeinschaften ein wichtiger Feiertag. Er erinnert an Ereignisse im Leben Buddhas, wobei die Schwerpunkte je nach Tradition verschieden sein können. Viele Menschen besuchen Tempel, bringen Blumen oder Lichter mit und nehmen sich Zeit für Besinnung. Auch freundliches Handeln gegenüber anderen kann eine wichtige Rolle spielen. Die Feierformen sind nicht überall gleich, weil buddhistische Traditionen und lokale Kalender vielfältig sind. Der Text betrachtet Vesak deshalb als religiöse Gedenkzeit und als Anlass, über das eigene Handeln nachzudenken.",
+    "questions": [
+      {
+        "prompt": "Woran erinnert Vesak?",
+        "answer": "An Ereignisse im Leben Buddhas",
+        "options": [
+          "An Ereignisse im Leben Buddhas",
+          "An eine historische Schlacht",
+          "An den Wechsel des Schuljahres"
+        ]
+      },
+      {
+        "prompt": "Was bringen manche Menschen zum Tempel?",
+        "answer": "Blumen oder Lichter",
+        "options": [
+          "Blumen oder Lichter",
+          "Sportgeräte",
+          "Reisedokumente"
+        ]
+      },
+      {
+        "prompt": "Was kann neben Besinnung wichtig sein?",
+        "answer": "Freundliches Handeln",
+        "options": [
+          "Freundliches Handeln",
+          "Ein Wettbewerb um Geschenke",
+          "Ein Verbot jeder Begegnung"
+        ]
+      },
+      {
+        "prompt": "Warum unterscheiden sich Feierformen?",
+        "answer": "Traditionen und lokale Kalender sind vielfältig.",
+        "options": [
+          "Traditionen und lokale Kalender sind vielfältig.",
+          "Es gibt nur eine einzige Gemeinde.",
+          "Das Fest hat kein Thema."
+        ]
+      },
+      {
+        "prompt": "Worüber lädt Vesak zum Nachdenken ein?",
+        "answer": "Über das eigene Handeln",
+        "options": [
+          "Über das eigene Handeln",
+          "Über den Kauf eines Autos",
+          "Über die Länge der Arbeitswoche"
+        ]
+      },
+      {
+        "prompt": "Was bringen viele Menschen in Tempel mit?",
+        "answer": "Blumen oder Lichter",
+        "options": [
+          "Blumen oder Lichter",
+          "Nur Sportgeräte",
+          "Ausschließlich Bücher über Kalender"
+        ]
+      },
+      {
+        "prompt": "Welche Haltung gegenüber anderen wird erwähnt?",
+        "answer": "Freundliches Handeln",
+        "options": [
+          "Freundliches Handeln",
+          "Wettbewerb um Geschenke",
+          "Gleichgültigkeit"
+        ]
+      },
+      {
+        "prompt": "Warum sind die Feierformen nicht überall gleich?",
+        "answer": "Traditionen und lokale Kalender sind vielfältig.",
+        "options": [
+          "Traditionen und lokale Kalender sind vielfältig.",
+          "Es gibt nur einen weltweit gleichen Brauch.",
+          "Alle Tempel verwenden dieselben Regeln für Feste."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "juneteenth",
+    "name": "Juneteenth",
+    "icon": "🕊️",
+    "region": "United States",
+    "anchor": "06-19",
+    "description": "Juneteenth erinnert an den 19. Juni 1865, als in Texas die Nachricht vom Ende der Sklaverei bekannt gemacht wurde. Die Abschaffung der Sklaverei war jedoch ein längerer historischer Prozess, der nicht für alle Menschen gleichzeitig wirksam wurde. Heute würdigt der Feiertag afroamerikanische Geschichte und das Streben nach Freiheit. Bei Veranstaltungen werden historische Erfahrungen, Musik und persönliche Erinnerungen miteinander verbunden. Juneteenth bietet auch Gelegenheit, darüber nachzudenken, welche Aufgaben im Bereich der Gleichberechtigung weiterhin bestehen.",
+    "questions": [
+      {
+        "prompt": "Auf welches Jahr verweist Juneteenth?",
+        "answer": "1865",
+        "options": [
+          "1865",
+          "1965",
+          "1765"
+        ]
+      },
+      {
+        "prompt": "Wo wurde die Nachricht bekannt gemacht?",
+        "answer": "In Texas",
+        "options": [
+          "In Texas",
+          "In Kanada",
+          "In Frankreich"
+        ]
+      },
+      {
+        "prompt": "Was betont der Text zur Abschaffung der Sklaverei?",
+        "answer": "Sie war ein längerer Prozess.",
+        "options": [
+          "Sie war ein längerer Prozess.",
+          "Sie geschah überall gleichzeitig.",
+          "Sie hatte keine Auswirkungen auf Menschen."
+        ]
+      },
+      {
+        "prompt": "Welche Geschichte wird besonders gewürdigt?",
+        "answer": "Afroamerikanische Geschichte",
+        "options": [
+          "Afroamerikanische Geschichte",
+          "Die Geschichte der römischen Kaiser",
+          "Die Geschichte des europäischen Bergbaus"
+        ]
+      },
+      {
+        "prompt": "Welche Frage bleibt laut Text wichtig?",
+        "answer": "Wie Gleichberechtigung weiter gefördert werden kann",
+        "options": [
+          "Wie Gleichberechtigung weiter gefördert werden kann",
+          "Wie man Feiertage abschafft",
+          "Wie man Musik aus Veranstaltungen entfernt"
+        ]
+      },
+      {
+        "prompt": "Wo wurde 1865 die Nachricht bekannt gemacht?",
+        "answer": "In Texas",
+        "options": [
+          "In Texas",
+          "In Südafrika",
+          "In Peru"
+        ]
+      },
+      {
+        "prompt": "Warum war die Abschaffung kein einzelner Moment für alle?",
+        "answer": "Sie wurde nicht für alle gleichzeitig wirksam.",
+        "options": [
+          "Sie wurde nicht für alle gleichzeitig wirksam.",
+          "Alle Menschen wurden am selben Ort informiert.",
+          "Sie begann erst nach heutigen Veranstaltungen."
+        ]
+      },
+      {
+        "prompt": "Worüber kann man heute zusätzlich nachdenken?",
+        "answer": "Über weiterhin bestehende Aufgaben der Gleichberechtigung",
+        "options": [
+          "Über weiterhin bestehende Aufgaben der Gleichberechtigung",
+          "Nur über Musikprogramme",
+          "Über eine neue Jahreszeit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inti-raymi",
+    "name": "Inti Raymi",
+    "icon": "☀️",
+    "region": "Andean communities · Peru",
+    "anchor": "06-24",
+    "description": "Inti Raymi ist ein Fest zu Ehren der Sonne mit Wurzeln in der Kultur der Inka. In Cusco in Peru erinnern öffentliche Aufführungen an diese Geschichte. Die Sonne war für landwirtschaftliche Gemeinschaften von besonderer Bedeutung, weil Licht und Wärme das Wachstum von Pflanzen beeinflussen. Heute treffen beim Fest historische Darstellungen, kulturelle Erinnerung und Tourismus aufeinander. Die heutigen Aufführungen sind nicht einfach mit den historischen Zeremonien gleichzusetzen. Sie zeigen vielmehr, wie Menschen kulturelles Erbe in der Gegenwart sichtbar machen.",
+    "questions": [
+      {
+        "prompt": "Wem ist Inti Raymi gewidmet?",
+        "answer": "Der Sonne",
+        "options": [
+          "Der Sonne",
+          "Dem Mond",
+          "Dem Meer"
+        ]
+      },
+      {
+        "prompt": "In welcher Stadt finden bekannte Aufführungen statt?",
+        "answer": "Cusco",
+        "options": [
+          "Cusco",
+          "Berlin",
+          "Tokio"
+        ]
+      },
+      {
+        "prompt": "Warum war die Sonne für die Landwirtschaft wichtig?",
+        "answer": "Licht und Wärme beeinflussen Pflanzenwachstum.",
+        "options": [
+          "Licht und Wärme beeinflussen Pflanzenwachstum.",
+          "Sie bestimmt die Sprache der Menschen.",
+          "Sie ersetzt die Arbeit auf dem Feld."
+        ]
+      },
+      {
+        "prompt": "Was trifft heute beim Fest aufeinander?",
+        "answer": "Historische Darstellung, Erinnerung und Tourismus",
+        "options": [
+          "Historische Darstellung, Erinnerung und Tourismus",
+          "Nur landwirtschaftliche Arbeit",
+          "Ausschließlich religiöse Stille"
+        ]
+      },
+      {
+        "prompt": "Wie beschreibt der Text die heutigen Aufführungen?",
+        "answer": "Als gegenwärtigen Umgang mit kulturellem Erbe",
+        "options": [
+          "Als gegenwärtigen Umgang mit kulturellem Erbe",
+          "Als genaue Wiederholung jeder historischen Handlung",
+          "Als Veranstaltung ohne Geschichte"
+        ]
+      },
+      {
+        "prompt": "Wo finden die genannten öffentlichen Aufführungen statt?",
+        "answer": "In Cusco in Peru",
+        "options": [
+          "In Cusco in Peru",
+          "In Japan",
+          "In der Mongolei"
+        ]
+      },
+      {
+        "prompt": "Warum war die Sonne für landwirtschaftliche Gemeinschaften wichtig?",
+        "answer": "Licht und Wärme beeinflussen das Pflanzenwachstum.",
+        "options": [
+          "Licht und Wärme beeinflussen das Pflanzenwachstum.",
+          "Sie bestimmte ausschließlich den Tourismus.",
+          "Sie ersetzte jede andere Arbeit."
+        ]
+      },
+      {
+        "prompt": "Wie verhalten sich heutige Aufführungen zu historischen Zeremonien?",
+        "answer": "Sie sind nicht einfach mit ihnen gleichzusetzen.",
+        "options": [
+          "Sie sind nicht einfach mit ihnen gleichzusetzen.",
+          "Sie sind in jeder Einzelheit identisch.",
+          "Sie haben keinerlei Bezug zur Geschichte."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "matariki",
+    "name": "Matariki",
+    "icon": "✨",
+    "region": "Māori · Aotearoa New Zealand",
+    "anchor": {
+      "2027": "06-25"
+    },
+    "description": "Matariki bezeichnet einen Sternhaufen und steht für eine Zeit des Māori-Neujahrs in Aotearoa Neuseeland. Wenn die Sterne wieder sichtbar werden, verbinden viele Gemeinschaften diese Zeit mit Erinnerung und einem Blick in die Zukunft. Menschen gedenken Verstorbener, kommen zusammen und denken darüber nach, was das kommende Jahr bringen könnte. Die Bräuche und die Beobachtung des Himmels unterscheiden sich zwischen Gemeinschaften. Matariki verbindet damit Wissen über die Natur mit familiären und kulturellen Traditionen.",
+    "questions": [
+      {
+        "prompt": "Was bezeichnet Matariki?",
+        "answer": "Einen Sternhaufen",
+        "options": [
+          "Einen Sternhaufen",
+          "Einen Fluss",
+          "Einen Bergpass"
+        ]
+      },
+      {
+        "prompt": "Mit welcher Gemeinschaft ist das Neujahr verbunden?",
+        "answer": "Mit den Māori",
+        "options": [
+          "Mit den Māori",
+          "Mit den Inka",
+          "Mit den Sami allein"
+        ]
+      },
+      {
+        "prompt": "Woran denken Menschen in dieser Zeit?",
+        "answer": "An Verstorbene und das kommende Jahr",
+        "options": [
+          "An Verstorbene und das kommende Jahr",
+          "Nur an vergangene Sportergebnisse",
+          "Nur an den Kauf neuer Dinge"
+        ]
+      },
+      {
+        "prompt": "Was kann zwischen Gemeinschaften variieren?",
+        "answer": "Die Bräuche und Himmelsbeobachtung",
+        "options": [
+          "Die Bräuche und Himmelsbeobachtung",
+          "Die Existenz der Sterne",
+          "Die Zahl der Jahreszeiten weltweit"
+        ]
+      },
+      {
+        "prompt": "Was verbindet Matariki?",
+        "answer": "Naturwissen und kulturelle Traditionen",
+        "options": [
+          "Naturwissen und kulturelle Traditionen",
+          "Tourismus und einen Pflichtwettkampf",
+          "Nur Astronomie ohne menschliche Bedeutung"
+        ]
+      },
+      {
+        "prompt": "Was bezeichnet das Wort Matariki?",
+        "answer": "Einen Sternhaufen",
+        "options": [
+          "Einen Sternhaufen",
+          "Einen Festbaum",
+          "Einen historischen Markt"
+        ]
+      },
+      {
+        "prompt": "An wen denken Menschen in dieser Zeit?",
+        "answer": "An Verstorbene",
+        "options": [
+          "An Verstorbene",
+          "Nur an Reisende",
+          "Nur an Sportler"
+        ]
+      },
+      {
+        "prompt": "Was verbindet Matariki laut Text?",
+        "answer": "Naturwissen mit familiären und kulturellen Traditionen",
+        "options": [
+          "Naturwissen mit familiären und kulturellen Traditionen",
+          "Nur Sternkarten mit Tourismus",
+          "Ausschließlich Wettervorhersagen mit Arbeit"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "midsummer",
+    "name": "Midsummer",
+    "icon": "🌼",
+    "region": "Nordic countries",
+    "anchor": {
+      "2027": "06-25"
+    },
+    "description": "In Schweden wird Midsommar rund um die Sommersonnenwende gefeiert. Zu dieser Jahreszeit sind die Tage besonders lang, vor allem im Norden. Viele Menschen treffen sich draußen, schmücken einen Festbaum mit Blumen und Grün und essen gemeinsam. Nicht jede Familie gestaltet das Fest auf dieselbe Weise. Für manche ist es vor allem eine Gelegenheit, Zeit in der Natur zu verbringen; für andere stehen vertraute Lieder und Tänze im Mittelpunkt. Die langen hellen Abende prägen die Atmosphäre des Festes.",
+    "questions": [
+      {
+        "prompt": "Wann wird Midsommar gefeiert?",
+        "answer": "Rund um die Sommersonnenwende",
+        "options": [
+          "Rund um die Sommersonnenwende",
+          "Rund um den kürzesten Tag",
+          "Am ersten Januar"
+        ]
+      },
+      {
+        "prompt": "Wie sind die Tage zu dieser Zeit?",
+        "answer": "Besonders lang",
+        "options": [
+          "Besonders lang",
+          "Überall gleich kurz",
+          "Völlig dunkel"
+        ]
+      },
+      {
+        "prompt": "Womit wird der Festbaum geschmückt?",
+        "answer": "Mit Blumen und Grün",
+        "options": [
+          "Mit Blumen und Grün",
+          "Mit Schulbüchern",
+          "Mit Küchenwerkzeugen"
+        ]
+      },
+      {
+        "prompt": "Was ist manchen Familien besonders wichtig?",
+        "answer": "Zeit in der Natur",
+        "options": [
+          "Zeit in der Natur",
+          "Ein verpflichtendes Rennen",
+          "Die Feier in völliger Dunkelheit"
+        ]
+      },
+      {
+        "prompt": "Was prägt die Atmosphäre?",
+        "answer": "Die langen hellen Abende",
+        "options": [
+          "Die langen hellen Abende",
+          "Die frühen Winterstürme",
+          "Das Verbot gemeinsamer Mahlzeiten"
+        ]
+      },
+      {
+        "prompt": "Wie wird der Festbaum geschmückt?",
+        "answer": "Mit Blumen und Grün",
+        "options": [
+          "Mit Blumen und Grün",
+          "Nur mit Papierkalendern",
+          "Mit Sportgeräten"
+        ]
+      },
+      {
+        "prompt": "Wo sind die Tage besonders lang?",
+        "answer": "Vor allem im Norden",
+        "options": [
+          "Vor allem im Norden",
+          "Nur in Innenräumen",
+          "Ausschließlich im Süden"
+        ]
+      },
+      {
+        "prompt": "Was prägt die Atmosphäre des Festes?",
+        "answer": "Die langen hellen Abende",
+        "options": [
+          "Die langen hellen Abende",
+          "Die kurzen dunklen Tage",
+          "Der erste Schneefall"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naadam",
+    "name": "Naadam",
+    "icon": "🐎",
+    "region": "Mongolia",
+    "anchor": "07-11",
+    "description": "Naadam ist ein traditionsreiches Fest in der Mongolei. Ringen, Pferderennen und Bogenschießen gehören zu seinen bekannten Wettbewerben. Die sportlichen Disziplinen stehen auch in Verbindung mit der Geschichte und dem Leben in der Steppe. Zuschauer kommen zusammen, um die Teilnehmenden anzufeuern und das Fest zu erleben. Neben den Wettbewerben sind Begegnungen und die Weitergabe kultureller Kenntnisse wichtig. Naadam ist deshalb mehr als eine Reihe sportlicher Ergebnisse: Es ist auch eine öffentliche Feier kultureller Traditionen.",
+    "questions": [
+      {
+        "prompt": "Welche drei Wettbewerbe nennt der Text?",
+        "answer": "Ringen, Pferderennen und Bogenschießen",
+        "options": [
+          "Ringen, Pferderennen und Bogenschießen",
+          "Fußball, Schwimmen und Skifahren",
+          "Tennis, Rudern und Radfahren"
+        ]
+      },
+      {
+        "prompt": "Womit sind die Disziplinen verbunden?",
+        "answer": "Mit der Geschichte und dem Leben in der Steppe",
+        "options": [
+          "Mit der Geschichte und dem Leben in der Steppe",
+          "Mit dem Leben auf Inseln",
+          "Mit der Arbeit in einer modernen Fabrik"
+        ]
+      },
+      {
+        "prompt": "Warum kommen Zuschauer zusammen?",
+        "answer": "Um Teilnehmende anzufeuern",
+        "options": [
+          "Um Teilnehmende anzufeuern",
+          "Um die Wettbewerbe zu verhindern",
+          "Um ausschließlich allein zu essen"
+        ]
+      },
+      {
+        "prompt": "Was wird neben Sport weitergegeben?",
+        "answer": "Kulturelles Wissen",
+        "options": [
+          "Kulturelles Wissen",
+          "Einheitliche Reisepläne",
+          "Nur Wettkampfzahlen"
+        ]
+      },
+      {
+        "prompt": "Was ist die zentrale Aussage?",
+        "answer": "Naadam ist Sport und kulturelle Feier zugleich.",
+        "options": [
+          "Naadam ist Sport und kulturelle Feier zugleich.",
+          "Naadam dient nur der Ergebnisliste.",
+          "Naadam hat keinen Bezug zur Geschichte."
+        ]
+      },
+      {
+        "prompt": "Mit welchem Lebensraum stehen die Disziplinen in Verbindung?",
+        "answer": "Mit dem Leben in der Steppe",
+        "options": [
+          "Mit dem Leben in der Steppe",
+          "Mit dem Leben auf hoher See",
+          "Mit dem Leben in einer Großstadt ohne Geschichte"
+        ]
+      },
+      {
+        "prompt": "Was tun die Zuschauer?",
+        "answer": "Sie feuern die Teilnehmenden an.",
+        "options": [
+          "Sie feuern die Teilnehmenden an.",
+          "Sie vermeiden alle Begegnungen.",
+          "Sie beobachten nur Sterne."
+        ]
+      },
+      {
+        "prompt": "Was ist neben den Wettbewerben wichtig?",
+        "answer": "Begegnungen und kulturelle Kenntnisse",
+        "options": [
+          "Begegnungen und kulturelle Kenntnisse",
+          "Nur die Ergebnisse",
+          "Ausschließlich Eintrittspreise"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "obon",
+    "name": "Obon",
+    "icon": "🏮",
+    "region": "Japan",
+    "anchor": "08-15",
+    "description": "Obon ist in Japan eine Zeit des Gedenkens an verstorbene Familienangehörige und Vorfahren. Viele Menschen besuchen ihre Heimatorte oder treffen sich mit Verwandten. Je nach Region gibt es Laternen, Tänze und Besuche an Gräbern. Die Termine sind regional verschieden, sodass nicht überall zur gleichen Zeit gefeiert wird. Bei öffentlichen Tänzen kann Gemeinschaft ebenso wichtig sein wie das private Gedenken. Obon zeigt, wie Erinnerung in alltäglichen Begegnungen und besonderen Ritualen ihren Platz finden kann.",
+    "questions": [
+      {
+        "prompt": "Wem gedenken viele Menschen bei Obon?",
+        "answer": "Verstorbenen Angehörigen und Vorfahren",
+        "options": [
+          "Verstorbenen Angehörigen und Vorfahren",
+          "Nur berühmten Sportlern",
+          "Unbekannten Reisenden"
+        ]
+      },
+      {
+        "prompt": "Warum besuchen Menschen ihre Heimatorte?",
+        "answer": "Um Verwandte zu treffen und zu gedenken",
+        "options": [
+          "Um Verwandte zu treffen und zu gedenken",
+          "Um alle Erinnerungen zu vermeiden",
+          "Um ein neues Schuljahr zu beginnen"
+        ]
+      },
+      {
+        "prompt": "Welche Bräuche nennt der Text?",
+        "answer": "Laternen, Tänze und Grabbesuche",
+        "options": [
+          "Laternen, Tänze und Grabbesuche",
+          "Nur Pferderennen",
+          "Ausschließlich ein Feuerwerk"
+        ]
+      },
+      {
+        "prompt": "Warum unterscheiden sich die Termine?",
+        "answer": "Sie sind regional verschieden.",
+        "options": [
+          "Sie sind regional verschieden.",
+          "Jeder Tag ist offiziell Obon.",
+          "Die Feier beginnt erst nach Neujahr."
+        ]
+      },
+      {
+        "prompt": "Welche zwei Aspekte verbindet Obon?",
+        "answer": "Privates Gedenken und Gemeinschaft",
+        "options": [
+          "Privates Gedenken und Gemeinschaft",
+          "Sport und Landwirtschaft",
+          "Wettbewerb und Einsamkeit"
+        ]
+      },
+      {
+        "prompt": "Wo finden manche Besuche statt?",
+        "answer": "An Gräbern und in Heimatorten",
+        "options": [
+          "An Gräbern und in Heimatorten",
+          "Nur in Sporthallen",
+          "Ausschließlich im Ausland"
+        ]
+      },
+      {
+        "prompt": "Wann feiern alle Regionen Obon?",
+        "answer": "Die Termine können regional verschieden sein.",
+        "options": [
+          "Die Termine können regional verschieden sein.",
+          "Alle Regionen feiern zwingend am selben Tag.",
+          "Die Feier findet nur im Winter statt."
+        ]
+      },
+      {
+        "prompt": "Wie kann Erinnerung laut Text Ausdruck finden?",
+        "answer": "In alltäglichen Begegnungen und besonderen Ritualen",
+        "options": [
+          "In alltäglichen Begegnungen und besonderen Ritualen",
+          "Nur in privaten Gedanken",
+          "Nur durch öffentliche Reden"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "heritage",
+    "name": "Heritage Day",
+    "icon": "🌍",
+    "region": "South Africa",
+    "anchor": "09-24",
+    "description": "Am Heritage Day in Südafrika würdigen Menschen die Vielfalt ihrer kulturellen Traditionen und Geschichten. Das Land ist von verschiedenen Sprachen, Lebensweisen und historischen Erfahrungen geprägt. Manche Menschen feiern mit einem gemeinsamen Essen, andere erzählen Geschichten oder nehmen an öffentlichen Veranstaltungen teil. Der Tag bietet Gelegenheit, die eigene Herkunft zu entdecken und zugleich etwas über andere Gemeinschaften zu lernen. Kulturelles Erbe ist dabei nicht nur etwas Vergangenes: Es wird durch Sprache, Erinnerungen und gemeinsame Tätigkeiten im Alltag weitergetragen.",
+    "questions": [
+      {
+        "prompt": "Was wird am Heritage Day gewürdigt?",
+        "answer": "Kulturelle Vielfalt",
+        "options": [
+          "Kulturelle Vielfalt",
+          "Nur eine einzige Sprache",
+          "Ein bestimmtes Sportergebnis"
+        ]
+      },
+      {
+        "prompt": "Welche Formen der Feier nennt der Text?",
+        "answer": "Essen, Geschichten und Veranstaltungen",
+        "options": [
+          "Essen, Geschichten und Veranstaltungen",
+          "Nur Schulprüfungen",
+          "Ausschließlich private Stille"
+        ]
+      },
+      {
+        "prompt": "Was können Menschen an diesem Tag entdecken?",
+        "answer": "Die eigene Herkunft und andere Gemeinschaften",
+        "options": [
+          "Die eigene Herkunft und andere Gemeinschaften",
+          "Nur die eigenen Kochkenntnisse",
+          "Ausschließlich neue Geschäfte"
+        ]
+      },
+      {
+        "prompt": "Wie wird kulturelles Erbe weitergetragen?",
+        "answer": "Durch Sprache, Erinnerungen und Tätigkeiten",
+        "options": [
+          "Durch Sprache, Erinnerungen und Tätigkeiten",
+          "Durch das Vergessen aller Geschichten",
+          "Nur durch gedruckte Kalender"
+        ]
+      },
+      {
+        "prompt": "Welche Aussage passt zum Text?",
+        "answer": "Kulturelles Erbe lebt auch in der Gegenwart.",
+        "options": [
+          "Kulturelles Erbe lebt auch in der Gegenwart.",
+          "Erbe gehört ausschließlich der Vergangenheit an.",
+          "Vielfalt verhindert jede Gemeinschaft."
+        ]
+      },
+      {
+        "prompt": "Wodurch ist Südafrika laut Text geprägt?",
+        "answer": "Durch verschiedene Sprachen, Lebensweisen und Erfahrungen",
+        "options": [
+          "Durch verschiedene Sprachen, Lebensweisen und Erfahrungen",
+          "Durch eine einzige Sprache und Lebensweise",
+          "Nur durch öffentliche Feste"
+        ]
+      },
+      {
+        "prompt": "Was können Menschen neben ihrer eigenen Herkunft kennenlernen?",
+        "answer": "Andere Gemeinschaften",
+        "options": [
+          "Andere Gemeinschaften",
+          "Nur das eigene Familienrezept",
+          "Nur die Vergangenheit eines einzelnen Ortes"
+        ]
+      },
+      {
+        "prompt": "Warum ist Erbe nicht nur etwas Vergangenes?",
+        "answer": "Es wird im Alltag weitergetragen.",
+        "options": [
+          "Es wird im Alltag weitergetragen.",
+          "Es endet mit jeder Generation.",
+          "Es besteht ausschließlich aus alten Gebäuden."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oktoberfest",
+    "name": "Oktoberfest",
+    "icon": "🥨",
+    "region": "Germany · Bavaria",
+    "anchor": {
+      "2027": "09-18"
+    },
+    "description": "Das Oktoberfest in München beginnt meist schon im September, obwohl sein Name auf den Oktober verweist. Es ist ein großes Volksfest mit Musik, Fahrgeschäften und verschiedenen Speisen. Manche Besucher tragen traditionelle Kleidung wie Dirndl oder Lederhose, andere kommen in Alltagskleidung. Für viele gehört der Besuch mit Freunden oder der Familie zum Erlebnis. Das Fest ist international bekannt, aber es ist nicht mit allen bayerischen oder deutschen Traditionen gleichzusetzen. Ein Volksfest kann regionale Kultur sichtbar machen, ohne die gesamte Kultur eines Landes abzubilden.",
+    "questions": [
+      {
+        "prompt": "Wann beginnt das Oktoberfest meistens?",
+        "answer": "Im September",
+        "options": [
+          "Im September",
+          "Im November",
+          "Im Januar"
+        ]
+      },
+      {
+        "prompt": "Welche Angebote nennt der Text?",
+        "answer": "Musik, Fahrgeschäfte und Speisen",
+        "options": [
+          "Musik, Fahrgeschäfte und Speisen",
+          "Nur Museen und Bibliotheken",
+          "Ausschließlich Schulunterricht"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über Kleidung?",
+        "answer": "Manche tragen Tracht, andere Alltagskleidung.",
+        "options": [
+          "Manche tragen Tracht, andere Alltagskleidung.",
+          "Alle müssen Tracht tragen.",
+          "Traditionelle Kleidung ist verboten."
+        ]
+      },
+      {
+        "prompt": "Mit wem besuchen viele das Fest?",
+        "answer": "Mit Freunden oder Familie",
+        "options": [
+          "Mit Freunden oder Familie",
+          "Ausschließlich mit Arbeitskollegen",
+          "Immer allein"
+        ]
+      },
+      {
+        "prompt": "Was betont der letzte Satz?",
+        "answer": "Ein Volksfest bildet nicht die gesamte Kultur ab.",
+        "options": [
+          "Ein Volksfest bildet nicht die gesamte Kultur ab.",
+          "Das Oktoberfest erklärt alle deutschen Bräuche.",
+          "Regionale Kultur spielt keine Rolle."
+        ]
+      },
+      {
+        "prompt": "In welcher Stadt findet das beschriebene Volksfest statt?",
+        "answer": "In München",
+        "options": [
+          "In München",
+          "In Hamburg",
+          "In Wien"
+        ]
+      },
+      {
+        "prompt": "Welche traditionelle Kleidung nennt der Text?",
+        "answer": "Dirndl oder Lederhose",
+        "options": [
+          "Dirndl oder Lederhose",
+          "Ausschließlich Uniformen",
+          "Nur Festmasken"
+        ]
+      },
+      {
+        "prompt": "Warum darf man Oktoberfest nicht mit ganz Deutschland gleichsetzen?",
+        "answer": "Ein regionales Fest zeigt nicht die gesamte Kultur.",
+        "options": [
+          "Ein regionales Fest zeigt nicht die gesamte Kultur.",
+          "Alle deutschen Traditionen finden dort statt.",
+          "Es ist kein Teil regionaler Kultur."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rosh",
+    "name": "Rosh Hashanah",
+    "icon": "🍎",
+    "region": "Jewish communities worldwide",
+    "anchor": {
+      "2027": "10-02"
+    },
+    "description": "Rosch ha-Schana ist das jüdische Neujahrsfest. Für viele Menschen ist es eine Zeit, über das vergangene Jahr und das eigene Handeln nachzudenken. In vielen Familien werden Äpfel mit Honig gegessen, um den Wunsch nach einem guten und süßen Jahr auszudrücken. Religiöse Feiern und gemeinsame Mahlzeiten können dazugehören. Der Termin richtet sich nach dem jüdischen Kalender und fällt deshalb nicht jedes Jahr auf dasselbe gregorianische Datum. Das Fest verbindet Hoffnung auf die Zukunft mit persönlicher Besinnung.",
+    "questions": [
+      {
+        "prompt": "Was ist Rosch ha-Schana?",
+        "answer": "Das jüdische Neujahrsfest",
+        "options": [
+          "Das jüdische Neujahrsfest",
+          "Ein Erntewettbewerb",
+          "Ein thailändisches Wasserfest"
+        ]
+      },
+      {
+        "prompt": "Warum essen viele Familien Äpfel mit Honig?",
+        "answer": "Als Wunsch nach einem guten und süßen Jahr",
+        "options": [
+          "Als Wunsch nach einem guten und süßen Jahr",
+          "Als Ersatz für alle religiösen Bräuche",
+          "Um das Festdatum zu bestimmen"
+        ]
+      },
+      {
+        "prompt": "Worüber denken viele Menschen nach?",
+        "answer": "Über das vergangene Jahr und eigenes Handeln",
+        "options": [
+          "Über das vergangene Jahr und eigenes Handeln",
+          "Nur über die kommenden Ferien",
+          "Nur über das Wetter"
+        ]
+      },
+      {
+        "prompt": "Weshalb variiert das gregorianische Datum?",
+        "answer": "Es richtet sich nach dem jüdischen Kalender.",
+        "options": [
+          "Es richtet sich nach dem jüdischen Kalender.",
+          "Es hängt von der Apfelernte ab.",
+          "Es wird von jedem Gast gewählt."
+        ]
+      },
+      {
+        "prompt": "Welche zwei Themen verbindet das Fest?",
+        "answer": "Hoffnung und Besinnung",
+        "options": [
+          "Hoffnung und Besinnung",
+          "Sport und Tourismus",
+          "Arbeit und Schlaf"
+        ]
+      },
+      {
+        "prompt": "Welche Lebensmittel werden oft zusammen gegessen?",
+        "answer": "Äpfel und Honig",
+        "options": [
+          "Äpfel und Honig",
+          "Brot und Salz",
+          "Reis und Blumen"
+        ]
+      },
+      {
+        "prompt": "Welche Aktivitäten können dazugehören?",
+        "answer": "Religiöse Feiern und gemeinsame Mahlzeiten",
+        "options": [
+          "Religiöse Feiern und gemeinsame Mahlzeiten",
+          "Nur sportliche Wettbewerbe",
+          "Ausschließlich Straßenumzüge"
+        ]
+      },
+      {
+        "prompt": "Wozu passt der Wunsch nach einem süßen Jahr?",
+        "answer": "Zur Hoffnung auf die Zukunft",
+        "options": [
+          "Zur Hoffnung auf die Zukunft",
+          "Zur Ablehnung jeder Veränderung",
+          "Nur zu einem bestimmten Rezept"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "diwali",
+    "name": "Diwali",
+    "icon": "🪔",
+    "region": "South Asia · diaspora",
+    "anchor": {
+      "2026": "11-08",
+      "2027": "10-29"
+    },
+    "description": "Diwali ist ein Lichterfest, das in verschiedenen hinduistischen, jainistischen und sikhistischen Traditionen unterschiedliche Bedeutungen hat. Viele Menschen schmücken Wohnungen mit Lichtern und bereiten Besuche oder gemeinsame Mahlzeiten vor. Lichter können in bestimmten Traditionen den Sieg des Guten oder den Wunsch nach Erkenntnis symbolisieren. Welche Geschichten erzählt und welche Rituale durchgeführt werden, unterscheidet sich zwischen Gemeinschaften. Deshalb ist Diwali nicht auf eine einzige Erklärung zu reduzieren. Die Lichter verbinden viele Feiern, während die jeweiligen Bedeutungen vielfältig bleiben.",
+    "questions": [
+      {
+        "prompt": "Was ist ein sichtbares Merkmal vieler Diwali-Feiern?",
+        "answer": "Lichter",
+        "options": [
+          "Lichter",
+          "Schneemänner",
+          "Einheitliche Sporttrikots"
+        ]
+      },
+      {
+        "prompt": "Was können Lichter symbolisieren?",
+        "answer": "Den Sieg des Guten oder Erkenntnis",
+        "options": [
+          "Den Sieg des Guten oder Erkenntnis",
+          "Die Pflicht zur Dunkelheit",
+          "Nur die Uhrzeit des Abendessens"
+        ]
+      },
+      {
+        "prompt": "Was bereiten viele Menschen vor?",
+        "answer": "Besuche oder gemeinsame Mahlzeiten",
+        "options": [
+          "Besuche oder gemeinsame Mahlzeiten",
+          "Eine öffentliche Schulprüfung",
+          "Eine neue Sprache für alle"
+        ]
+      },
+      {
+        "prompt": "Warum ist eine einzige Erklärung nicht ausreichend?",
+        "answer": "Verschiedene Traditionen haben unterschiedliche Bedeutungen.",
+        "options": [
+          "Verschiedene Traditionen haben unterschiedliche Bedeutungen.",
+          "Alle Geschichten sind gleich.",
+          "Das Fest wird nur in einer Familie gefeiert."
+        ]
+      },
+      {
+        "prompt": "Welche Aussage fasst den Text zusammen?",
+        "answer": "Gemeinsame Lichtersymbole treffen auf vielfältige Bedeutungen.",
+        "options": [
+          "Gemeinsame Lichtersymbole treffen auf vielfältige Bedeutungen.",
+          "Diwali ist nur eine technische Lichtshow.",
+          "Diwali hat überall dieselben Rituale."
+        ]
+      },
+      {
+        "prompt": "Welche Traditionen nennt der Text ausdrücklich?",
+        "answer": "Hinduistische, jainistische und sikhistische",
+        "options": [
+          "Hinduistische, jainistische und sikhistische",
+          "Nur christliche",
+          "Nur buddhistische"
+        ]
+      },
+      {
+        "prompt": "Wie gestalten viele Menschen ihre Wohnungen?",
+        "answer": "Sie schmücken sie mit Lichtern.",
+        "options": [
+          "Sie schmücken sie mit Lichtern.",
+          "Sie halten alle Räume dunkel.",
+          "Sie verwenden ausschließlich Blumen."
+        ]
+      },
+      {
+        "prompt": "Was unterscheidet sich zwischen Gemeinschaften?",
+        "answer": "Die erzählten Geschichten und Rituale",
+        "options": [
+          "Die erzählten Geschichten und Rituale",
+          "Nur die Zahl der Häuser",
+          "Ausschließlich die Uhrzeit des Essens"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dead",
+    "name": "Día de Muertos",
+    "icon": "🕯️",
+    "region": "Mexico · diaspora",
+    "anchor": "11-02",
+    "description": "Beim Día de Muertos erinnern sich viele Familien in Mexiko an verstorbene Angehörige. Sie gestalten häufig Gedenkaltäre mit Fotos, Blumen und Dingen, die den Verstorbenen wichtig waren. Die Erinnerung kann mit gemeinsamem Essen und Besuchen verbunden sein. Obwohl der Tod das Thema ist, muss die Feier nicht ausschließlich traurig sein: Sie kann auch Dankbarkeit für gemeinsam erlebte Zeit ausdrücken. Die Bräuche variieren nach Ort und Familie. Das Fest sollte deshalb als eigenständige kulturelle Tradition verstanden werden, nicht einfach als eine andere Form von Halloween.",
+    "questions": [
+      {
+        "prompt": "An wen erinnern sich Familien?",
+        "answer": "An verstorbene Angehörige",
+        "options": [
+          "An verstorbene Angehörige",
+          "Nur an lebende Nachbarn",
+          "An Figuren aus Filmen"
+        ]
+      },
+      {
+        "prompt": "Was findet man häufig auf Gedenkaltären?",
+        "answer": "Fotos, Blumen und persönliche Dinge",
+        "options": [
+          "Fotos, Blumen und persönliche Dinge",
+          "Nur Sportpokale",
+          "Ausschließlich leere Schachteln"
+        ]
+      },
+      {
+        "prompt": "Welche Gefühle können neben Trauer vorkommen?",
+        "answer": "Dankbarkeit für gemeinsam erlebte Zeit",
+        "options": [
+          "Dankbarkeit für gemeinsam erlebte Zeit",
+          "Nur Angst vor anderen Menschen",
+          "Ausschließlich Ärger"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über die Bräuche?",
+        "answer": "Sie variieren nach Ort und Familie.",
+        "options": [
+          "Sie variieren nach Ort und Familie.",
+          "Alle Altäre müssen gleich aussehen.",
+          "Sie werden nur in einer Stadt gepflegt."
+        ]
+      },
+      {
+        "prompt": "Warum erwähnt der Text Halloween?",
+        "answer": "Um die Eigenständigkeit der Tradition zu betonen",
+        "options": [
+          "Um die Eigenständigkeit der Tradition zu betonen",
+          "Um beide Feiern als identisch darzustellen",
+          "Um zu sagen, dass Gedenken keine Rolle spielt."
+        ]
+      },
+      {
+        "prompt": "In welchem Land beschreibt der Text das Fest?",
+        "answer": "In Mexiko",
+        "options": [
+          "In Mexiko",
+          "In Schweden",
+          "In Äthiopien"
+        ]
+      },
+      {
+        "prompt": "Welche gemeinsamen Aktivitäten können die Erinnerung begleiten?",
+        "answer": "Essen und Besuche",
+        "options": [
+          "Essen und Besuche",
+          "Nur Sportwettbewerbe",
+          "Ausschließlich Einkaufsbummel"
+        ]
+      },
+      {
+        "prompt": "Muss das Fest ausschließlich traurig sein?",
+        "answer": "Nein, es kann auch Dankbarkeit ausdrücken.",
+        "options": [
+          "Nein, es kann auch Dankbarkeit ausdrücken.",
+          "Ja, andere Gefühle sind ausgeschlossen.",
+          "Nein, aber Erinnerung spielt keine Rolle."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thanksgiving",
+    "name": "Thanksgiving",
+    "icon": "🍂",
+    "region": "United States",
+    "anchor": {
+      "2026": "11-26",
+      "2027": "11-25"
+    },
+    "description": "Thanksgiving ist in den USA ein Feiertag im November. Viele Familien und Freunde treffen sich zu einer gemeinsamen Mahlzeit und sprechen darüber, wofür sie dankbar sind. Häufig gehören bestimmte Gerichte zum Festessen, doch die Auswahl unterscheidet sich von Familie zu Familie. Die Geschichte des Feiertags ist komplex: Für manche Menschen steht das Zusammensein im Vordergrund, während andere auf die Folgen der europäischen Kolonisierung für indigene Völker hinweisen. Der Feiertag bietet daher sowohl Raum für Dankbarkeit als auch für eine kritische Auseinandersetzung mit der Geschichte.",
+    "questions": [
+      {
+        "prompt": "Wann findet Thanksgiving in den USA statt?",
+        "answer": "Im November",
+        "options": [
+          "Im November",
+          "Im Januar",
+          "Im Juli"
+        ]
+      },
+      {
+        "prompt": "Worüber sprechen viele Menschen beim Essen?",
+        "answer": "Wofür sie dankbar sind",
+        "options": [
+          "Wofür sie dankbar sind",
+          "Wie alle Familien dasselbe Menü kochen müssen",
+          "Warum Geschichte unwichtig ist"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über das Festessen?",
+        "answer": "Die Auswahl der Gerichte variiert.",
+        "options": [
+          "Die Auswahl der Gerichte variiert.",
+          "Alle Familien essen genau dasselbe.",
+          "Es gibt grundsätzlich kein Essen."
+        ]
+      },
+      {
+        "prompt": "Warum wird der Feiertag unterschiedlich betrachtet?",
+        "answer": "Die Kolonisierung hatte Folgen für indigene Völker.",
+        "options": [
+          "Die Kolonisierung hatte Folgen für indigene Völker.",
+          "Es gibt keine gemeinsame Geschichte.",
+          "Alle Menschen feiern aus demselben Grund."
+        ]
+      },
+      {
+        "prompt": "Welche beiden Aspekte verbindet der letzte Satz?",
+        "answer": "Dankbarkeit und kritisches Nachdenken über Geschichte",
+        "options": [
+          "Dankbarkeit und kritisches Nachdenken über Geschichte",
+          "Tourismus und Sport",
+          "Einheitliche Gerichte und feste Regeln"
+        ]
+      },
+      {
+        "prompt": "Wer trifft sich laut Text häufig zu einer Mahlzeit?",
+        "answer": "Familien und Freunde",
+        "options": [
+          "Familien und Freunde",
+          "Nur Politiker",
+          "Ausschließlich Touristen"
+        ]
+      },
+      {
+        "prompt": "Welche Perspektive stellt der Text dem Zusammensein gegenüber?",
+        "answer": "Den Blick auf Folgen der Kolonisierung",
+        "options": [
+          "Den Blick auf Folgen der Kolonisierung",
+          "Eine Debatte über das Wetter",
+          "Die Wahl des Festessens"
+        ]
+      },
+      {
+        "prompt": "Warum beschreibt der Text die Geschichte als komplex?",
+        "answer": "Es gibt unterschiedliche historische und persönliche Perspektiven.",
+        "options": [
+          "Es gibt unterschiedliche historische und persönliche Perspektiven.",
+          "Alle Menschen haben dieselbe Sicht.",
+          "Der Feiertag hat keine Geschichte."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hanukkah",
+    "name": "Hanukkah",
+    "icon": "🕎",
+    "region": "Jewish communities worldwide",
+    "anchor": {
+      "2026": "12-04",
+      "2027": "12-24"
+    },
+    "description": "Chanukka ist ein jüdisches Fest, das acht Abende dauert. Es erinnert an die Wiedereinweihung des Tempels in Jerusalem. In vielen Familien wird an jedem Abend ein weiteres Licht am Chanukka-Leuchter entzündet. Lieder, Spiele und gemeinsame Mahlzeiten können die Feier begleiten. Die Lichter sind für viele Menschen ein sichtbares Zeichen der Erinnerung. Wie genau eine Familie feiert, kann sich unterscheiden; das gemeinsame Entzünden der Lichter steht jedoch in vielen Traditionen im Mittelpunkt.",
+    "questions": [
+      {
+        "prompt": "Wie lange dauert Chanukka?",
+        "answer": "Acht Abende",
+        "options": [
+          "Acht Abende",
+          "Drei Wochen",
+          "Einen Morgen"
+        ]
+      },
+      {
+        "prompt": "Woran erinnert das Fest?",
+        "answer": "An die Wiedereinweihung des Tempels",
+        "options": [
+          "An die Wiedereinweihung des Tempels",
+          "An den Beginn des Sommers",
+          "An eine Sportveranstaltung"
+        ]
+      },
+      {
+        "prompt": "Was geschieht in vielen Familien jeden Abend?",
+        "answer": "Ein weiteres Licht wird entzündet.",
+        "options": [
+          "Ein weiteres Licht wird entzündet.",
+          "Alle Lichter werden entfernt.",
+          "Der Leuchter wird jedes Mal versteckt."
+        ]
+      },
+      {
+        "prompt": "Was kann die Feier begleiten?",
+        "answer": "Lieder, Spiele und Mahlzeiten",
+        "options": [
+          "Lieder, Spiele und Mahlzeiten",
+          "Nur Schweigen",
+          "Ausschließlich Arbeit"
+        ]
+      },
+      {
+        "prompt": "Was bedeuten die Lichter laut Text für viele Menschen?",
+        "answer": "Ein Zeichen der Erinnerung",
+        "options": [
+          "Ein Zeichen der Erinnerung",
+          "Ein Zeichen für einen neuen Schulplan",
+          "Eine Vorschrift über das Essen"
+        ]
+      },
+      {
+        "prompt": "In welcher Stadt stand der erwähnte Tempel?",
+        "answer": "In Jerusalem",
+        "options": [
+          "In Jerusalem",
+          "In Rom",
+          "In Cusco"
+        ]
+      },
+      {
+        "prompt": "Wie verändern sich die Lichter im Verlauf der Feier?",
+        "answer": "Jeden Abend wird ein weiteres entzündet.",
+        "options": [
+          "Jeden Abend wird ein weiteres entzündet.",
+          "Jeden Abend wird eines dauerhaft entfernt.",
+          "Es werden nie Lichter entzündet."
+        ]
+      },
+      {
+        "prompt": "Feiern alle Familien auf exakt dieselbe Weise?",
+        "answer": "Nein, die genaue Gestaltung kann sich unterscheiden.",
+        "options": [
+          "Nein, die genaue Gestaltung kann sich unterscheiden.",
+          "Ja, jede Familie hat dieselben Bräuche.",
+          "Nein, deshalb spielen Lichter keine Rolle."
+        ]
+      }
+    ]
+  },
+  {
+    "id": "christmas",
+    "name": "Christmas",
+    "icon": "🎄",
+    "region": "Christian communities · worldwide",
+    "anchor": "12-25",
+    "description": "Weihnachten erinnert im Christentum an die Geburt Jesu. In vielen Familien gehören gemeinsame Mahlzeiten, Lieder und Geschenke zum Fest. Manche Menschen besuchen einen Gottesdienst, andere feiern Weihnachten vor allem als Familienfest. Die Bräuche unterscheiden sich zwischen Regionen und Gemeinschaften. Auch die Termine können in christlichen Traditionen verschieden sein. Für viele Menschen sind das Zusammensein und die Aufmerksamkeit für andere besonders wichtig. Das Fest hat daher sowohl religiöse als auch gesellschaftliche und persönliche Bedeutungen.",
+    "questions": [
+      {
+        "prompt": "Woran erinnert Weihnachten im Christentum?",
+        "answer": "An die Geburt Jesu",
+        "options": [
+          "An die Geburt Jesu",
+          "An die Taufe Jesu",
+          "An den Beginn des Herbstes"
+        ]
+      },
+      {
+        "prompt": "Was machen manche Menschen?",
+        "answer": "Sie besuchen einen Gottesdienst.",
+        "options": [
+          "Sie besuchen einen Gottesdienst.",
+          "Sie feiern ausschließlich am Arbeitsplatz.",
+          "Sie verzichten grundsätzlich auf jede Begegnung."
+        ]
+      },
+      {
+        "prompt": "Wie unterscheiden sich die Feiern?",
+        "answer": "Bräuche und Termine können variieren.",
+        "options": [
+          "Bräuche und Termine können variieren.",
+          "Alle Bräuche sind identisch.",
+          "Alle Menschen feiern ohne Ausnahme."
+        ]
+      },
+      {
+        "prompt": "Was ist vielen Menschen wichtig?",
+        "answer": "Zusammensein und Aufmerksamkeit für andere",
+        "options": [
+          "Zusammensein und Aufmerksamkeit für andere",
+          "Ein Wettbewerb um die teuersten Geschenke",
+          "Ein Verbot gemeinsamer Mahlzeiten"
+        ]
+      },
+      {
+        "prompt": "Welche Bedeutungen hat Weihnachten laut Text?",
+        "answer": "Religiöse, gesellschaftliche und persönliche",
+        "options": [
+          "Religiöse, gesellschaftliche und persönliche",
+          "Nur wirtschaftliche",
+          "Ausschließlich sportliche"
+        ]
+      },
+      {
+        "prompt": "Welche gemeinsamen Aktivitäten nennt der Text?",
+        "answer": "Mahlzeiten, Lieder und Geschenke",
+        "options": [
+          "Mahlzeiten, Lieder und Geschenke",
+          "Nur Sportwettbewerbe",
+          "Ausschließlich Geschäftsreisen"
+        ]
+      },
+      {
+        "prompt": "Warum kann Weihnachten unterschiedlich gefeiert werden?",
+        "answer": "Regionen und Gemeinschaften haben verschiedene Bräuche.",
+        "options": [
+          "Regionen und Gemeinschaften haben verschiedene Bräuche.",
+          "Überall gilt genau dieselbe Tradition.",
+          "Nur die Jahreszeit entscheidet."
+        ]
+      },
+      {
+        "prompt": "Was verbindet die religiösen und familiären Sichtweisen für viele?",
+        "answer": "Zusammensein und Aufmerksamkeit für andere",
+        "options": [
+          "Zusammensein und Aufmerksamkeit für andere",
+          "Ein verpflichtender Wettbewerb",
+          "Eine Ablehnung von Familie"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kwanzaa",
+    "name": "Kwanzaa",
+    "icon": "🕯️",
+    "region": "African-American communities",
+    "anchor": "12-26",
+    "description": "Kwanzaa ist ein kulturelles Fest, das vom 26. Dezember bis zum 1. Januar stattfindet. Es würdigt afrikanisches kulturelles Erbe und Gemeinschaft, besonders in afroamerikanischen Traditionen. Sieben Prinzipien stehen im Mittelpunkt, darunter Einheit, gemeinsame Verantwortung und Kreativität. Viele Familien nehmen sich Zeit, über diese Werte zu sprechen und sie mit gemeinsamen Aktivitäten zu verbinden. Kwanzaa ist nicht an eine bestimmte Religion gebunden. Das Fest lädt dazu ein, kulturelle Zugehörigkeit und Verantwortung im Alltag bewusst zu gestalten.",
+    "questions": [
+      {
+        "prompt": "In welchem Zeitraum findet Kwanzaa statt?",
+        "answer": "Vom 26. Dezember bis zum 1. Januar",
+        "options": [
+          "Vom 26. Dezember bis zum 1. Januar",
+          "Vom 1. bis zum 8. November",
+          "Vom 12. bis zum 19. Januar"
+        ]
+      },
+      {
+        "prompt": "Welches Erbe würdigt das Fest?",
+        "answer": "Afrikanisches kulturelles Erbe",
+        "options": [
+          "Afrikanisches kulturelles Erbe",
+          "Ausschließlich europäische Hofkultur",
+          "Nur die Geschichte eines Sports"
+        ]
+      },
+      {
+        "prompt": "Wie viele Prinzipien stehen im Mittelpunkt?",
+        "answer": "Sieben",
+        "options": [
+          "Sieben",
+          "Zwei",
+          "Zwölf"
+        ]
+      },
+      {
+        "prompt": "Was ist ein Beispiel für ein Prinzip?",
+        "answer": "Gemeinsame Verantwortung",
+        "options": [
+          "Gemeinsame Verantwortung",
+          "Der Verzicht auf alle Begegnungen",
+          "Ein Wettbewerb um Besitz"
+        ]
+      },
+      {
+        "prompt": "Was sagt der Text über Religion?",
+        "answer": "Das Fest ist nicht an eine bestimmte Religion gebunden.",
+        "options": [
+          "Das Fest ist nicht an eine bestimmte Religion gebunden.",
+          "Alle Teilnehmenden müssen dieselbe Religion haben.",
+          "Das Fest verbietet kulturelle Traditionen."
+        ]
+      },
+      {
+        "prompt": "Welche Gemeinschaften erwähnt der Text besonders?",
+        "answer": "Afroamerikanische Traditionen",
+        "options": [
+          "Afroamerikanische Traditionen",
+          "Nur europäische Sportvereine",
+          "Ausschließlich thailändische Familien"
+        ]
+      },
+      {
+        "prompt": "Was machen viele Familien mit den Prinzipien?",
+        "answer": "Sie besprechen sie und verbinden sie mit Aktivitäten.",
+        "options": [
+          "Sie besprechen sie und verbinden sie mit Aktivitäten.",
+          "Sie betrachten sie nur als Dekoration.",
+          "Sie dürfen nicht darüber sprechen."
+        ]
+      },
+      {
+        "prompt": "Was möchte das Fest im Alltag fördern?",
+        "answer": "Kulturelle Zugehörigkeit und Verantwortung",
+        "options": [
+          "Kulturelle Zugehörigkeit und Verantwortung",
+          "Ausschließlich materielle Geschenke",
+          "Eine einheitliche Religion"
+        ]
+      }
+    ]
+  }
+]

@@ -2,100 +2,119 @@
 (()=>{
 "use strict";
 const modules={};
-modules["js/core/packed-audio.js"] = (() => {
-// Prerecorded Eva audio, grouped into small packs. No model or inference on listeners' devices.
-let context, pending, indexPromise;
-const packs = new Map();
-const MAX_PACK = 24 * 1024 * 1024;
-const BASE = 'assets/audio/eva-v1/';
-function packedSupported() {
+modules["js/core/piper.js"] = (() => {
+// Lazy, local inference. The AudioContext is unlocked synchronously on the tap,
+// before waiting for a model download (important on iOS Safari).
+let context, worker, pending, warmedWorker, serial = 0;
+function piperSupported() {
   return typeof window !== 'undefined' && typeof document !== 'undefined' &&
+    window.isSecureContext && typeof window.Worker === 'function' &&
     typeof (window.AudioContext || window.webkitAudioContext) === 'function' &&
-    typeof location !== 'undefined' && location.protocol !== 'file:';
+    typeof WebAssembly !== 'undefined' && location.protocol !== 'file:';
 }
-function packedMobile() {
-  const n = typeof navigator !== 'undefined' ? navigator : {};
-  return /Android|iPhone|iPad|iPod|Mobile/i.test(n.userAgent || '') || (/Mac/i.test(n.platform || '') && n.maxTouchPoints > 1);
+function cancelPiper() { pending?.finish(false); }
+function makeWorker() {
+  if (worker) return worker;
+  const instance = new window.Worker(new URL('./js/core/piper-worker.js',document.baseURI),{type:'module'});
+  instance.onmessage = ({data}) => { if (pending?.id === data.id) pending.message(data); };
+  instance.onerror = () => {
+    if (worker !== instance) return;
+    worker = undefined; instance.terminate(); pending?.finish(false);
+  };
+  worker = instance;
+  return instance;
 }
-function url(file) {return new URL(BASE+file,document.baseURI).href;}
-function packedText(text) {return String(text||'').replace(/\s+/gu,' ').trim();}
-function packedChunks(text, wholeSentence=false) {
-  const clean=packedText(text); if(!clean)return [];
-  if(wholeSentence && clean.length<=420)return [clean];
-  const out=[];let chunk='';
-  for(const sentence of clean.split(/(?<=[.!?])\s+/u)) {
-    for(const piece of sentence.match(/\S+(?:\s+|$)/gu)||[]) {
-      if(chunk && chunk.length+piece.length>320){out.push(chunk.trim());chunk='';}
-      chunk+=piece;
+// Start loading only when the user deliberately enters an audio exercise.
+// Respect data-saving settings; the speaker button always loads on demand.
+function warmPiper() {
+  if (!piperSupported() || navigator.onLine === false || navigator.connection?.saveData || /^(slow-)?2g$/.test(navigator.connection?.effectiveType || '')) return;
+  try {
+    const instance = makeWorker();
+    if (warmedWorker === instance) return;
+    warmedWorker = instance;
+    instance.postMessage({type:'warm'});
+  } catch {} // An explicit playback request can retry.
+}
+function piperChunks(text, wholeSentence = false) {
+  const clean = String(text || '').replace(/\s+/g,' ').trim();
+  if (!clean) return [];
+  // Keep sentences together whenever possible; bound inference on weak phones.
+  if (wholeSentence && clean.length <= 420) return [clean];
+  const out = []; let chunk = '';
+  for (const sentence of clean.split(/(?<=[.!?])\s+/u)) {
+    for (const piece of sentence.match(/\S+(?:\s+|$)/gu) || []) {
+      if (chunk && chunk.length + piece.length > 320) {out.push(chunk.trim()); chunk = '';}
+      chunk += piece;
     }
-    if(chunk.trim()){out.push(chunk.trim());chunk='';}
+    if (chunk.trim()) {out.push(chunk.trim()); chunk = '';}
   }
   return out;
 }
-async function fetchWithTimeout(target, options={}, timeout=15000) {
-  const controller=new AbortController();const timer=setTimeout(()=>controller.abort(),timeout);
-  try {const res=await fetch(target,{...options,signal:controller.signal});if(!res.ok)throw Error('Recording unavailable');return await (target.endsWith('.json')?res.json():res.arrayBuffer());}
-  finally {clearTimeout(timer);}
-}
-function index() {
-  if(!indexPromise) indexPromise=fetchWithTimeout(url('index.json'),{cache:'no-cache'},8000).then(data=>{
-    if(data?.version!==1 || data.voice!=='de_DE-eva_k-x_low' || data.complete!==true || !data.clips || !Array.isArray(data.packs))throw Error('Audio index not ready');
-    return data;
-  }).catch(error=>{indexPromise=undefined;throw error;});
-  return indexPromise;
-}
-function warmPackedAudio(){
-  if(!packedSupported()||!packedMobile()||navigator.onLine===false||navigator.connection?.saveData)return;
-  void index().catch(()=>{});
-}
-function loadPack(name) {
-  if(!/^pack-\d{2}\.bin$/.test(name))return Promise.reject(Error('Bad audio pack name'));
-  if(packs.has(name)){const hit=packs.get(name);packs.delete(name);packs.set(name,hit);return hit;}
-  const request=fetchWithTimeout(url(name)).then(data=>{if(!data.byteLength||data.byteLength>MAX_PACK)throw Error('Bad pack size');return data;}).catch(error=>{if(packs.get(name)===request)packs.delete(name);throw error;});
-  packs.set(name,request);
-  while(packs.size>3)packs.delete(packs.keys().next().value);
-  return request;
-}
-async function packedClip(text) {
-  const data=await index(), key=packedText(text);
-  const record=Object.hasOwn(data.clips,key)?data.clips[key]:undefined;
-  if(!Array.isArray(record)||record.length!==3)return undefined;
-  const [pack,offset,length]=record;
-  if(!Number.isSafeInteger(pack)||!Number.isSafeInteger(offset)||!Number.isSafeInteger(length)||offset<0||length<1)throw Error('Bad clip index');
-  const bytes=await loadPack(data.packs[pack]);
-  if(offset+length>bytes.byteLength)throw Error('Incomplete audio pack');
-  return bytes.slice(offset,offset+length);
-}
-function beginPackedPlayback(){
-  if(!packedSupported())return null;
+function beginPiperPlayback() {
+  if (!piperSupported()) return null;
   try {
-    if(!context||context.state==='closed')context=new (window.AudioContext||window.webkitAudioContext)();
-    const ctx=context,ready=Promise.resolve(ctx.resume()).then(()=>true,()=>false);
-    const unlock=ctx.createBufferSource();unlock.buffer=ctx.createBuffer(1,1,ctx.sampleRate);unlock.connect(ctx.destination);unlock.onended=()=>unlock.disconnect();unlock.start();
+    if (!context || context.state === 'closed') context = new (window.AudioContext || window.webkitAudioContext)();
+    const ctx = context;
+    // Call resume and start a silent frame in the original user gesture.
+    const ready = Promise.resolve(ctx.resume()).then(() => true, () => false);
+    const unlock = ctx.createBufferSource();
+    unlock.buffer = ctx.createBuffer(1,1,ctx.sampleRate);
+    unlock.connect(ctx.destination); unlock.onended = () => unlock.disconnect(); unlock.start();
     return {ctx,ready};
-  }catch{return null;}
+  } catch { return null; }
 }
-function cancelPackedAudio(){pending?.(false);}
-function playPackedClip(text,playback,rate=1,nextText){
-  cancelPackedAudio();if(!playback)return Promise.resolve(false);
-  return new Promise(resolve=>{
-    let source,done=false,timer;
-    const finish=ok=>{if(done)return;done=true;clearTimeout(timer);if(pending===finish)pending=undefined;if(source){source.onended=null;try{source.stop();}catch{}try{source.disconnect();}catch{}}resolve(ok);};
-    pending=finish;timer=setTimeout(()=>finish(false),30000);
-    void(async()=>{
-      try{
-        const bytes=await packedClip(text);if(done||!bytes||!await playback.ready){finish(false);return;}
-        if(done)return;
-        const buffer=await playback.ctx.decodeAudioData(bytes);if(done)return;
-        source=playback.ctx.createBufferSource();source.buffer=buffer;source.playbackRate.value=rate;source.connect(playback.ctx.destination);source.onended=()=>finish(true);
-        clearTimeout(timer);timer=setTimeout(()=>finish(false),Math.max(5000,buffer.duration/rate*1000+5000));source.start();
-        if(nextText && !navigator.connection?.saveData)void packedClip(nextText).catch(()=>{});
-      }catch{finish(false);}
-    })();
+function playPiper(text, playback, rate, onStatus, nextText) {
+  cancelPiper();
+  if (!playback) return Promise.resolve(false);
+  return new Promise(resolve => {
+    const id = ++serial, {ctx,ready} = playback;
+    let done = false, source, timer, instance;
+    function finish(ok) {
+      if (done) return;
+      done = true; clearTimeout(timer);
+      if (source) {source.onended = null; try {source.stop();} catch {} try {source.disconnect();} catch {}}
+      if (pending?.id === id) pending = undefined;
+      if (!ok) try {instance?.postMessage({type:'cancel',id});} catch {}
+      resolve(ok);
+    }
+    function timeout(ms, resetWorker = false) {
+      clearTimeout(timer); timer = setTimeout(() => {
+        if (resetWorker && worker === instance) {worker = undefined; instance?.terminate();}
+        finish(false);
+      },ms);
+    }
+    async function message(data) {
+      if (done) return;
+      if (data.type === 'error') {finish(false);return;}
+      if (data.type === 'progress') {
+        onStatus?.(data.percent == null ? 'Downloading German voice…' : 'Downloading German voice… '+data.percent+'%');
+        timeout(180000,true); return;
+      }
+      if (data.type === 'synthesizing') {onStatus?.('Preparing German audio…'); timeout(120000,true);return;}
+      if (data.type !== 'audio') return;
+      try {
+        timeout(30000);
+        if (!await ready || done) {finish(false);return;}
+        const audio = await ctx.decodeAudioData(data.buffer);
+        if (done) return;
+        if (ctx.state !== 'running') {await ctx.resume();if (done || ctx.state !== 'running') {finish(false);return;}}
+        source = ctx.createBufferSource(); source.buffer = audio;
+        source.playbackRate.value = Math.max(.65,Math.min(1.2,rate || .94));
+        source.connect(ctx.destination); source.onended = () => finish(true);
+        onStatus?.('Playing German audio…');
+        timeout(Math.max(30000,audio.duration/source.playbackRate.value*1000+5000)); source.start();
+      } catch {finish(false);}
+    }
+    pending = {id,finish,message};
+    try {
+      onStatus?.('Preparing German audio…');
+      instance = makeWorker(); timeout(180000,true);
+      instance.postMessage({type:'speak',id,text,nextText: nextText && nextText !== text ? nextText : undefined});
+    } catch {finish(false);}
   });
 }
 
-return {packedSupported, packedMobile, packedText, packedChunks, warmPackedAudio, packedClip, beginPackedPlayback, cancelPackedAudio, playPackedClip};
+return {piperSupported, cancelPiper, warmPiper, piperChunks, beginPiperPlayback, playPiper};
 })();
 
 modules["js/core/icons.js"] = (() => {
@@ -1297,7 +1316,7 @@ return {sharedAudioClip};
 })();
 
 modules["js/core/speech.js"] = (() => {
-const { packedSupported, beginPackedPlayback, playPackedClip, cancelPackedAudio, packedChunks } = modules["js/core/packed-audio.js"];
+const { piperSupported, beginPiperPlayback, playPiper, cancelPiper, piperChunks } = modules["js/core/piper.js"];
 const { sharedAudioClip } = modules["js/core/shared-audio.js"];
 let active = null;
 function stopListening(reason = 'manual') {
@@ -1378,7 +1397,7 @@ let cancelAudio;
 let audioGeneration = 0;
 function stopAudio() {
   audioGeneration++;
-  cancelPackedAudio();
+  cancelPiper();
   const cancel = cancelAudio;
   cancelAudio = null;
   cancel?.();
@@ -1517,25 +1536,31 @@ async function speakGerman(text, onStatus, onError, options = {}) {
   const synth = window.speechSynthesis;
   const canSpeak = !!synth?.speak && typeof SpeechSynthesisUtterance === 'function';
   const valid = () => token === audioGeneration;
-  // Only mobile uses pre-recorded Eva; PC keeps the original native voice.
-  if (mobile && packedSupported()) {
-    const playback = beginPackedPlayback();
-    const chunks = packedChunks(text, options.wholeSentence);
-    const upcoming = options.prefetchText ? packedChunks(options.prefetchText, options.wholeSentence)[0] : undefined;
-    let completed=0;
-    onStatus?.('Playing German audio…');
-    for(let i=0;i<chunks.length;i++) {
-      if(!valid() || !await playPackedClip(chunks[i],playback,Number(options.rate)||.94,chunks[i+1]||upcoming))break;
+  // Prefer browser-local German neural synthesis on supported HTTPS browsers.
+  // No device language or external speech endpoint is involved.
+  if (piperSupported()) {
+    const playback = beginPiperPlayback();
+    const chunks = piperChunks(text, options.wholeSentence);
+    let completed = 0;
+    const upcoming = options.prefetchText ? piperChunks(options.prefetchText, options.wholeSentence)[0] : undefined;
+    for (let i = 0; i < chunks.length; i++) {
+      const chunk = chunks[i];
+      if (!valid() || !await playPiper(chunk, playback, rate, onStatus, chunks[i + 1] || upcoming)) break;
       completed++;
     }
-    if(!valid())return false;
-    if(chunks.length && completed===chunks.length){
-      options.onVoice?.('Eva (de-DE) — prerecorded German audio');
-      onStatus?.('German audio finished.');return true;
+    if (!valid()) return false;
+    if (chunks.length && completed === chunks.length) {
+      options.onVoice?.('Piper Eva (de-DE) — on-device neural voice');
+      onStatus?.('German audio finished.');
+      return true;
     }
-    if(completed){onError?.('German audio could not be loaded.');return false;}
-    // If the owner has not uploaded the recordings, allow confirmed German
-    // device voices only, never an unnamed mobile default. No Piper download.
+    // Never silently use a mobile OS voice, which may pronounce German in English.
+    // After partial playback, don't repeat the beginning with another voice.
+    if (mobile || completed) {
+      onError?.('German neural audio could not be loaded. Try again with an internet connection.');
+      return false;
+    }
+    // Preserve the original desktop engine as a fallback on constrained devices.
   }
   onStatus?.('Playing German audio…');
   // Use generated German recordings on mobile only; preserve the existing PC voice.
@@ -3231,7 +3256,7 @@ const { initDictation } = modules["js/features/dictation.js"];
 const { initReader } = modules["js/features/reader.js"];
 const { translations: TRANSLATION_PRACTICE } = modules["js/data.js"];
 const { language, uiTranslate, label, appPhrase } = modules["js/core/i18n.js"];
-const { warmPackedAudio } = modules["js/core/packed-audio.js"];
+const { warmPiper } = modules["js/core/piper.js"];
 const { listen, stopListening, stopAudio } = modules["js/core/speech.js"];
 function initSkills({
   showDialog,
@@ -3474,7 +3499,7 @@ function initSkills({
     finishTransition = finish;
   }
   function setLearningMode(mode) {
-    if (mode === 'speak' || mode === 'diktat') warmPackedAudio();
+    if (mode === 'speak' || mode === 'diktat') warmPiper();
     if (mode === learningMode && openedPages.has(mode)) return;
     finishTransition?.();
     const previous = document.querySelector('.exercise-pages [role="tabpanel"]:not(.hidden)');
@@ -3967,7 +3992,7 @@ return {initSettings};
 })();
 
 modules["js/app.js"] = (() => {
-const { warmPackedAudio } = modules["js/core/packed-audio.js"];
+const { warmPiper } = modules["js/core/piper.js"];
 const { initIcons } = modules["js/core/icons.js"];
 const { initDashboard } = modules["js/features/dashboard.js"];
 const { levels: database, lexicon, glosses: builtinGlosses } = modules["js/data.js"];
@@ -4383,7 +4408,7 @@ document.getElementById("toPage3").onclick = async () => {
 // ONE VERB AND ONE TENSE AT A TIME
 
 function buildExercises() {
-  warmPackedAudio();
+  warmPiper();
   dashboard.beginPractice();
   selectedPeople = [...new Set(selectedPeople.map(p => p === "sie" || p === "Sie" ? "sie / Sie" : p))];
   practiceVerbs = [...selectedVerbs];

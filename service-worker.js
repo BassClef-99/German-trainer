@@ -1,4 +1,4 @@
-const CACHE = 'german-trainer-86d1770ec7d8eded';
+const CACHE = 'german-trainer-b4d3deead3b624db';
 const CORE = [
   "./assets/ad.css",
   "./assets/ad.html",
@@ -16,7 +16,6 @@ const CORE = [
   "./js/core/i18n.js",
   "./js/core/icons.js",
   "./js/core/league.js",
-  "./js/core/packed-audio.js",
   "./js/core/piper-worker.js",
   "./js/core/piper.js",
   "./js/core/seasonal.js",
@@ -60,7 +59,7 @@ const urls = new Set(CORE.map(path=>new URL(path,self.registration.scope).href))
 const shell = new URL('./index.html', self.registration.scope).href;
 const audioConfig = new URL('./js/audio-config.js', self.registration.scope).href;
 const audioRoot = new URL('./assets/audio/', self.registration.scope).href;
-const audioCache = 'gt-shared-audio-v2';
+const audioCache = 'gt-shared-thorsten-v1';
 // Piper uses OPFS for the model itself. Cache only runtime assets on demand,
 // independent of shell releases; no neural-model prefetch at install.
 const piperRuntime = 'gt-piper-runtime-v1';
@@ -88,7 +87,7 @@ async function sharedRecording(req) {
     try{
       await cache.put(key,response.clone());
       const keys=await cache.keys();
-      for(const old of keys.slice(0,Math.max(0,keys.length-76)))await cache.delete(old);
+      for(const old of keys.slice(0,Math.max(0,keys.length-200)))await cache.delete(old);
     }catch{} // Quota or private browsing: playback still works.
   }
   const range=req.headers.get('range');
@@ -127,9 +126,9 @@ self.addEventListener('fetch',event=>{
   const url=new URL(req.url),scope=new URL(self.registration.scope);
   if(piperRuntimeAsset(url)){event.respondWith(cachedPiperRuntime(req).catch(()=>fetch(req)));return;}
   if(url.origin!==scope.origin)return;
-  if(url.href.startsWith(audioRoot) && /^(?:[0-9a-f]{8}\.mp3|pack-\d{2}\.bin)$/.test(url.pathname.split('/').at(-1))){
+  if(url.href.startsWith(audioRoot) && /^[0-9a-f]{8}\.mp3$/.test(url.pathname.split('/').at(-1))){
     event.respondWith(sharedRecording(req).catch(()=>fetch(req)));
-  }else if(url.href===audioConfig || url.href===new URL('eva-v1/index.json',audioRoot).href){
+  }else if(url.href===audioConfig){
     event.respondWith((async()=>{
       const cache=await caches.open(CACHE);
       try{const response=await fetch(req,{cache:'no-cache'});if(response.ok){await cache.put(req,response.clone());return response;}}catch{}

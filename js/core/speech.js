@@ -1,4 +1,4 @@
-import { packedSupported, beginPackedPlayback, playPackedClip, cancelPackedAudio, packedChunks } from './packed-audio.js';
+import { piperSupported, beginPiperPlayback, playPiper, cancelPiper, piperChunks } from './piper.js';
 import { sharedAudioClip } from './shared-audio.js';
 let active = null;
 export function stopListening(reason = 'manual') {
@@ -79,7 +79,7 @@ let cancelAudio;
 let audioGeneration = 0;
 export function stopAudio() {
   audioGeneration++;
-  cancelPackedAudio();
+  cancelPiper();
   const cancel = cancelAudio;
   cancelAudio = null;
   cancel?.();
@@ -218,25 +218,31 @@ export async function speakGerman(text, onStatus, onError, options = {}) {
   const synth = window.speechSynthesis;
   const canSpeak = !!synth?.speak && typeof SpeechSynthesisUtterance === 'function';
   const valid = () => token === audioGeneration;
-  // Only mobile uses pre-recorded Eva; PC keeps the original native voice.
-  if (mobile && packedSupported()) {
-    const playback = beginPackedPlayback();
-    const chunks = packedChunks(text, options.wholeSentence);
-    const upcoming = options.prefetchText ? packedChunks(options.prefetchText, options.wholeSentence)[0] : undefined;
-    let completed=0;
-    onStatus?.('Playing German audio…');
-    for(let i=0;i<chunks.length;i++) {
-      if(!valid() || !await playPackedClip(chunks[i],playback,Number(options.rate)||.94,chunks[i+1]||upcoming))break;
+  // Prefer browser-local German neural synthesis on supported HTTPS browsers.
+  // No device language or external speech endpoint is involved.
+  if (piperSupported()) {
+    const playback = beginPiperPlayback();
+    const chunks = piperChunks(text, options.wholeSentence);
+    let completed = 0;
+    const upcoming = options.prefetchText ? piperChunks(options.prefetchText, options.wholeSentence)[0] : undefined;
+    for (let i = 0; i < chunks.length; i++) {
+      const chunk = chunks[i];
+      if (!valid() || !await playPiper(chunk, playback, rate, onStatus, chunks[i + 1] || upcoming)) break;
       completed++;
     }
-    if(!valid())return false;
-    if(chunks.length && completed===chunks.length){
-      options.onVoice?.('Eva (de-DE) — prerecorded German audio');
-      onStatus?.('German audio finished.');return true;
+    if (!valid()) return false;
+    if (chunks.length && completed === chunks.length) {
+      options.onVoice?.('Piper Eva (de-DE) — on-device neural voice');
+      onStatus?.('German audio finished.');
+      return true;
     }
-    if(completed){onError?.('German audio could not be loaded.');return false;}
-    // If the owner has not uploaded the recordings, allow confirmed German
-    // device voices only, never an unnamed mobile default. No Piper download.
+    // Never silently use a mobile OS voice, which may pronounce German in English.
+    // After partial playback, don't repeat the beginning with another voice.
+    if (mobile || completed) {
+      onError?.('German neural audio could not be loaded. Try again with an internet connection.');
+      return false;
+    }
+    // Preserve the original desktop engine as a fallback on constrained devices.
   }
   onStatus?.('Playing German audio…');
   // Use generated German recordings on mobile only; preserve the existing PC voice.
